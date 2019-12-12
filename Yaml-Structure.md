@@ -1,5 +1,3 @@
-# V2 Yaml Structure
-
 This page describes all the attributes in the Codalab competition definition language, using [YAML](https://yaml.org). This is used to create configuration files in Codalab competition bundles.
 
 ## Versioning
@@ -47,7 +45,7 @@ pages:
 #### Required
 - **name:** Name of the phase
 - **start:** Datetime string for the start of the competition. Isoformat strings are recommended. Date formats like `9/12/19` are acceptable, but will be evaluated as `mm/dd/yy`. 
-- **end:** Datetime string for the end of a the phase (optional for _last phase only._ If not supplied for the final phase, that phase continue indefinitely)
+- **end:** Datetime string for the end of a the phase (optional for _last phase only._ If not supplied for the final phase, that phase continues indefinitely)
 - **tasks:** An array of numbers pointing to the index of any defined tasks relevant to this phase (see tasks for more information)
 
 
@@ -65,6 +63,7 @@ phases:
     description: Tune your models
     start: 2019-12-12
     end: 2020-02-01
+    execution_time_limit_ms: 1200
     tasks:
       - 0
   - index: 1
@@ -78,12 +77,79 @@ phases:
 
 ## Tasks
 #### Required
+- **index:** Number used for internal reference of the task, pointed to by solutions(below) and phases(above)
+- **name:** Name of the Task
+- **scoring_program:** File path relative to `competition.yaml` pointing to a `.zip` file or an unzipped directory, containing the scoring program
+OR
+- **key:** UUID of a task already in the database. If key is provided, all fields other than index will be ignore
+
 #### Optional
+- **description:** Brief description of the task
+- **input_data:** File path to the data to be provided during the prediction step 
+- **reference_data:** File path to the data to be provided to the scoring program
+- **ingestion_program:** File path to the ingestion program files
+- **ingestion_only_during_scoring:** True/False. If true, the ingestion program will be run in parallel with the scoring program, and can communicate w/ the scoring program via a shared directory
+
+```yaml
+tasks:
+  - index: 0
+    name: Compute Pi Developement Task
+    description: Compute Pi, focusing on accuracy
+    input_data: dev_phase/input_data/
+    reference_data: dev_phase/reference_data/
+    ingestion_program: ingestion_program.zip
+    scoring_program: scoring_program.zip
+  - index: 1
+    name: Compute Pi Final Task
+    description: Compute Pi, speed and accuracy matter
+    input_data: final_phase/input_data/
+    reference_data: final_phase/reference_data/
+    ingestion_program: ingestion_program.zip
+    scoring_program: scoring_program.zip
+```
 
 ## Solutions
 #### Required
-#### Optional
+- **index:** Index number of solution
+- **tasks:** Array of the tasks (referenced internally) for which this solution applies.
+- **path:** File path to `.zip` or directory containing the solution data.
+
+```yaml
+solutions:
+  - index: 0
+    path: solutions/solution1.zip
+    tasks: 
+    - 0
+    - 1
+  - index: 1
+    path: solutions/solution2/
+    tasks:
+    - 0
+```
 
 ## Leaderboards
+#### Leaderboard Details
+- **title:** Title of leaderboard
+- **key:** Key for scoring program to write to
+- **columns:** An array of columns (see column layout below)
+#### Column Details
 #### Required
+- **title:** Title of the column
+- **key:** Key for the scoring program to write to
+- **index:** Number specifying the order the column should show up on the leaderboard
 #### Optional
+- **sorting:** sorting order for the column: Descending(desc) or Ascending(asc) 
+
+```yaml
+leaderboard:
+  - title: Results
+    key: main
+    columns:
+      - title: Accuracy Score
+        key: accuracy
+        index: 0
+        sorting: desc
+      - title: Duration
+        key: duration
+        index: 1
+```
