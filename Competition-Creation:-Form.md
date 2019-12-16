@@ -1,6 +1,12 @@
 # Overview:
 Competitions can now be created through a wizard/form. This page will cover each different tab of the competition form correlating to a section, and the fields for each section.
 
+- [Details](https://github.com/codalab/competitions-v2/wiki/Competition-Creation:-Form#details)
+- [Participation](https://github.com/codalab/competitions-v2/wiki/Competition-Creation:-Form#participation)
+- [Pages](https://github.com/codalab/competitions-v2/wiki/Competition-Creation:-Form#pages)
+- [Phases](https://github.com/codalab/competitions-v2/wiki/Competition-Creation:-Form#phases)
+- [Leaderboards](https://github.com/codalab/competitions-v2/wiki/Competition-Creation:-Form#leaderboards)
+- [Collaborators](https://github.com/codalab/competitions-v2/wiki/Competition-Creation:-Form#collaborators)
 
 ## Details:
 The details tab covers all basic competition info, such as title, logo, description, and the queue used.
