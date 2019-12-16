@@ -27,7 +27,7 @@ This should be the default selection for the tab navigation at the top. Having t
 Clicking on this tab will change the main view of the page. You should now see a list of competitions you're competing in (Without any options for edit/delete, etc). Clicking any of these titles should bring you to the competition detail page of that competition.
 
 ## 5) Publish competition button
-This button will publish your competition in order to make it publicly available. If your competition is already published, this button will appear red and be used to remove your competition from public availability (It will not be deleted).
+This button will publish your competition in order to make it publicly available. If your competition is already published, this button will appear green and be used to remove your competition from public availability (It will not be deleted). By default if your competition is un-published, it appears grey.
 
 ## 6) Edit competition button
 This button will take you to the wizard/form for editing competitions. For more information on the competition edit form, please see the link here:
