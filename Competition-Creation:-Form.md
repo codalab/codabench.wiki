@@ -51,3 +51,34 @@ By clicking add phase, you should be presented with a modal for phase creation:
 - Execution Time Limit: The time limit for submission execution time measured in seconds (Currently the label says this is measured in MS but this seems to be false)
 - Max submissions per day: The max submissions allowed for the phase. The time period is from midnight UTC to midnight the next day UTC.
 - Max submissions per person: The absolute max amount of submissions a participant can make to this phase.
+
+## Leaderboards
+The leaderboards section allows you to define leaderboards which determine how submissions are scored.
+
+![image](https://user-images.githubusercontent.com/28552312/70949998-304cdd80-2014-11ea-9ecf-c21af198125b.png)
+
+Clicking add leaderboard should bring up this modal:
+
+![image](https://user-images.githubusercontent.com/28552312/70950344-1eb80580-2015-11ea-9439-10e0e1b23d9b.png)
+
+- Title: The title of your leaderboard
+- Key: A unique name to refer to this leaderboard by (Preferably lowercase)
+
+Adding a column will add some fields for the values of the column:
+
+![image](https://user-images.githubusercontent.com/28552312/70950466-7fdfd900-2015-11ea-8173-b81fee776adb.png)
+
+- Title (Unlabled top input): The title of your column
+- Primary Column: Whether this is the main column in the leaderboard (IE: Is the sum/average of other columns)
+- Computation (None/Average): If average is selected, this column should not have a score submitted to it, and will be a computation of the average of all the other columns.
+- Sorting: Determine which way scores are sorted for this column.
+- Column Key: A unique key to refer to this column by.
+
+## Collaborators
+Here you can add other Codalab to your competition as admins.
+
+![image](https://user-images.githubusercontent.com/28552312/70950678-2af09280-2016-11ea-9c82-e21b821441c9.png)
+
+As per the other pages, clicking `Add collaborator` should bring up a modal. The search text can be the user's email if you know it, or their username.
+
+![image](https://user-images.githubusercontent.com/28552312/70950762-54112300-2016-11ea-8ce7-73736dd01f18.png)
