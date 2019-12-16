@@ -1,0 +1,40 @@
+# Overview:
+This page is where you will create, manage, edit, and delete your own competitions, and furthermore where you can see what competitions you are participating in currently.
+
+
+![v2_labeled_comp_list](https://user-images.githubusercontent.com/28552312/70932628-08974e80-1fef-11ea-9303-734d098df784.png)
+
+1) Competition create button (Form)
+2) Competition create button (Upload)
+3) Competitions I'm running tab
+4) Competitions I'm in tab
+5) Publish competition button
+6) Edit competition button
+7) Delete competition button
+8) Competition link
+
+## 1) Competition create button (Form)
+This button will link you to the wizard/form for creating competitions. This will allow you to walk through each step of creating a competition using our new creation/edit form. For more information on this form/wizard, please see the following link:
+
+
+
+## 2) Competition create button (Upload)
+This button will link you to the upload page for competition bundles. Here you will upload a competition bundle, and if it is validated and processed successfully, you should receive a link to your new competition. For more information on this page, please see the following link:
+
+## 3) Competitions I'm running tab
+This should be the default selection for the tab navigation at the top. Having this selected will show you all of the competitions you currently run/manage, and the available actions for them.
+
+## 4) Competitions I'm in tab
+Clicking on this tab will change the main view of the page. You should now see a list of competitions you're competing in (Without any options for edit/delete, etc). Clicking any of these titles should bring you to the competition detail page of that competition.
+
+## 5) Publish competition button
+This button will publish your competition in order to make it publicly available. If your competition is already published, this button will appear red and be used to remove your competition from public availability (It will not be deleted).
+
+## 6) Edit competition button
+This button will take you to the wizard/form for editing competitions. For more information on the competition edit form, please see the link here:
+
+## 7) Delete competition button
+Deletes your competition. You should be absolutely certain you wish to do this as once deleted it cannot be recovered. There will be a confirmation dialogue you have to `confirm`.
+
+## 8) Competition link
+A link to the competition's detail page where users can register, make submissions, view the leaderboard and terms, etc. For more information about the competition detail page, see the link here:
