@@ -1,0 +1,102 @@
+# Overview
+A competition bundle is simply a zip file containing the competition.yaml which defines different aspects and attributes of your competition, the logo, the html pages documenting your competition, and the data associated with your competition.
+
+## Example Competition Bundle Layout:
+
+*Note:* Files can be under a directory, they just have to be referenced by full path in the yaml. See the Competition YAML section below.
+
+```
+
+--\ example_competition.zip
+  |
+  |- competition.yaml
+  |- logo.png
+  |- example_reference_data.zip
+  |- example_scoring_program.zip
+  |- example_solution.zip
+  |- overview.html
+  |- evaluation.html
+  |- terms_and_conditions.html
+  |- data.html
+```
+
+
+## Example competition.yaml:
+```
+title: Example Competition Submit Scores
+description: An example competition where submissions should output the score they want
+image: logo.jpg
+terms:
+pages:
+    - title: overview
+      file: overview.html
+    - title: evaluation
+      file: evaluation.html
+    - title: terms
+      file: terms_and_conditions.html
+    - title: data
+      file: data.html
+phases:
+    - index: 0
+      name: First phase
+      description: An example phase
+      start: 2018-03-01
+      end: 2027-03-01
+      tasks:
+        - 0
+tasks:
+    - index: 0
+      name: First Phase Task
+      description: Task for the first phase
+      scoring_program: example_scoring_program.zip
+      reference_data: example_reference_data.zip
+      solutions:
+        - 0
+solutions:
+    - index: 0
+      path: example_solution.zip
+      tasks:
+        - 0
+leaderboard:
+  - title: Results
+    key: main
+    columns:
+      - title: score
+        key: score
+        index: 0
+        sorting: desc
+```
+
+
+## Competition YAML
+The `competition.yaml` file is the most important file in the bundle. It's what Codalab looks to to figure out the structure and layout of your competition, along with additional details. For more information on setting up a `competition.yaml` see the wiki page here:
+[Competition YAML](https://github.com/codalab/competitions-v2/wiki/Yaml-Structure)
+
+
+## Data Types And Their Role:
+
+### Reference Data:
+Reference data is typically the data that your participants results are compared against.
+
+### Scoring Program
+The scoring program is the file that gets ran to determine the scores of the submission, typically either based on the submission's prediciton outputs, or the results from the submission itself when compared with the reference data. Usually this should be a script like a python file, but it can generally be anything.
+
+This is also paired with a `metadata.yaml` file with a key `command` that correlates to the command used to run your scoring program. There are also special directories available for use. For example here's what a `metadata.yaml` might look like:
+```
+command: python3 /app/program/scoring.py /app/input/ /app/output/
+```
+
+This specifies that python3 is going to run the scoring program (which is going to be located in /app/program/scoring.py) and from args using the input folder, which contains either the users own results or predictions from ingestion, to score and put the contents to the output folder also passed as an arg. Usually your scoring program should take these arguments unless they're not needed.
+
+### Ingestion Program
+The ingestion program is a file that gets ran to generate the predictions from the submissions if necessary. As well this is usually a python script or a script in another language, but it can generally be anything.
+
+The ingestion program is also paired with a `metadata.yaml` that specifies how to run it. It should have a key `command` that is the command used to run your ingestion program. The same special directories should be available to your ingestion program. For example an ingestion `metdata.yaml` might look like this:
+```
+command: python3 /app/program/ingestion.py /app/input_data/ /app/output/ /app/program /app/ingested_program
+```
+
+Just like above this specifies we're using python to run our ingestion program,
+
+### Input Data
+This is usually the data used to generate predictions from a users code submission when paired with an ingestion program.
