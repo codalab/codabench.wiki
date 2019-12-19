@@ -5,9 +5,9 @@ The queue management page lists all queues you have access to, and optionally al
 ![wip_codalab_v2_q_mgmt](https://user-images.githubusercontent.com/28552312/71212869-0dfece00-2267-11ea-9971-e5a13b65ea0a.png)
 
 
-1) Show Public Queues
-1) Create Queue
-1) Action Buttons
+1) [Show Public Queues](https://github.com/codalab/competitions-v2/wiki/Queue-Management#show-public-queues)
+1) [Create Queue](https://github.com/codalab/competitions-v2/wiki/Queue-Management/_edit#create-queue)
+1) [Action Buttons](https://github.com/codalab/competitions-v2/wiki/Queue-Management/_edit#action-buttons)
    - Eye Icon
    - Document Icon
    - Edit Icon
