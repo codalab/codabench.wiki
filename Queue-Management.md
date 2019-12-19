@@ -8,9 +8,10 @@ The queue management page lists all queues you have access to, and optionally al
 1) Show Public Queues
 1) Create Queue
 1) Action Buttons
-  - Eye Icon
-  - Document Icon
-  - Trash Icon
+   - Eye Icon
+   - Document Icon
+   - Edit Icon
+   - Trash Icon
 
 
 ## Show Public Queues
