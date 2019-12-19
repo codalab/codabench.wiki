@@ -8,5 +8,6 @@ Welcome to the competitions-v2 wiki!
 ### Organizer Information:
  - [Competition Creation: Form](https://github.com/codalab/competitions-v2/wiki/Competition-Creation:-Form)
  - [Competition YAML Structure](https://github.com/codalab/competitions-v2/wiki/Yaml-Structure)
+ - [Competition Bundle Structure](https://github.com/codalab/competitions-v2/wiki/Competition-Bundle-Structure)
 
 ### Participant Information:
