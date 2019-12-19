@@ -4,6 +4,7 @@ Welcome to the competitions-v2 wiki!
 
 ### General Information (Page Diagrams + FAQ):
  - [Competition Management & List Page](https://github.com/codalab/competitions-v2/wiki/Competition-Management-&-List)
+ - [Queue Managment](https://github.com/codalab/competitions-v2/wiki/Queue-Management#action-buttons)
 
 ### Organizer Information:
  - [Competition Creation: Form](https://github.com/codalab/competitions-v2/wiki/Competition-Creation:-Form)
