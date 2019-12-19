@@ -26,16 +26,16 @@ A competition bundle is simply a zip file containing the competition.yaml which 
 title: Example Competition Submit Scores
 description: An example competition where submissions should output the score they want
 image: logo.jpg
-terms:
+terms: terms.md
 pages:
     - title: overview
-      file: overview.html
+      file: overview.md
     - title: evaluation
-      file: evaluation.html
+      file: evaluation.md
     - title: terms
-      file: terms_and_conditions.html
+      file: terms_and_conditions.md
     - title: data
-      file: data.html
+      file: data.md
 phases:
     - index: 0
       name: First phase
@@ -50,8 +50,6 @@ tasks:
       description: Task for the first phase
       scoring_program: example_scoring_program.zip
       reference_data: example_reference_data.zip
-      solutions:
-        - 0
 solutions:
     - index: 0
       path: example_solution.zip
@@ -86,7 +84,7 @@ This is also paired with a `metadata.yaml` file with a key `command` that correl
 command: python3 /app/program/scoring.py /app/input/ /app/output/
 ```
 
-This specifies that python3 is going to run the scoring program (which is going to be located in /app/program/scoring.py) and from args using the input folder, which contains either the users own results or predictions from ingestion, to score and put the contents to the output folder also passed as an arg. Usually your scoring program should take these arguments unless they're not needed.
+This specifies that python3 is going to run the scoring program (which is going to be located in /app/program/scoring.py) and from args using the input folder, which contains either the users own results or predictions from ingestion, to score and put the contents to the output folder also passed as an arg. The arguments are optional, but passing them may be more convenient.
 
 ### Ingestion Program
 The ingestion program is a file that gets ran to generate the predictions from the submissions if necessary. As well this is usually a python script or a script in another language, but it can generally be anything.
@@ -96,7 +94,7 @@ The ingestion program is also paired with a `metadata.yaml` that specifies how t
 command: python3 /app/program/ingestion.py /app/input_data/ /app/output/ /app/program /app/ingested_program
 ```
 
-Just like above this specifies we're using python to run our ingestion program,
+Just like above this specifies we're using python to run our ingestion program. Please note it is not necessary to pass these directories as arguments to the programs, but can be convenient.
 
 ### Input Data
 This is usually the data used to generate predictions from a users code submission when paired with an ingestion program.
