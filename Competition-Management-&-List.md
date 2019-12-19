@@ -14,11 +14,11 @@ This page is where you will create, manage, edit, and delete your own competitio
 1) [Competition link](https://github.com/codalab/competitions-v2/wiki/Competition-Management-&-List#8-competition-link)
 
 ## 1) Competition create button (Form)
-This button will link you to the wizard/form for creating competitions. This will allow you to walk through each step of creating a competition using our new creation/edit form. For more information on this form/wizard, please see the following link:
+This button will link you to the wizard/form for creating competitions. This will allow you to walk through each step of creating a competition using our new creation/edit form. For more information on this form/wizard, please see the following link: [Competition Creation: Form](https://github.com/codalab/competitions-v2/wiki/Competition-Creation:-Form)
 
 
 ## 2) Competition create button (Upload)
-This button will link you to the upload page for competition bundles. Here you will upload a competition bundle, and if it is validated and processed successfully, you should receive a link to your new competition. For more information on this page, please see the following link:
+This button will link you to the upload page for competition bundles. Here you will upload a competition bundle, and if it is validated and processed successfully, you should receive a link to your new competition. For more information on this page, please see the following link: [Competition Creation: Bundle](https://github.com/codalab/competitions-v2/wiki/Competition-Creation:-Bundle)
 
 ## 3) Competitions I'm running tab
 This should be the default selection for the tab navigation at the top. Having this selected will show you all of the competitions you currently run/manage, and the available actions for them.
