@@ -22,7 +22,7 @@ A competition bundle is simply a zip file containing the competition.yaml which 
 
 
 ## Example competition.yaml:
-```
+```yaml
 title: Example Competition Submit Scores
 description: An example competition where submissions should output the score they want
 image: logo.jpg
