@@ -1,0 +1,55 @@
+# Overview
+The competition detail page is the main way to interact with competitions. This is where your participants (Or if you are a participant) will read the pages you uploaded, register, make submissions, and check results.
+
+![wip_codalab_v2_comp_detail](https://user-images.githubusercontent.com/28552312/71231154-7c608200-22a1-11ea-8c14-af99ceed83a8.png)
+
+1) Competition Admin Features (Cog/Gears icon)
+1) Copy competition secret url (Document icon, secret url covered)
+1) Competition Detail Tab Navigation
+   - Get Started
+   - Phases
+   - My Submissions
+   - Results
+1) Competition Detail Tab Pane Navigation
+
+## Competition Admin Features:
+Clicking this icon will bring up a menu that looks like so:
+
+![image](https://user-images.githubusercontent.com/28552312/71231301-2cce8600-22a2-11ea-9063-41cca049a86a.png)
+
+Your choices are:
+  - Manage Competition
+  - Manage Submissions
+  - Manage Participants
+
+### Manage Competition
+![image](https://user-images.githubusercontent.com/28552312/71231344-5c7d8e00-22a2-11ea-879e-6b2ceb6d403f.png)
+
+- Edit Competition: Takes you to the edit form for the competition
+- Draft/Published: Button used to publish/unpublish your competition that shows the current state. (Draft being unpublished)
+- Create Competition Dump: Creates a competition dump from the current competition state. The file will appear in the same modal once it's done.
+- Refresh Table: Refreshes the current files, for example any competition dumps that have just finished.
+
+### Manage Submissions
+![image](https://user-images.githubusercontent.com/28552312/71231464-f04f5a00-22a2-11ea-9ee6-a9280c97e220.png)
+
+- Download CSV: Download a CSV file with all submission info
+- Re-run all submissions per phase: Re-runs all submissions in a phase.
+- Search: Used to search for a submission by file name
+- Phase: Used to filter submissions by phase
+- Status: Used to filter submissions by status
+- Action Buttons:
+   - Blue Circular Arrow: Re-runs the submission
+   - Yellow Cross: Cancels the current submission if it is running
+   - Red Trash Can: Deletes the submission
+   - Green arrow: Puts this submission on the leaderboard
+
+### Manage Participants
+![image](https://user-images.githubusercontent.com/28552312/71231630-aa46c600-22a3-11ea-8efd-2390914de2e8.png)
+
+- Search: Search for a participant by username or email address.
+- Status: Filter participants by status
+- Email Participants: Opens a modal to email all participants:
+   - Subject: The email subject
+   - Content: The email content
+![image](https://user-images.githubusercontent.com/28552312/71231782-26410e00-22a4-11ea-8023-fba2e9aab6a0.png)
