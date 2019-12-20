@@ -10,7 +10,7 @@ A compute worker is a worker that works with submissions generally. We do not re
 # Submission Container
 The submission container is the container that participant's submissions get ran in. The image used to create this container is either the codalab competitions default if the organizer's haven't specified an image, or if they did specify an image, that one is used instead.
 
-This container is also created with some specific directories, some of which are only available at specific steps of scoring.
+This container is also created with some specific directories, some of which are only available at specific steps of the run. For example, generally for a submission there are 2 steps. The prediction step (If the submission needs to make predictions) and the scoring step, where the predictions are scored against the truth reference data.
 
 Here are the following directories:
  - `/app/input_data`: Where input data will be (Only exists if input data is supplied for the task)
