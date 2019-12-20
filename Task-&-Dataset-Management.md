@@ -1,6 +1,8 @@
 # Overview
 This page is where you will create, edit, and manage tasks and datasets. Datasets that have been created by bundle upload can be show here as well.
 
+For a general breakdown of the roles of different types of datasets, see this link: [Competition Bundle Structure: Data types and their role](https://github.com/codalab/competitions-v2/wiki/Competition-Bundle-Structure#data-types-and-their-role)
+
 ![wip_codalab_v2_task_management_label](https://user-images.githubusercontent.com/28552312/71229509-a82c3980-229a-11ea-8267-db8a6e774c3b.png)
 
 ![image](https://user-images.githubusercontent.com/28552312/71229794-ca728700-229b-11ea-9958-568485086d80.png)
