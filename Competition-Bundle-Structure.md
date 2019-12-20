@@ -1,6 +1,9 @@
 # Overview
 A competition bundle is simply a zip file containing the competition.yaml which defines different aspects and attributes of your competition, the logo, the html pages documenting your competition, and the data associated with your competition.
 
+### What is a Competition?
+A competition is composed of a phase or many phases defining the active times of the competition, along with some other settings such as execution time limit. For each phase, they have one or more tasks attached. A task is the problem the submission should be solving, therefore submissions that solve a task can be thought of as a solution. A task consists of reference data, input data, scoring program, and an ingestion program. For starting kits in v2, they should be solutions included with the competition bundle. See the example `competiton.yaml` or the section Competition YAML below for a link with more info. For more information on the different types of data, see the lower section of this page.
+
 ## Example Competition Bundle Layout:
 
 *Note:* Files can be under a directory, they just have to be referenced by full path in the yaml. See the Competition YAML section below.
