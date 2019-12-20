@@ -53,3 +53,28 @@ Your choices are:
    - Subject: The email subject
    - Content: The email content
 ![image](https://user-images.githubusercontent.com/28552312/71231782-26410e00-22a4-11ea-8023-fba2e9aab6a0.png)
+
+## Copy Competition Secret URL:
+Clicking the document icon copies the competition secret URL to your clipboard.
+
+## Competition Detail Tab Navigation
+Used to navigate between the different sections of the competition detail page.
+
+### Get Started
+Contains all the organizer made pages, and some defaults.
+![image](https://user-images.githubusercontent.com/28552312/71232172-b5025a80-22a5-11ea-8b9f-0a5a85499382.png)
+
+### Phases
+Contains a diagram list with details on each phase in the order in which they're active.
+![image](https://user-images.githubusercontent.com/28552312/71232052-3c030300-22a5-11ea-9718-76cd7f6d5a37.png)
+
+### My Submissions
+This view contains a table with all your submissions, and allows you to upload new ones.
+![image](https://user-images.githubusercontent.com/28552312/71232079-54731d80-22a5-11ea-9190-17dc7505535e.png)
+
+### Results
+This view contains the leaderboard results.
+![image](https://user-images.githubusercontent.com/28552312/71232130-8dab8d80-22a5-11ea-8474-cd89dfcb6b5c.png)
+
+## Competition Detail Tab Pane Navigation (Only on Get Started Tab)
+These links are used to navigate between the default and user created pages for the competition.
