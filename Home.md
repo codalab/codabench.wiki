@@ -3,6 +3,7 @@ Welcome to the competitions-v2 wiki!
 
 
 ### General Information (Page Diagrams + FAQ):
+ - [Competition Detail Page](https://github.com/codalab/competitions-v2/wiki/Competition-Detail-Page)
  - [Competition Management & List Page](https://github.com/codalab/competitions-v2/wiki/Competition-Management-&-List)
  - [Queue Managment](https://github.com/codalab/competitions-v2/wiki/Queue-Management#action-buttons)
  - [Task & Dataset Management](https://github.com/codalab/competitions-v2/wiki/Task-&-Dataset-Management)
