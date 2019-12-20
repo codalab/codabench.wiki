@@ -9,7 +9,9 @@ To schedule automatic backups, we're going to schedule a daily cronjob. To start
 
 Add a new entry with our command being `docker exec django python manage.py upload_backup <Optional upload_backup argument>`. Since we want this to run daily it may look like so:
 
-```0 0 * * * docker exec django python manage.py upload_backup```
+```
+0 0 * * * docker exec django python manage.py upload_backup
+```
 
 This specifies that at midnight (0m, 0h) for any day, for any month, for any day of the week we run this command.
 
