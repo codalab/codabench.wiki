@@ -14,4 +14,4 @@ Welcome to the competitions-v2 wiki!
  - [Competition YAML Structure](https://github.com/codalab/competitions-v2/wiki/Yaml-Structure)
  - [Competition Bundle Structure](https://github.com/codalab/competitions-v2/wiki/Competition-Bundle-Structure)
 
-### Participant Information:
+### Codalab Platform Technical Information + Management:
