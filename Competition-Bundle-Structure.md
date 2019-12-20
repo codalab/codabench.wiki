@@ -77,10 +77,10 @@ The `competition.yaml` file is the most important file in the bundle. It's what 
 ## Data Types And Their Role:
 
 ### Reference Data:
-Reference data is typically the data that your participants results are compared against.
+Reference data is typically the truth data that your participants predictions are compared against.
 
 ### Scoring Program
-The scoring program is the file that gets ran to determine the scores of the submission, typically either based on the submission's prediciton outputs, or the results from the submission itself when compared with the reference data. Usually this should be a script like a python file, but it can generally be anything.
+The scoring program is the file that gets ran to determine the scores of the submission, typically either based on the submission's prediction outputs, or the results from the submission itself when compared with the reference data. Usually this should be a script like a python file, but it can generally be anything.
 
 This is also paired with a `metadata.yaml` file with a key `command` that correlates to the command used to run your scoring program. There are also special directories available for use. For example here's what a `metadata.yaml` might look like:
 ```
@@ -100,4 +100,4 @@ command: python3 /app/program/ingestion.py /app/input_data/ /app/output/ /app/pr
 Just like above this specifies we're using python to run our ingestion program. Please note it is not necessary to pass these directories as arguments to the programs, but can be convenient.
 
 ### Input Data
-This is usually the data used to generate predictions from a users code submission when paired with an ingestion program.
+This is usually the test data used to generate predictions from a users code submission when paired with an ingestion program.
