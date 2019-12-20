@@ -15,3 +15,4 @@ Welcome to the competitions-v2 wiki!
  - [Competition Bundle Structure](https://github.com/codalab/competitions-v2/wiki/Competition-Bundle-Structure)
 
 ### Codalab Platform Technical Information + Management:
+ - [Submission Docker Container Layout](https://github.com/codalab/competitions-v2/wiki/Submission-Docker-Container-Layout)
