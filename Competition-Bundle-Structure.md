@@ -97,7 +97,7 @@ The ingestion program is also paired with a `metadata.yaml` that specifies how t
 command: python3 /app/program/ingestion.py /app/input_data/ /app/output/ /app/program /app/ingested_program
 ```
 
-Just like above this specifies we're using python to run our ingestion program. Please note it is not necessary to pass these directories as arguments to the programs, but can be convenient.
+Just like above this specifies we're using python to run our ingestion program. Please note it is not necessary to pass these directories as arguments to the programs, but it can be convenient.
 
 ### Input Data
 This is usually the test data used to generate predictions from a users code submission when paired with an ingestion program.
