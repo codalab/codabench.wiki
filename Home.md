@@ -13,6 +13,7 @@ Welcome to the competitions-v2 wiki!
 ### Organizer Information:
  - [Competition YAML Structure](https://github.com/codalab/competitions-v2/wiki/Yaml-Structure)
  - [Competition Bundle Structure](https://github.com/codalab/competitions-v2/wiki/Competition-Bundle-Structure)
+ - [Compute Worker Management & Setup](https://github.com/codalab/competitions-v2/wiki/Compute-Worker-Management---Setup)
 
 ### Codalab Platform Technical Information + Management:
  - [Submission Docker Container Layout](https://github.com/codalab/competitions-v2/wiki/Submission-Docker-Container-Layout)
