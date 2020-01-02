@@ -18,3 +18,4 @@ Welcome to the competitions-v2 wiki!
 ### Codalab Platform Technical Information + Management:
  - [Submission Docker Container Layout](https://github.com/codalab/competitions-v2/wiki/Submission-Docker-Container-Layout)
  - [Backups: Creating, Automating, and Restoring](https://github.com/codalab/competitions-v2/wiki/Creating-and-Restoring-from-Backup)
+ - [Codalab v2 Docker Architecture](https://github.com/codalab/competitions-v2/wiki/Codalab-v2-Architecture)
