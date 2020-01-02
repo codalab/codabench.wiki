@@ -5,7 +5,9 @@ Installing Codalb v2 should be relatively easy since you no longer have to worry
 
 ## Install Docker
 Either:
+
 a) Install docker via the install script: https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-using-the-convenience-script
+
 b) Install manually following the steps at: https://docs.docker.com/install/
 
 ## Install Docker-Compose
