@@ -36,7 +36,7 @@ The main container that runs and contains the python code (A Django project). Th
 ## Caddy
 The HTTP/HTTPs web server. It acts as a proxy for the Django container. This container controls SSL/HTTPs functionallity and other web server configuration options. Serves on port 80.
 
-## DB
+## Postgres (Labeled DB in docker-compose)
 The default database container. It will contain the default Postgres database used by codalab. (Name/user/pass,etc determined by .env.) If you need to make manual DB changes, this is the container to look into.
 
 ## Compute Worker
