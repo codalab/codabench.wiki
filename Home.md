@@ -1,7 +1,4 @@
 Welcome to the competitions-v2 wiki!
-
-
-
 ### General Information (Page Diagrams + FAQ):
  - [Competition Detail Page](https://github.com/codalab/competitions-v2/wiki/Competition-Detail-Page)
  - [Competition Management & List Page](https://github.com/codalab/competitions-v2/wiki/Competition-Management-&-List)
@@ -9,6 +6,7 @@ Welcome to the competitions-v2 wiki!
  - [Task & Dataset Management](https://github.com/codalab/competitions-v2/wiki/Task-&-Dataset-Management)
  - [Competition Creation: Form](https://github.com/codalab/competitions-v2/wiki/Competition-Creation:-Form)
  - [Competition Creation: Bundle](https://github.com/codalab/competitions-v2/wiki/Competition-Creation:-Bundle)
+ - [Leaderboard Features](https://github.com/codalab/competitions-v2/wiki/Leaderboard-Functionality)
 
 ### Organizer Information:
  - [Competition YAML Structure](https://github.com/codalab/competitions-v2/wiki/Yaml-Structure)
