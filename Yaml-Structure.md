@@ -1,5 +1,7 @@
 This page describes all the attributes in the Codalab competition definition language, using [YAML](https://yaml.org). This is used to create configuration files in Codalab competition bundles.
 
+[Some competition bundle examples (with Yaml file)!](https://github.com/codalab/competition-examples)
+
 ## Versioning
 
 A version for the yaml is required as this platform can support multiple versions of a `competition.yaml` file. For examples of v1.5 bundles, look [here](https://github.com/codalab/codalab-competitions/wiki/Organizer_Codalab-competition-YAML-definition-language). For all v2 style competition bundles, be sure to add `version: 2` to the top of the competition.yml file.
