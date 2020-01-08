@@ -6,7 +6,7 @@ A competition is composed of a phase or many phases defining the active times of
 
 ## Example Competition Bundle Layout:
 
-[Some competition bundle examples!](https://github.com/codalab/competition-examples)
+[Some competition bundle examples!](https://github.com/codalab/competition-examples/tree/master/v2)
 
 *Note:* Files can be under a directory, they just have to be referenced by full path in the yaml. See the Competition YAML section below.
 
