@@ -140,18 +140,35 @@ solutions:
 - **key:** Key for the scoring program to write to
 - **index:** Number specifying the order the column should show up on the leaderboard
 #### Optional
-- **sorting:** sorting order for the column: Descending(desc) or Ascending(asc) 
-
+- **sorting:** sorting order for the column: Descending(desc) or Ascending(asc)
+  - Ascending: smaller scores are better
+  - Descending: larger scores are better
+- **computation:** computation to be applied *must be accompanied by computation indexes*
+  - computation options: sum, avg, min, max
+- **computation_indexes:** an array of indexes of the columns the computation should be applied to
 ```yaml
 leaderboard:
   - title: Results
     key: main
     columns:
-      - title: Accuracy Score
-        key: accuracy
+      - title: Accuracy Score 1
+        key: accuracy_1
         index: 0
         sorting: desc
+      - title: Accuracy Score 2
+        key: accuracy_2
+        index: 1
+        sorting: desc
+      - title: Max Accuracy
+        key: max_accuracy
+        index: 2
+        sorting: desc
+        computation: max
+        computation_indexes:
+          - 0
+          - 1
       - title: Duration
         key: duration
-        index: 1
+        index: 3
+        sorting: asc
 ```
