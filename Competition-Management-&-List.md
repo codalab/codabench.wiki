@@ -5,9 +5,9 @@ This page is where you will create, manage, edit, and delete your own competitio
 ![v2_labeled_comp_list](https://user-images.githubusercontent.com/28552312/70932628-08974e80-1fef-11ea-9303-734d098df784.png)
 
 1) [Competition create button (Form)](https://github.com/codalab/competitions-v2/wiki/Competition-Management-&-List#1-competition-create-button-form)
-2) [Competition create button (Upload)](https://github.com/codalab/competitions-v2/wiki/Competition-Management-%26-List/_edit#2-competition-create-button-upload)
-3) [Competitions I'm running tab](https://github.com/codalab/competitions-v2/wiki/Competition-Management-%26-List/_edit#3-competitions-im-running-tab)
-1) [Competitions I'm in tab](https://github.com/codalab/competitions-v2/wiki/Competition-Management-%26-List/_edit#4-competitions-im-in-tab)
+2) [Competition create button (Upload)](https://github.com/codalab/competitions-v2/wiki/Competition-Management-%26-List/#2-competition-create-button-upload)
+3) [Competitions I'm running tab](https://github.com/codalab/competitions-v2/wiki/Competition-Management-%26-List/#3-competitions-im-running-tab)
+1) [Competitions I'm in tab](https://github.com/codalab/competitions-v2/wiki/Competition-Management-%26-List/#4-competitions-im-in-tab)
 1) [Publish competition button](https://github.com/codalab/competitions-v2/wiki/Competition-Management-&-List#5-publish-competition-button)
 1) [Edit competition button](https://github.com/codalab/competitions-v2/wiki/Competition-Management-&-List#6-edit-competition-button)
 1) [Delete competition button](https://github.com/codalab/competitions-v2/wiki/Competition-Management-&-List#7-delete-competition-button)
