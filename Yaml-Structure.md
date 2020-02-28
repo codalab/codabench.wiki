@@ -19,6 +19,8 @@ A version for the yaml is required as this platform can support multiple version
 - **registration_auto_approve:** True/False. If True, participation requests will not require approval by competition administration. Defaults to False
 - **docker_image:** Can specify a specific docker image for the competition to use. Defaults to `codalab/codalab-legacy:py3`
 - **queue:** Queue submissions are sent to. Can be used to specify competition specific compute workers. Defaults to the standard queue shared by all competitions.
+- **enable_detailed_results:** True/False. If True, competition will watch for a `detailed_results.html` file and send its contents to storage.
+
 
 
 ```yaml
@@ -57,6 +59,7 @@ pages:
 - **max_submissions_per_day:** Submission limit for each participant for a given day
 - **auto_migrate_to_this_phase:** Cannot be set on the first phase of the competition. This will re-submit all successful submissions from the previous phase to this phase at the time the phase starts.
 - **execution_time_limit_ms:** Execution time limit for submissions, given in milliseconds. Default is 600.
+- **hide_output:** True/False. If True, stdout/stderr for all submissions to this phase will be hidden from users who are not competition administrators or collaborators.
 
 ```yaml
 phases:
@@ -130,11 +133,15 @@ solutions:
 ```
 
 ## Leaderboards
-#### Leaderboard Details
+### Leaderboard Details
+#### Required
 - **title:** Title of leaderboard
 - **key:** Key for scoring program to write to
 - **columns:** An array of columns (see column layout below)
-#### Column Details
+#### Optional
+- **hidden:** True/False. If True, the contents of this leaderboard will be hidden to all users who are not competition administrators or collaborators.
+
+### Column Details
 #### Required
 - **title:** Title of the column
 - **key:** Key for the scoring program to write to
