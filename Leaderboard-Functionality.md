@@ -1,2 +1,68 @@
 # Overview
-The leaderboard on v2 consists of one or many columns with each one representing to a criteria/score that the submission is being scored on. Generally there is one column that is designated as the main column that determines the score sorting, etc. This main score column can be `computed`, where you do not post the score for this column, but rather the score is computed from how you performed on the other columns such as averaging the scores between all the other columns, or the sum of all the other leaderboard columns. Each column has an associated unique key that is used to post to the column.
+For specific information on leaderboard and column fields, see the explanations in the [yaml structure](https://github.com/codalab/competitions-v2/wiki/Yaml-Structure#leaderboards)
+
+A leaderboard and column are written to via their keys.
+so a leaderboard declaration like so:
+```yaml
+leaderboard:
+  - title: Results
+    key: main
+    columns:
+      - title: Accuracy Score 1
+        key: accuracy_1
+        index: 0
+        sorting: desc
+      - title: Accuracy Score 2
+        key: accuracy_2
+        index: 1
+        sorting: desc
+      - title: Max Accuracy
+        key: max_accuracy
+        index: 2
+        sorting: desc
+        computation: max
+        computation_indexes:
+          - 0
+          - 1
+      - title: Duration
+        key: duration
+        index: 3
+        sorting: asc
+```
+would be written to via the scoring program by outputting the following data into the scores.json file
+```json
+{"accuracy_1": 0.5, "accuracy_2": 0.75, "duration": 123.45}
+```
+this would produce a leaderboard result like so:
+```
+| Accuracy Score 1 | Accuracy Score 2 | Max Accuracy | Duration |
+|:----------------:|:----------------:|:------------:|:--------:|
+|              0.5 |             0.75 |         0.75 |   123.45 |
+```
+
+## Computation
+Scores should not be written to computation columns, instead they will be calculated by the platform at the time scores are read from scores.json.
+
+Computation options are: 
+  - sum
+  - avg
+  - min
+  - max
+
+and these are applied across the columns specified as `computation_indexes`.
+
+So in the example above, the computation option specified is `max` and the indexes are 0 and 1, meaning we will take the max score of columns at index 0 and 1 (ie: .5 and .75) so .75 is returned in the computation.
+
+## Primary columns
+Ranking is determined first by the primary column of the leaderboard. In the yaml, this is the column at index 0. This option can be changed in the competition editor.
+After sorting scores by the primary column (asc or desc as specified on the column) sorting then continues from left to right. Final sorting is done by the `submitted_at` timestamp, so that if submissions have identical scores (as in the case of baselines), the earlier submissions will be ranked higher.
+Example (with Max Accuracy set as the primary column):
+```
+| Rank | Accuracy Score 1 | Accuracy Score 2 | Max Accuracy | Duration |
+|------|:----------------:|:----------------:|:------------:|:--------:|
+|   1  |              0.5 |             0.75 |         0.75 |   123.45 |
+|   2  |             0.43 |             0.75 |         0.75 |   123.45 |
+|   3  |              0.6 |              0.6 |          0.6 |      100 |  # submitted at Jan 1, 2020
+|   4  |              0.6 |              0.6 |          0.6 |      100 |  # submitted at Jan 2, 2020
+```
+So we sort the submissions by the primary column, (Max Accuracy) and then by columns from left to right, so accuracy 1, then accuracy 2, then duration, then by submission_at.
