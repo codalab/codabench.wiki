@@ -66,3 +66,7 @@ Example (with Max Accuracy set as the primary column):
 |   4  |              0.6 |              0.6 |          0.6 |      100 |  # submitted at Jan 2, 2020
 ```
 So we sort the submissions by the primary column, (Max Accuracy) and then by columns from left to right, so accuracy 1, then accuracy 2, then duration, then by submission_at.
+
+
+## Hidden Leaderboard
+If a leaderboard is marked as hidden, it will not be visible to participants in the competition. It will only be visible to platform administrators, competition administrators, and competition collaborators.
