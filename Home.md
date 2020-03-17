@@ -22,3 +22,4 @@ Welcome to the competitions-v2 wiki!
  - [Codalab v2 Docker Architecture](https://github.com/codalab/competitions-v2/wiki/Codalab-v2-Architecture)
  - [Submission Process Overview](https://github.com/codalab/competitions-v2/wiki/Submission-Process-Overview)
  - [Codalab v2 Basic Installation Guide](https://github.com/codalab/competitions-v2/wiki/Codalab-Competitions-v2-Installation)
+ - [Special prod settings](Production-settings)
