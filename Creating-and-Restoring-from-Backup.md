@@ -7,17 +7,13 @@ There's a custom command on v2 that we use to create, and upload database backup
 ## Scheduling Automatic Backups
 To schedule automatic backups, we're going to schedule a daily cronjob. To start, open the cron editor in a shell with `crontab -e`.
 
-Add a new entry with our command being `docker exec django python manage.py upload_backup <Optional upload_backup argument>`. Since we want this to run daily it may look like so:
+Add a new entry like so, with the correct path to `pg_dump.py`:
 
+```bash
+@daily /home/ubuntu/competitions-v2/bin/pg_dump.py
 ```
-0 0 * * * docker exec django python manage.py upload_backup
-```
 
-This specifies that at midnight (0m, 0h) for any day, for any month, for any day of the week we run this command.
-
-You may notice we're using plain `docker` here and not `docker-compose` and that's because for `docker-compose` to work, we have to run the command from the same directory as `docker-compose.yml`. Instead we use `docker` and reference the full container name.
-
-You should also en-sure the command you're using for your cronjob works before adding it in the cron editor.
+You should confirm this backup process works by setting some known cronjob time a few minutes in the future and see the dump in storage.
 
 Once done, save and quit the crontab editor, and verify your changes held by listing out cronjobs with `crontab -l`. You should see your new crontab entry.
 
