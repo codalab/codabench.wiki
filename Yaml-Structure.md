@@ -85,8 +85,10 @@ phases:
 - **index:** Number used for internal reference of the task, pointed to by solutions(below) and phases(above)
 - **name:** Name of the Task
 - **scoring_program:** File path relative to `competition.yaml` pointing to a `.zip` file or an unzipped directory, containing the scoring program
+
 OR
-- **key:** UUID of a task already in the database. If key is provided, all fields other than index will be ignore
+
+- **key:** UUID of a task already in the database. **If key is provided, all fields other than index will be ignored**
 
 #### Optional
 - **description:** Brief description of the task
