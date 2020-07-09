@@ -26,7 +26,14 @@ https://hub.docker.com/r/codalab/competitions-v2-compute-worker/tags
 ## Run Compute Worker
 Once the image is pulled, run the compute worker like so:
 ```
-docker run -v /var/run/docker.sock:/var/run/docker.sock --env BROKER_URL=pyamqp://rabbit-user:rabbit-password@<codalab_host>:<rabbit_port>// -d --restart unless-stopped --log-opt max-size=1m --log-opt max-file=3 codalab/competitions-v2-compute-worker
+docker run \
+    -v /var/run/docker.sock:/var/run/docker.sock \
+    --env BROKER_URL=pyamqp://rabbit-user:rabbit-password@<codalab_host>:<rabbit_port>// \
+    -d \
+    --restart unless-stopped \
+    --log-opt max-size=1m \
+    --log-opt max-file=3 \
+    codalab/competitions-v2-compute-worker
 ```
 
 Make sure to replace `<codalab_host>` with the DNS/IP of your Codalab server, `<rabbit_port>` with the port you are using for rabbit. Usually you can just obtain the full broker URL from the queue management page and use that however.
