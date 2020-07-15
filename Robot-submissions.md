@@ -1,11 +1,9 @@
 This script is designed to test the Robot Submissions feature. Robot users should be able to submit to bot-enabled competitions without being admitted as a participant.
 
 
-# TODO:
-- [ ] Add `get_competition_details.py` details
+# Using the Script:
 
-
-### Using the Script:
+## Setup:
 
 * Create a competition with robot submissions enabled
 
@@ -15,7 +13,25 @@ This script is designed to test the Robot Submissions feature. Robot users shoul
 
 ![Admin Page Is Bot Checkbox](https://user-images.githubusercontent.com/39388873/87486786-e9968480-c5f0-11ea-997f-b3a875f7f7d1.jpeg)
 
-* Inside the [example script](https://github.com/codalab/competitions-v2/blob/develop/src/example_scripts/example_submission.py), configure these options:
+---
+
+## get_competition_details.py:
+
+* Run the [`get_competition_details`](https://github.com/codalab/competitions-v2/blob/develop/src/example_scripts/get_competition_details.py) script with no arguments.
+
+* Find the competition you want to test on.
+
+* Run the `get_competition_details` script again with the competition id as the only argument.
+
+* Find the phase you want to test on.
+
+* Use the phase id to configure `example_submission.py`.
+
+---
+
+## example_submission.py:
+
+* Inside the [`example_submission.py`](https://github.com/codalab/competitions-v2/blob/develop/src/example_scripts/example_submission.py) script, configure these options:
 
 ![Submission Example Options](https://user-images.githubusercontent.com/39388873/87486998-632e7280-c5f1-11ea-9103-3a9f2b5b14b2.png)
 
