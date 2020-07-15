@@ -1,5 +1,10 @@
 This script is designed to test the Robot Submissions feature. Robot users should be able to submit to bot-enabled competitions without being admitted as a participant.
 
+
+# TODO:
+- [ ] Add `get_competition_details.py` details
+
+
 ### Using the Script:
 
 * Create a competition with robot submissions enabled
