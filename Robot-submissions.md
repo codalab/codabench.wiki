@@ -6,6 +6,8 @@ This script is designed to test the Robot Submissions feature. Robot users shoul
 ## Setup:
 
 * Create a competition with robot submissions enabled
+  [Example competition bundle](https://github.com/codalab/competitions-v2/blob/develop/src/tests/functional/test_files/competition.zip)
+
 
 ![Edit Competition Page Allow Bots Checkbox](https://user-images.githubusercontent.com/39388873/87486437-3037af00-c5f0-11ea-8edf-e758c969ab84.jpeg)
 
