@@ -41,6 +41,6 @@ This script is designed to test the Robot Submissions feature. Robot users shoul
 
 * `PHASE_ID` should correspond with the phase being tested on.
 
-* `SUBMISSION_ZIP_PATH` should be changed if testing on anything but the default "Classify Wheat Seeds" competition.
+* `SUBMISSION_ZIP_PATH` should be changed if testing on anything but the default "Classify Wheat Seeds" competition. Some Example Competitions and submissions can be found [here](https://github.com/codalab/competitions-v2/tree/develop/src/tests/functional/test_files).
 
 * Run this script in a python3 environment with requests installed.
