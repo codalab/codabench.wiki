@@ -6,6 +6,7 @@ Welcome to the competitions-v2 wiki!
  - [Task & Dataset Management](https://github.com/codalab/competitions-v2/wiki/Task-&-Dataset-Management)
  - [Competition Creation: Form](https://github.com/codalab/competitions-v2/wiki/Competition-Creation:-Form)
  - [Competition Creation: Bundle](https://github.com/codalab/competitions-v2/wiki/Competition-Creation:-Bundle)
+ - [Dataset competition creation and participate instruction](https://github.com/codalab/competitions-v2/wiki/Dataset-competition-creation-and-participate-instruction)
  - [Leaderboard Features](https://github.com/codalab/competitions-v2/wiki/Leaderboard-Functionality)
 
 ### Organizer Information:
