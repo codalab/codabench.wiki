@@ -2,7 +2,7 @@
 This page focuses on how to create a dataset contest via bundle and make submission for dataset competition
 
 # Overall process
-The brief process can be summarized in the following diagra![](https://github.com/AuroraLauu/gitlecture/blob/master/0.png)
+The brief process can be summarized in the following diagram![](https://github.com/AuroraLauu/gitlecture/blob/master/0.png)
 
 There are two main parts:
 - the contest organizer creates the dataset competition by upload bundle(ps:For more information on how to create a contest via bundle, and the definition of bundle, you can refer to this link [Competition-Creation:-Bundle](https://github.com/codalab/competitions-v2/wiki/Competition-Creation:-Bundle))
