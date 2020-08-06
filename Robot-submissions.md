@@ -28,7 +28,11 @@ This script is designed to test the Robot Submissions feature. Robot users shoul
 
 * Find the phase you want to test on.
 
-* Use the phase id to configure `example_submission.py`.
+* If you want to use the task selection feature, run the script again with the competition id as the first argument and the phase id as the second argument.
+
+* Select the task you would like to run your submission on.
+
+* Use the phase id and task ids to configure `example_submission.py`.
 
 ---
 
@@ -36,7 +40,7 @@ This script is designed to test the Robot Submissions feature. Robot users shoul
 
 * Inside the [`example_submission.py`](https://github.com/codalab/competitions-v2/blob/develop/src/example_scripts/example_submission.py) script, configure these options:
 
-![Submission Example Options](https://user-images.githubusercontent.com/39388873/87486998-632e7280-c5f1-11ea-9103-3a9f2b5b14b2.png)
+![Submission Example Options](https://user-images.githubusercontent.com/39388873/89591433-03497700-d7ff-11ea-8016-517408ba4a4a.png)
 
 * `CODALAB_URL` can be changed if not testing locally.
 
@@ -44,6 +48,20 @@ This script is designed to test the Robot Submissions feature. Robot users shoul
 
 * `PHASE_ID` should correspond with the phase being tested on.
 
+* `TASK_LIST` can be used to submit to specific tasks on a phase. If left blank, the submission will run on all tasks.
+
 * `SUBMISSION_ZIP_PATH` should be changed if testing on anything but the default "Classify Wheat Seeds" competition. An example submission can be found [here](https://github.com/codalab/competitions-v2/blob/develop/src/tests/functional/test_files/submission.zip).
 
 * Run this script in a python3 environment with requests installed.
+
+---
+
+## get_submission_details.py
+
+* Run the [`get_submission_details.py`](https://github.com/codalab/competitions-v2/blob/develop/src/example_scripts/get_submission_details.py) script with the ID of the phase containing the desired submission as the first argument.
+
+* Find the ID of the desired submission.
+
+* Run the `get_submission_details.py` script again with the desired submission ID as the second argument.
+
+* The output of the script should be a submission object and a submission `get_details` object. This data can be used view scores, get prediction results, ect.
