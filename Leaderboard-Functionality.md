@@ -70,3 +70,6 @@ So we sort the submissions by the primary column, (Max Accuracy) and then by col
 
 ## Hidden Leaderboard
 If a leaderboard is marked as hidden, it will not be visible to participants in the competition. It will only be visible to platform administrators, competition administrators, and competition collaborators.
+
+## Downloading Leaderboard Data
+If an administrators, competition administrators, and competition collaborators would like to download the current leaderboard data, they will have access to a button labeled "CSV" on the leaderboard page. This is send a ZIP file back. Each CSV file inside will be titled with the name of the leaderboard. The first row of the CSV is the title for each column followed by all the submissions on the leaderboard.
