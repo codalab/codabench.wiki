@@ -73,3 +73,4 @@ If a leaderboard is marked as hidden, it will not be visible to participants in 
 
 ## Downloading Leaderboard Data
 If an administrators, competition administrators, and competition collaborators would like to download the current leaderboard data, they will have access to a button labeled "CSV" on the leaderboard page. This is send a ZIP file back. Each CSV file inside will be titled with the name of the leaderboard. The first row of the CSV is the title for each column followed by all the submissions on the leaderboard.
+This can be access directly through the api by sending a GET request to `[HOSTNAME]/api/competitions/'ID'/get_csv` where 'ID' is the competition ID.
