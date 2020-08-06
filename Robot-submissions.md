@@ -20,7 +20,13 @@ This script is designed to test the Robot Submissions feature. Robot users shoul
 
 ## get_competition_details.py:
 
-* Run the [`get_competition_details`](https://github.com/codalab/competitions-v2/blob/develop/src/example_scripts/get_competition_details.py) script with no arguments.
+* Inside the [`get_competition_details`](https://github.com/codalab/competitions-v2/blob/develop/src/example_scripts/get_competition_details.py) script, configure these options:
+
+![image](https://user-images.githubusercontent.com/39388873/89593505-32aeb280-d804-11ea-9262-7594958f1cfe.png)
+
+* `CODALAB_URL` can be changed if not testing locally.
+
+* Run the `get_competition_details` script with no arguments.
 
 * Find the competition you want to test on.
 
@@ -58,7 +64,15 @@ This script is designed to test the Robot Submissions feature. Robot users shoul
 
 ## get_submission_details.py
 
-* Run the [`get_submission_details.py`](https://github.com/codalab/competitions-v2/blob/develop/src/example_scripts/get_submission_details.py) script with the ID of the phase containing the desired submission as the first argument.
+* Configure the [`get_submission_details.py`](https://github.com/codalab/competitions-v2/blob/develop/src/example_scripts/get_submission_details.py) options before running.
+
+![Submission Details Options](https://user-images.githubusercontent.com/39388873/89593680-a0f37500-d804-11ea-9bc0-88e4b7ca94e7.png)
+
+* `CODALAB_URL` can be changed if not testing locally.
+
+* `USERNAME` and `PASSWORD` should correspond with the user being tested.
+
+* Run the `get_submission_details.py` script with the ID of the phase containing the desired submission as the first argument.
 
 * Find the ID of the desired submission.
 
