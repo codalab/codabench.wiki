@@ -72,10 +72,12 @@ This script is designed to test the Robot Submissions feature. Robot users shoul
 
 * `USERNAME` and `PASSWORD` should correspond with the user being tested.
 
-* Run the `get_submission_details.py` script with the ID of the phase containing the desired submission as the first argument.
+* Run the `get_submission_details.py --phase <id>` script with the ID of the phase containing the desired submission.
 
 * Find the ID of the desired submission.
 
-* Run the `get_submission_details.py` script again with the desired submission ID as the second argument.
+* Run the `get_submission_details.py --submission <id>` script with the desired submission ID.
+   * The output of the script should be a submission object and a submission `get_details` object. This data can be used view scores, get prediction results, ect.
 
-* The output of the script should be a submission object and a submission `get_details` object. This data can be used view scores, get prediction results, ect.
+* Run the `get_submission_details.py --submission <id> -v` to save a zip containing previous info plus the original submission and logs.
+   * `--output <PATH>` can be used to choose where to save the zip file. Otherwise it will be saved in the current directory.
