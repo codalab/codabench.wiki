@@ -134,6 +134,22 @@ solutions:
     - 0
 ```
 
+## Fact Sheet
+### Optional
+- **fact_sheet:** JSON for asking metadata questions about each submission when they are submitted
+   - **Boolean:** "<KEY>": [true, false],
+   - **Text Field:** "<KEY>": "",
+   - **Selection:** "<KEY>": ["Value1","Value2","Value3",...,"ValueN"]
+```yaml
+fact_sheet:
+    {
+    "is_something": [true, false],
+    "any_choice": "",
+    "multiple_choice": ["option1","option2","option3","other"]
+    }
+```
+
+
 ## Leaderboards
 ### Leaderboard Details
 #### Required
