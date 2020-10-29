@@ -140,6 +140,7 @@ solutions:
    - **Boolean:** "<KEY>": [true, false],
    - **Text Field:** "<KEY>": "",
    - **Selection:** "<KEY>": ["Value1","Value2","Value3",...,"ValueN"]
+     - TIP: If you want this selection you can add "" as on option. ex. ["", "Value1", ...]
 ```yaml
 fact_sheet:
     {
