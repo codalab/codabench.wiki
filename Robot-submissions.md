@@ -20,7 +20,7 @@ This script is designed to test the Robot Submissions feature. Robot users shoul
 
 ## get_competition_details.py:
 
-* Inside the [`get_competition_details.py`](https://github.com/codalab/competitions-v2/blob/develop/docs/example_scripts/get_competition_details.py) script, configure these options:
+* Inside the [`get_competition_details.py`](https://github.com/codalab/competitions-v2/blob/develop/src/example_scripts/get_competition_details.py) script, configure these options:
 
 ![image](https://user-images.githubusercontent.com/39388873/89593505-32aeb280-d804-11ea-9262-7594958f1cfe.png)
 
@@ -44,7 +44,7 @@ This script is designed to test the Robot Submissions feature. Robot users shoul
 
 ## example_submission.py:
 
-* Inside the [`example_submission.py`](https://github.com/codalab/competitions-v2/blob/develop/docs/example_scripts/example_submission.py) script, configure these options:
+* Inside the [`example_submission.py`](https://github.com/codalab/competitions-v2/blob/develop/src/example_scripts/example_submission.py) script, configure these options:
 
 ![Submission Example Options](https://user-images.githubusercontent.com/39388873/89591433-03497700-d7ff-11ea-8016-517408ba4a4a.png)
 
@@ -64,7 +64,7 @@ This script is designed to test the Robot Submissions feature. Robot users shoul
 
 ## get_submission_details.py
 
-* Configure the [`get_submission_details.py`](https://github.com/codalab/competitions-v2/blob/develop/docs/example_scripts/get_submission_details.py) options before running.
+* Configure the [`get_submission_details.py`](https://github.com/codalab/competitions-v2/blob/develop/src/example_scripts/get_submission_details.py) options before running.
 
 ![Submission Details Options](https://user-images.githubusercontent.com/39388873/89593680-a0f37500-d804-11ea-9bc0-88e4b7ca94e7.png)
 
