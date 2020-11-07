@@ -94,6 +94,8 @@ Robot users have the unique permission to rerun anyone's submission on a specifi
 
 * `USERNAME` and `PASSWORD` should correspond with the user being tested.
 
+#### Running the script
+
 1. Create a competition that allows robots, and create a user marked as a robot
    user. Use that username and password below.
 
