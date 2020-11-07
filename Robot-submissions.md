@@ -103,16 +103,18 @@ Robot users have the unique permission to rerun anyone's submission on a specifi
 
 3. Review this script and edit the applicable variables, like...
 
+    ```
     CODALAB_URL
     USERNAME
     PASSWORD
     ...
+    ```
 
 
 4. Execute the contents of this script with no additional command line arguments with
    the command shown below:
 
-    ./rerun_submission.py
+    `./rerun_submission.py`
 
    The script is built to assist the user in the selection of the submission that will be re-run.
 
@@ -120,7 +122,7 @@ Robot users have the unique permission to rerun anyone's submission on a specifi
 5. After selecting a submission id from the list shown in the previous step, add that id to
    the command as a positional argument as shown below.
 
-    ./rerun_submission.py 42
+    `./rerun_submission.py 42`
 
    The script will assist the user in the selection of a task id.
 
@@ -130,4 +132,4 @@ Robot users have the unique permission to rerun anyone's submission on a specifi
 
    e.g.
 
-   ./rerun_submission.py 42 a217a322-6ddf-400c-ac7d-336a42863724
+   `./rerun_submission.py 42 a217a322-6ddf-400c-ac7d-336a42863724`
