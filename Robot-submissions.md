@@ -81,3 +81,53 @@ This script is designed to test the Robot Submissions feature. Robot users shoul
 
 * Run the `get_submission_details.py --submission <id> -v` to save a zip containing previous info plus the original submission and logs.
    * `--output <PATH>` can be used to choose where to save the zip file. Otherwise it will be saved in the current directory.
+---
+
+## rerun_submission.py
+Robot users have the unique permission to rerun anyone's submission on a specific task. This enables clinicians to test pre-made solutions on private datasets that exist on tasks that have no competition.
+
+* Configure the [`rerun_submission.py`](https://github.com/codalab/competitions-v2/blob/develop/docs/example_scripts/rerun_submission.py) options before running.
+
+![Rerun Submission Options](https://user-images.githubusercontent.com/39388873/89593680-a0f37500-d804-11ea-9bc0-88e4b7ca94e7.png)
+
+* `CODALAB_URL` can be changed if not testing locally.
+
+* `USERNAME` and `PASSWORD` should correspond with the user being tested.
+
+1. Create a competition that allows robots, and create a user marked as a robot
+   user. Use that username and password below.
+
+
+2. Get into a python3 environment with requests installed
+
+
+3. Review this script and edit the applicable variables, like...
+
+    CODALAB_URL
+    USERNAME
+    PASSWORD
+    ...
+
+
+4. Execute the contents of this script with no additional command line arguments with
+   the command shown below:
+
+    ./rerun_submission.py
+
+   The script is built to assist the user in the selection of the submission that will be re-run.
+
+
+5. After selecting a submission id from the list shown in the previous step, add that id to
+   the command as a positional argument as shown below.
+
+    ./rerun_submission.py 42
+
+   The script will assist the user in the selection of a task id.
+
+
+6. After selecting both a submission id and a task id, run the command again with both arguments to
+   see a demonstration of a robot user re-running a submission on a specific task.
+
+   e.g.
+
+   ./rerun_submission.py 42 a217a322-6ddf-400c-ac7d-336a42863724
