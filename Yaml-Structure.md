@@ -136,18 +136,67 @@ solutions:
 
 ## Fact Sheet
 ### Optional
-- **fact_sheet:** JSON for asking metadata questions about each submission when they are submitted
-   - **Boolean:** "<KEY>": [true, false],
-   - **Text Field:** "<KEY>": "",
-   - **Selection:** "<KEY>": ["Value1","Value2","Value3",...,"ValueN"]
-     - TIP: If you want this selection to be optional you can add "" as an option. ex. ["", "Value1", ...]
+JSON for asking metadata questions about each submission when they are submitted
+- **KEY:** Programmatic name for a response. Should not contain any whitespace.
+- **QUESTION TYPE:**
+   - **"checkbox":** Prompts the user with a checkbox for a yes/no or true/false type question
+      - **_Required_ SELECTION**: [true, false]
+    - **"text":**: Prompts the user with a text box to write a response.
+      - **_Required_ SELECTION**: ""
+      - `"is_required": "false"` will allow the user not to submit a response. Otherwise, the user will have to type something.
+    - **"select":** Gives the user a dropdown to select a value from.
+      - **SELECTION**: Give an array of comma separated values that the user can select from: ["Value1","Value2","Value3",...,"ValueN"]
+      - TIP: If you want this selection to be optional you can add "" as an option. ex. ["", "Value1", ...] and set `"is_required": "false"`
+- `is_on_leaderboard:` setting this to "true" will show this response on the leaderboard along with their submission.
+
+### Structure
 ```yaml
-fact_sheet:
-    {
-    "is_something": [true, false],
-    "any_choice": "",
-    "multiple_choice": ["option1","option2","option3","other"]
+fact_sheet: {
+    "[KEY]": {
+        "key": "[KEY]",
+        "type": "[QUESTION TYPE]",
+        "title": "[DISPLAY NAME]",
+        "selection": [SELECTION],
+        "is_required": ["true" OR "false"],
+        "is_on_leaderboard": ["true" OR "false"]
+}
+```
+
+```yaml
+fact_sheet: {
+    "bool_question": {
+        "key": "bool_question",
+        "type": "checkbox",
+        "title": "boolean",
+        "selection": [True, False],
+        "is_required": "false",
+        "is_on_leaderboard": "false"
+    },
+    "text_question": {
+        "key": "text_question",
+        "type": "text",
+        "title": "text",
+        "selection": "",
+        "is_required": "false",
+        "is_on_leaderboard": "false"
+    },
+    "text_required": {
+        "key": "text_required",
+        "type": "text",
+        "title": "text",
+        "selection": "",
+        "is_required": "true",
+        "is_on_leaderboard": "false"
+    },
+    "selection": {
+        "key": "selection",
+        "type": "select",
+        "title": "selection",
+        "selection": ["", "v1", "v2", "v3"],
+        "is_required": "false",
+        "is_on_leaderboard": "true"
     }
+}
 ```
 
 
