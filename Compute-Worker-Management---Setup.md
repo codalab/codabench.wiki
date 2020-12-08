@@ -29,6 +29,7 @@ Once the image is pulled, run the compute worker like so:
 docker run \
     -v /var/run/docker.sock:/var/run/docker.sock \
     --env BROKER_URL=pyamqp://rabbit-user:rabbit-password@<codalab_host>:<rabbit_port>// \
+    --name compute_worker \
     -d \
     --restart unless-stopped \
     --log-opt max-size=1m \
