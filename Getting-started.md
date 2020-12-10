@@ -20,8 +20,10 @@ This getting started tutorial shows a **simple example** of how to create a comp
 
 1. MAKE CHANGES
 	- Click on the **Edit** gray button at the top the enter the editor.
-	- Change the logo (to another png of jpg file).
-	- Save your changes and observe that the logo changed.
+	- Make a small change, e.g. change the logo (to another png of jpg file).
+        - If you want to make your competition visible to all, you must publish it by checking the **Publish** box at the very bottom of the editor **Details** page.
+	- Save your changes and verify that they have become effective.
+        - If you published your competition, it should now be visible when you are not logged in, at the URL of your competition page.
 
 You are done with this simple tutorial.
 Next, check the more [advanced tutorial](https://github.com/codalab/competitions-v2/tree/develop/docs/tutorial).
