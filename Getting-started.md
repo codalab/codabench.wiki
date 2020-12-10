@@ -12,18 +12,22 @@ This getting started tutorial shows a **simple example** of how to create a comp
 	- Click the green **Upload** button at the top right.
 	- Upload the (zipped) sample competition bundle => this will create your competition. It should look like {THIS}.
 
+1. MAKE CHANGES
+	- Click on the **Edit** gray button at the top the enter the editor.
+	- Make a small change, e.g. change the logo (to another png of jpg file).
+        - Check the start and end dates are OK in the **Phases** page (if the competition is terminated, you will not be able to make submissions).
+	- Save your changes and verify that they have become effective.
+
 1. MAKE A SUBMISSION
 	- In your competition page, go to the tab **My submissions**
 	- Submit the (zipped) sample submission bundle you downloaded.
 	- When your submission finishes, go to the **Result tab** to check it shows up on the leaderboard.
         - Warning: in some competitions, submissions sucessfully processed do not automatically get pushed the the 
 
-1. MAKE CHANGES
-	- Click on the **Edit** gray button at the top the enter the editor.
-	- Make a small change, e.g. change the logo (to another png of jpg file).
+1. PUBLISH YOUR COMPETITION
         - If you want to make your competition visible to all, you must publish it by checking the **Publish** box at the very bottom of the editor **Details** page.
-	- Save your changes and verify that they have become effective.
-        - If you published your competition, it should now be visible when you are not logged in, at the URL of your competition page.
+        - If you publish your competition, it should now be visible when you are not logged in, at the URL of your competition page.
+
 
 You are done with this simple tutorial.
 Next, check the more [advanced tutorial](https://github.com/codalab/competitions-v2/tree/develop/docs/tutorial).
