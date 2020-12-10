@@ -14,8 +14,9 @@ This getting started tutorial shows a **simple example** of how to create a comp
 
 1. MAKE CHANGES
 	- Click on the **Edit** gray button at the top the enter the editor.
-	- Make a small change, e.g. change the logo (to another png of jpg file).
-        - Check the start and end dates are OK in the **Phases** page (if the competition is terminated, you will not be able to make submissions).
+	- Make small changes:
+        - change the logo in the **Details** tab to another png of jpg file.
+        - change the end date in the **Phases** tab: if the competition is terminated, you will not be able to make submissions.
 	- Save your changes and verify that they have become effective.
 
 1. MAKE A SUBMISSION
