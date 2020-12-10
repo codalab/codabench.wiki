@@ -1,6 +1,6 @@
 [Codabench](https://codabench.org) is an upgraded version of the [Codalab](https://competitions.codalab.org/) plaform, allowing you to create either **competitions** or **benchmarks**. A benchmark is essentially an **ever-lasting competition** with **multiple tasks**, for which a participant can make **multiple entries** in the result table.
 
-This getting started tutorial shows a **simple example** of how to create a competition. Advanced users should check [[fancier examples](https://github.com/codalab/competitions-v2/tree/codabench/sample_bundle/src/tests/functional/test_files/AutoWSL_sample)] and [[the full documentation](https://github.com/codalab/competitions-v2/wiki)])).
+This getting started tutorial shows a **simple example** of how to create a competition. Advanced users should check [fancier examples](https://github.com/codalab/competitions-v2/tree/codabench/sample_bundle/src/tests/functional/test_files/AutoWSL_sample) and [the full documentation](https://github.com/codalab/competitions-v2/wiki).
 
 1. GET READY
 	- Create a [Codabench](https://codabench.org) account (if not done yet)
@@ -10,7 +10,7 @@ This getting started tutorial shows a **simple example** of how to create a comp
 1. CREATE A COMPETITION 
 	- From the front page of [Codabench](https://codabench.org), in the top menu, go to the **Benchmark > Management** 
 	- Click the green **Upload** button at the top right.
-	- Upload the (zipped) sample competition bundle => this will create your competition. It should look like {THIS}.
+	- Upload the (zipped) sample competition bundle => this will create your competition. It should look like [THIS](https://www.codabench.org/competitions/206/).
 
 1. MAKE CHANGES
 	- Click on the **Edit** gray button at the top the enter the editor.
