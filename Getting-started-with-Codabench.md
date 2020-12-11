@@ -23,7 +23,7 @@ This getting started tutorial shows a **simple example** of how to create a comp
 	- In your competition page, go to the tab **My submissions**
 	- Submit the (zipped) sample submission bundle you downloaded.
 	- When your submission finishes, go to the **Result tab** to check it shows up on the leaderboard.
-        - Warning: in some competitions, submissions sucessfully processed do not automatically get pushed the the 
+        - Warning: in some competitions, submissions successfully processed do not automatically get pushed to the leaderboard,  
 
 1. PUBLISH YOUR COMPETITION
         - If you want to make your competition visible to all, you must publish it by checking the **Publish** box at the very bottom of the editor **Details** page.
