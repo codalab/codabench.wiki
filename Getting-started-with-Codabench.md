@@ -1,4 +1,4 @@
-[Codabench](https://codabench.org) is an upgraded version of the [Codalab](https://competitions.codalab.org/) plaform, allowing you to create either **competitions** or **benchmarks**. A benchmark is essentially an **ever-lasting competition** with **multiple tasks**, for which a participant can make **multiple entries** in the result table.
+[Codabench](https://codabench.org) (also known as Codalab-competitions v2) is an upgraded version of the [Codalab-competitions v1](https://competitions.codalab.org/) plaform, allowing you to create either **competitions** or **benchmarks**. A benchmark is essentially an **ever-lasting competition** with **multiple tasks**, for which a participant can make **multiple entries** in the result table.
 
 This getting started tutorial shows a **simple example** of how to create a competition. Advanced users should check [fancier examples](https://github.com/codalab/competitions-v2/tree/codabench/sample_bundle/src/tests/functional/test_files/AutoWSL_sample) and [the full documentation](https://github.com/codalab/competitions-v2/wiki).
 
