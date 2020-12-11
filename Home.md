@@ -10,6 +10,7 @@ Welcome to the competitions-v2 wiki!
  - [Leaderboard Features](https://github.com/codalab/competitions-v2/wiki/Leaderboard-Functionality)
 
 ### Organizer Information:
+ - [Getting started tutorial](https://github.com/codalab/competitions-v2/wiki/Getting-started-with-Codabench)
  - [Competition YAML Structure](https://github.com/codalab/competitions-v2/wiki/Yaml-Structure)
  - [Competition Bundle Structure](https://github.com/codalab/competitions-v2/wiki/Competition-Bundle-Structure)
  - [Compute Worker Management & Setup](https://github.com/codalab/competitions-v2/wiki/Compute-Worker-Management---Setup)
