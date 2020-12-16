@@ -16,6 +16,8 @@ Welcome to the competitions-v2 wiki!
  - [Compute Worker Management & Setup](https://github.com/codalab/competitions-v2/wiki/Compute-Worker-Management---Setup)
  - [Admin Features](https://github.com/codalab/competitions-v2/wiki/Admin-Features)
  - [Competition examples](https://github.com/codalab/competition-examples/tree/master/v2)
+ - [Advanced Tutorial](https://github.com/codalab/competitions-v2/wiki/Advanced-Tutorial)
+ - [Example: Cancer Benchmarks](https://github.com/codalab/competitions-v2/wiki/Cancer-Benchmarks)
 
 ### Codalab Platform Technical Information + Management:
 
