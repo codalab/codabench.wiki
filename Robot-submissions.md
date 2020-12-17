@@ -1,5 +1,109 @@
 This script is designed to test the Robot Submissions feature. Robot users should be able to submit to bot-enabled competitions without being admitted as a participant.
 
+## Overview
+This article will explain to you how to make a robot submission on your local computer, and how to present the results on the LeaderBoard.
+
+## Pre-requisite
+- python3
+- demo bundle: autowsl
+- github download url: https://github.com/codalab/competitions-v2/tree/codabench/sample_bundle/src/tests/functional/test_files/AutoWSL_sample
+![demo bundle](https://user-images.githubusercontent.com/50364579/102425038-7d102d80-4047-11eb-9d67-4590426e91f0.png)
+- download robot submission sample script here: [link](https://github.com/codalab/competitions-v2/tree/develop/docs/example_scripts)
+
+brief description for demo bundle
+- `code_submission`: It contains the sample bundle for the code submission and the code solution for the submission.
+ - `auto_wsl_code_submission.zip`:This bundle is used for making submission.
+ - `new_v18_code_mul_mul.zip`：The bundle is multiple phases, each phase has multiple tasks, and between these tasks, they share the same scoring program, that is, there is no need to copy multiple scoring program for hardcode.
+ - `new_v18_code_mul_mul_sep_scoring.zip`：This bundle is multiple phases, with multiple tasks under each phase, multiple tasks under each phase share a scoring program that is exclusive to their particular phase.
+ - `new_v18_code_sin_mul.zip`: This is the sample bundle of a single phase multi-task that shares the same scoring program.
+![image](https://user-images.githubusercontent.com/50364579/102425514-73d39080-4048-11eb-8689-c21d6d1ae4ac.png)
+
+- `dataset_submission`: It contains the sample bundle for data submission and the corresponding dataset solution for submission.
+ - `AutoWSL_dataset_submission.zip`：This is the bundle used for dataset submissions.
+ - `new_v18_dataset_mul_mul.zip`:This is a multi-phase, each phase has multiple tasks below the sample bundle, multiple tasks, using the same scoring program, do not need to copy multiple scoring program for hardcode
+ - `new_v18_dataset_mul_mul_sep_scoring.zip`：This is a multi-phase, each phase has multiple tasks below the sample bundle, the task between the different phases, using a different scoring program, that is, each phase has its own independent scoring program.
+ - `new_v18_dataset_sin_mul.zip`：This is a sample bundle of single-phase multi-task commit datasets.
+![image](https://user-images.githubusercontent.com/50364579/102425665-b72dff00-4048-11eb-9b65-caa05e2f409d.png)
+
+## Getting started
+
+### Upload a bundle
+Use the sample bundle provided above to upload the bundle and create a competition
+![image](https://user-images.githubusercontent.com/50364579/102425747-e8a6ca80-4048-11eb-9d2d-09a59f63df09.png)
+
+### Set the competition to allow robot submissions
+On the created competition page, click the EDIT button
+![image](https://user-images.githubusercontent.com/50364579/102425807-08d68980-4049-11eb-96ef-2220a7a70bda.png)
+Then click on the Participation tab, then scroll down to the bottom and click on Allow robot submission and click SAVE button.
+![image](https://user-images.githubusercontent.com/50364579/102425846-20157700-4049-11eb-93ed-e38e4db91611.png)
+![image](https://user-images.githubusercontent.com/50364579/102425904-43d8bd00-4049-11eb-86c2-870d743baa00.png)
+
+After the above steps are done, the Competition is allowed for making robot submission.
+
+### Set yourself to Is bot
+[link](https://www.codabench.org/admin/)
+Go to the backend administration page, PROFILES tab bar below the user
+![image](https://user-images.githubusercontent.com/50364579/102426012-7b476980-4049-11eb-96f9-f88d716ed4ea.png)
+![image](https://user-images.githubusercontent.com/50364579/102426040-8a2e1c00-4049-11eb-9477-3b1b128ef0ef.png)
+Check the `is bot` box, click save, and you can proceed with your robot submission normally!
+
+### Change CODALAB_URL address
+change CODALAB_URL address in following scripts:`get_competition_details.py`, `example_submission.py`, `get_submission_details.py`
+CODALAB_URL = 'https://www.codabench.org/'
+
+### Choose the competition
+Run the following command on the command line: `python3 get_competition_details.py`
+What you're about to see is something like this
+![image](https://user-images.githubusercontent.com/50364579/102426221-e5600e80-4049-11eb-95ed-3abf37ffd1d5.png)
+Choose the id of the competition you are interested in, for example 127.
+![image](https://user-images.githubusercontent.com/50364579/102426259-f6a91b00-4049-11eb-8e73-54bcd0514099.png)
+Run the script again with the competition id as a parameter
+`python3 get_competition_details.py 127`
+Then you will see the following
+![image](https://user-images.githubusercontent.com/50364579/102426306-0c1e4500-404a-11eb-8e0a-a056cd9ffdab.png)
+You can select the phase id you're interested in, then use it as the second argument and run the script again, this time you'll get the task information associated with that phase.
+`python3 get_competition_details.py 127 215`
+![image](https://user-images.githubusercontent.com/50364579/102426338-1f311500-404a-11eb-9a85-42cfa7b4f34c.png)
+
+### Making submission
+Inside the `example_submission.py` script, configure these options:
+![image](https://user-images.githubusercontent.com/50364579/102426374-340da880-404a-11eb-8bf0-e62498560c38.png)
+- `CODALAB_URL` can be changed if not testing locally.
+- `USERNAME` and `PASSWORD` should correspond with the user being tested.
+- `PHASE_ID` should correspond with the phase being tested on.
+- `TASK_LIST` can be used to submit to specific tasks on a phase. If left blank, the submission will run on all tasks.
+- `SUBMISSION_ZIP_PATH` You can fill in the absolute path of the submission directly.
+
+The idea here is that I'm going to test all the tasks below the competition with phase id `215`.
+Then run the script.
+`python3 example_submission.py`
+![image](https://user-images.githubusercontent.com/50364579/102426590-91095e80-404a-11eb-9b13-3b04b6d7c05d.png)
+You can see that you have successfully submitted the submission bundle.
+
+### View submission details
+Configure the` get_submission_details.py` options before running.
+![image](https://user-images.githubusercontent.com/50364579/102426640-a9797900-404a-11eb-9d28-12fe9b6e9544.png)
+- `CODALAB_URL` can be changed if not testing locally.
+- `USERNAME` and `PASSWORD` should correspond with the user being tested.
+Run the `get_submission_details`.py script with the ID of the phase containing the desired submission as the first argument.
+
+Since we chose `215` for our phase id above, we'll choose `215` here.
+
+Then run the script.
+`python3 get_submission_details.py 215`
+![image](https://user-images.githubusercontent.com/50364579/102426710-d29a0980-404a-11eb-9ec7-cb9c1d5cb732.png)
+Find the ID of the desired submission. For example, `542`.
+
+Then run the script.
+`python3 get_submission_details.py 215 542`
+![image](https://user-images.githubusercontent.com/50364579/102426762-e7769d00-404a-11eb-9f11-9df1039225a2.png)
+
+### Finally
+Finally, you can go to the competition page, add your submission, and add it to the LeaderBoard!
+![image](https://user-images.githubusercontent.com/50364579/102426802-007f4e00-404b-11eb-88c2-305bcb789a5c.png)
+On the LeaderBoard, you can see the score details of each of your tasks.
+![image](https://user-images.githubusercontent.com/50364579/102426823-0d9c3d00-404b-11eb-8068-d8fe454dcec2.png)
+
 
 # Using the Scripts:
 
