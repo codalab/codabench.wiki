@@ -23,18 +23,50 @@ docker pull codalab/competitions-v2-compute-worker
 That will pull the latest image for the v2 worker. For specific versions see the docker hub page at:
 https://hub.docker.com/r/codalab/competitions-v2-compute-worker/tags
 
-## Run Compute Worker
-Once the image is pulled, run the compute worker like so:
+
+## Start CPU worker
+
+Make a file `.env` and put this in it:
 ```
-docker run \
-    -v /var/run/docker.sock:/var/run/docker.sock \
-    --env BROKER_URL=pyamqp://rabbit-user:rabbit-password@<codalab_host>:<rabbit_port>// \
-    --name compute_worker \
-    -d \
-    --restart unless-stopped \
-    --log-opt max-size=1m \
-    --log-opt max-file=3 \
-    codalab/competitions-v2-compute-worker
+# Queue URL
+BROKER_URL=<desired broker url>
+
+# Location to store submissions/cache -- absolute path!
+HOST_DIRECTORY=/your/path/to/codabench/storage
+
+# If SSL is enabled, then uncomment the following line
+#BROKER_USE_SSL=True
 ```
 
-Make sure to replace `<codalab_host>` with the DNS/IP of your Codalab server, `<rabbit_port>` with the port you are using for rabbit. Usually you can just obtain the full broker URL from the queue management page and use that however.
+NOTE `/your/path/to/codabench` -- this path needs to be volumed into `/codabench` on the worker, as you can 
+see below.
+
+```bash
+$ docker run \
+    -v /your/path/to/codabench/storage:/codabench \
+    -v /var/run/docker.sock:/var/run/docker.sock \
+    -d \
+    --env-file .env \
+    --restart unless-stopped \
+    --log-opt max-size=50m \
+    --log-opt max-file=3 \
+    codalab/competitions-v2-compute-worker:latest 
+```
+
+
+## Start GPU worker
+
+[nvidia installation instructions](https://github.com/NVIDIA/nvidia-docker#quickstart)
+
+```bash
+$ nvidia-docker run \
+    -v /your/path/to/codabench/storage:/codabench \
+    -v /var/run/docker.sock:/var/run/docker.sock \
+    -v /var/lib/nvidia-docker/nvidia-docker.sock:/var/lib/nvidia-docker/nvidia-docker.sock \
+    -d \
+    --env-file .env \
+    --restart unless-stopped \
+    --log-opt max-size=50m \
+    --log-opt max-file=3 \
+    codalab/competitions-v2-compute-worker:nvidia 
+```
