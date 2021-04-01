@@ -98,3 +98,73 @@ The following commands can help you debug
 ## Stop Service
 
 - execute command `sudo docker-compose down --volumes`
+
+## FAQs
+
+### Invalid HTTP method
+
+Exception detail(by using `sudo docker logs -f competitions-v2_django_1`)
+
+```java
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.8/site-packages/uvicorn/protocols/http/httptools_impl.py", line 165, in data_received
+    self.parser.feed_data(data)
+  File "httptools/parser/parser.pyx", line 193, in httptools.parser.parser.HttpParser.feed_data
+httptools.parser.errors.HttpParserInvalidMethodError: invalid HTTP method
+[2021-02-09 06:58:58 +0000] [14] [WARNING] Invalid HTTP request received.
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.8/site-packages/uvicorn/protocols/http/httptools_impl.py", line 165, in data_received
+    self.parser.feed_data(data)
+  File "httptools/parser/parser.pyx", line 193, in httptools.parser.parser.HttpParser.feed_data
+httptools.parser.errors.HttpParserInvalidMethodError: invalid HTTP method
+```
+
+![image](https://user-images.githubusercontent.com/50364579/113236785-28cc4900-92d8-11eb-8b2d-bbec05090788.png)
+
+Solution
+
+- first, modify the .env file and set `DJANGO_SETTINGS_MODULE=settings.develop`
+- then, restart services by using following docker-compose command
+    - sudo docker-compose down --volumes
+    - sudo docker-compose up -d
+
+### missing static resources(css/js)
+
+Solution: Change the value of the DEBUG parameter to True
+
+- `vi competitions-v2/src/settings/base.py`
+- `DEBUG = os.environ.get("DEBUG", True)`
+
+![image](https://user-images.githubusercontent.com/50364579/113236839-44375400-92d8-11eb-9c12-9d8654423662.png)
+
+- Also comment out the following code in `base.py`
+
+![image](https://user-images.githubusercontent.com/50364579/113236871-544f3380-92d8-11eb-86bf-05ffb9fac5d2.png)
+
+### CORS Error（could not upload bundle）
+
+Exception detail(by checkout google develop tools)
+
+```java
+botocore.exceptions.EndpointConnectionError: Could not connect to the endpoint URL: "[http://docker.for.mac.localhost:9000/private/dataset/2021-02-18-1613624215/24533cfc523e/competition.zip](http://docker.for.mac.localhost:9000/private/dataset/2021-02-18-1613624215/24533cfc523e/competition.zip)"
+```
+
+Solution: Set AWS_S3_ENDPOINT_URL to an address that is accessible to the external network
+
+- `vi competition-v2/.env`
+
+![image](https://user-images.githubusercontent.com/50364579/113236903-66c96d00-92d8-11eb-9186-2fac1b0a6918.png)
+
+Make sure the ip address and port number is accessible by external network, You can check this by :
+
+- `telnet {ip-address-filling-in AWS_S3_ENDPOINT_URL} {port-filling-in AWS_S3_ENDPOINT_URL}`
+- Make sure the firewall is closed on port 9000
+
+### Compute worker execution with insufficient privileges
+
+This issue may be encountered when starting a docker container in a compute worker, the problem is caused by the installation of snap docker（if you are using ubuntu）
+
+Solution
+
+- Uninstall snap docker
+- Install the official version of docker
