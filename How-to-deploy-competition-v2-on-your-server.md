@@ -160,6 +160,14 @@ Make sure the ip address and port number is accessible by external network, You 
 - `telnet {ip-address-filling-in AWS_S3_ENDPOINT_URL} {port-filling-in AWS_S3_ENDPOINT_URL}`
 - Make sure the firewall is closed on port 9000
 
+ps: This problem may also be caused by a bug in minio, you need to do the following steps
+
+- Upgrade the minio docker image to the latest version
+- delete the previous minio directory folder in your competition-v2 code under /var/minio directory
+- stop the current minio container
+- delete the current minio container and the corresponding image
+- re-execute docker-compose up -d 
+
 ### Compute worker execution with insufficient privileges
 
 This issue may be encountered when starting a docker container in a compute worker, the problem is caused by the installation of snap docker（if you are using ubuntu）
