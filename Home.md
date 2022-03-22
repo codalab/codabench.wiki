@@ -1,4 +1,4 @@
-Welcome to the competitions-v2 wiki!
+Welcome to the Codabench wiki!
 ### General Information (Page Diagrams + FAQ):
  - [Competition Detail Page](https://github.com/codalab/competitions-v2/wiki/Competition-Detail-Page)
  - [Competition Management & List Page](https://github.com/codalab/competitions-v2/wiki/Competition-Management-&-List)
