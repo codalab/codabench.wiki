@@ -47,6 +47,7 @@ $ docker run \
     -v /var/run/docker.sock:/var/run/docker.sock \
     -d \
     --env-file .env \
+    --name compute_worker \
     --restart unless-stopped \
     --log-opt max-size=50m \
     --log-opt max-file=3 \
