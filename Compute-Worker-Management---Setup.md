@@ -66,6 +66,7 @@ $ nvidia-docker run \
     -v /var/lib/nvidia-docker/nvidia-docker.sock:/var/lib/nvidia-docker/nvidia-docker.sock \
     -d \
     --env-file .env \
+    --name compute_worker \
     --restart unless-stopped \
     --log-opt max-size=50m \
     --log-opt max-file=3 \
