@@ -1,5 +1,5 @@
 # Overview
-Codalab has a custom command uploads a database backup, and copies it to the storage you are using under `/backups`. Here's we'll see how to execute and automate that command, and how to restore from one of these backups in the event of a failure.
+Codalab has a custom command that uploads a database backup, and copies it to the storage you are using under `/backups`. Here's we'll see how to execute and automate that command, and how to restore from one of these backups in the event of a failure.
 
 ## Creating Backups
 ### Create
