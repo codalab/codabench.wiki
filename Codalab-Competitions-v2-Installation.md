@@ -18,7 +18,30 @@ Clone or download the v2 repository from:
 https://github.com/codalab/competitions-v2
 
 ## Edit .env
-When first starting out you will not have a .env file. Instead you'll copy `.env_sample` to the same directory as `.env`. Then edit the necessary settings inside. The most important are probably the database, storage, and Caddy/SSL settings.
+When first starting out you will not have a .env file. Instead you'll copy `.env_sample` to the same directory as `.env`. 
+
+```
+cp .env_sample .env
+```
+
+Then edit the necessary settings inside. The most important are probably the database, storage, and Caddy/SSL settings.
+
+#### For Mac
+
+In `.env`, replace:
+```
+SUBMISSIONS_API_URL=http://localhost/api
+[...]
+AWS_S3_ENDPOINT_URL=http://localhost:9000/
+```
+
+by
+
+```
+SUBMISSIONS_API_URL=http://example.com/api
+[...]
+AWS_S3_ENDPOINT_URL=http://docker.for.mac.localhost:9000/
+```
 
 ## Docker-Compose Up -D
 Run `docker-compose up -d` to start any non-running containers for the project, and update any that are already running.
