@@ -30,4 +30,5 @@ Welcome to the Codabench wiki!
  - [Codalab v2 Basic Installation Guide](https://github.com/codalab/competitions-v2/wiki/Codalab-Competitions-v2-Installation)
  - [Special prod settings](Production-settings)
  - [Robot submissions](Robot-submissions)
+ - [Running tests](Running-tests)
 
