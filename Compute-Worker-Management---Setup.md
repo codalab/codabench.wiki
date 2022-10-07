@@ -1,4 +1,6 @@
-# Overview
+# Setup compute worker
+
+## Overview
 Compute workers are simply machines that are able to accept/send celery messages on the port used by the broker url you wish to connect to that have a compute worker image, or other software to receive submissions.
 
 Steps:
