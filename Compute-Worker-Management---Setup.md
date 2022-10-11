@@ -45,7 +45,7 @@ HOST_DIRECTORY=/your/path/to/codabench/storage
 #BROKER_USE_SSL=True
 ```
 
-Remarks
+Remarks:
 
 - The broker URL is an unique identifier of the job queue that the worker should listen to. To create a queue or obtain the broker URL of an existing queue, you can refer to [Queue Management](https://github.com/codalab/codabench/wiki/Queue-Management) wiki page.
 
