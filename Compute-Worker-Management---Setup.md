@@ -36,7 +36,7 @@ https://hub.docker.com/r/codalab/competitions-v2-compute-worker/tags
 Make a file `.env` and put this in it:
 ```
 # Queue URL
-BROKER_URL=<desired broker url>
+BROKER_URL=<desired broker URL>
 
 # Location to store submissions/cache -- absolute path!
 HOST_DIRECTORY=/your/path/to/codabench/storage
@@ -45,8 +45,12 @@ HOST_DIRECTORY=/your/path/to/codabench/storage
 #BROKER_USE_SSL=True
 ```
 
-NOTE `/your/path/to/codabench` -- this path needs to be volumed into `/codabench` on the worker, as you can 
-see below.
+Remarks
+
+- The broker URL is an unique identifier of the job queue that the worker should listen to. To create a queue or obtain the broker URL of an existing queue, you can refer to [Queue Management](https://github.com/codalab/codabench/wiki/Queue-Management) wiki page.
+
+- `/your/path/to/codabench` -- this path needs to be volumed into `/codabench` on the worker, as you can 
+see below. You can simply create a new folder if convenient.
 
 ```bash
 docker run \
