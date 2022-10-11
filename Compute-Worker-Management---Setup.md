@@ -1,7 +1,7 @@
 # Setup compute worker
 
 ## Overview
-Compute workers are simply machines that are able to accept/send celery messages on the port used by the broker url you wish to connect to that have a compute worker image, or other software to receive submissions.
+Compute workers are simply machines that are able to accept/send celery messages on the port used by the broker URL you wish to connect to that have a compute worker image, or other software to receive submissions. This means that you can add computing power to your competitions or benchmarks if needed! Any computer, from your own physical machines to virtual machines on cloud computing services can be used for this purpose.
 
 Steps:
  - Install Docker
@@ -84,8 +84,15 @@ nvidia-docker run \
     codalab/competitions-v2-compute-worker:nvidia 
 ```
 
+---
+
+_If you simply wish to setup some compute workers to increase the computing power of your benchmark, you don't need to scroll this page any further._
+
+---
 
 # Building compute worker
+
+This is helpful only if you want to build the compute worker image. It is not needed if you simply want to setup compute workers to run submissions.
 
 To build the normal image:
 
