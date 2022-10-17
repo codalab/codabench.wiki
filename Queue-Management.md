@@ -16,7 +16,6 @@ The queue management page lists all queues you have access to, and optionally al
 
 ## Show Public Queues
 Enabling this checkbox will display public queues as well as queues you organized, or have been given access to. You will not be able to edit them, but you can view queue details and copy the broker url.
-If you need to copy the broker url into the .env file of an external compute worker, you may need to replace the destination host '@rabbit:port' with the network name and rabbit port of your instance (like codabench.org:port).
 
 ## Create Queue
 Clicking this button will bring up a modal with the queue form.
