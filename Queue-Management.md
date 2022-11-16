@@ -1,4 +1,4 @@
-# Overview:
+# Overview
 The queue management page lists all queues you have access to, and optionally all current public queues. For queues you've created, it will also show options for editing, deleting, and copying and displaying the broker url. You can also create new Queues from this page.
 
 
@@ -43,6 +43,6 @@ The trash icon deletes the current queue. There will be a confirmation dialogue.
 
 --- 
 
-## Compute workers setup
+# Compute workers setup
 
 See [compute worker management and setup](https://github.com/codalab/codabench/wiki/Compute-Worker-Management---Setup) for more information about workers configuration.
