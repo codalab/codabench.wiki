@@ -40,3 +40,9 @@ The edit icon brings up the queue modal/form for editing the current queue.
 
 ### Trash Icon
 The trash icon deletes the current queue. There will be a confirmation dialogue. Once this is done your queue is gone forever so be careful.
+
+--- 
+
+## Compute workers setup
+
+See [compute worker management and setup](https://github.com/codalab/codabench/wiki/Compute-Worker-Management---Setup) for more information about workers configuration.
