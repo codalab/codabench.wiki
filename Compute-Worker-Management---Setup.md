@@ -39,7 +39,7 @@ Make a file `.env` and put this in it:
 BROKER_URL=<desired broker URL>
 
 # Location to store submissions/cache -- absolute path!
-HOST_DIRECTORY=/your/path/to/codabench/storage
+HOST_DIRECTORY=/codabench/storage
 
 # If SSL is enabled, then uncomment the following line
 #BROKER_USE_SSL=True
@@ -49,12 +49,11 @@ Remarks:
 
 - The broker URL is an unique identifier of the job queue that the worker should listen to. To create a queue or obtain the broker URL of an existing queue, you can refer to [Queue Management](https://github.com/codalab/codabench/wiki/Queue-Management) wiki page.
 
-- `/your/path/to/codabench` -- this path needs to be volumed into `/codabench` on the worker, as you can 
-see below. You can simply create a new folder if convenient.
+- `/codabench/storage` -- this path needs to be volumed into `/codabench` on the worker, as you can see below. You can select another location if convenient.
 
 ```bash
 docker run \
-    -v /your/path/to/codabench/storage:/codabench \
+    -v /codabench/storage:/codabench \
     -v /var/run/docker.sock:/var/run/docker.sock \
     -d \
     --env-file .env \
@@ -72,7 +71,7 @@ docker run \
 
 ```bash
 nvidia-docker run \
-    -v /your/path/to/codabench/storage:/codabench \
+    -v /codabench/storage:/codabench \
     -v /var/run/docker.sock:/var/run/docker.sock \
     -v /var/lib/nvidia-docker/nvidia-docker.sock:/var/lib/nvidia-docker/nvidia-docker.sock \
     -d \
