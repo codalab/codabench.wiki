@@ -29,13 +29,14 @@ Then configure where Podman downloading the images by using the docker hub, by a
 
 `unqualified-search-registries = ["docker.io"] `
 
-Create the `.env` file in order to add the compute worker into a queue (we use the default queue) : 
+Create the `.env` file in order to add the compute worker into a queue (we use the default queue, if you use a particular queue then fill in your BROKER_URL generated when creating a new queue) : 
 
 ```
 BROKER_URL=pyamqp://<login>:<password>@www.codabench.org:5672 
 HOST_DIRECTORY=/codabench/storage
 BROKER_USE_SSL=true
 ```
+
 ## For CPU case 
 
 Run the compute worker : 
@@ -128,8 +129,8 @@ Run the GPU compute worker
 podman run -d \
  --hooks-dir=/usr/share/containers/oci/hooks.d/ \
  -v /run/user/1001/podman/podman.sock:/run/podman/podman.sock \
- -e DOCKER_HOST=unix:///run/podman/podman.sock \
- --security-opt="label=disable" codalab/competitions-v2-compute-worker:nvidia
+ --security-opt="label=disable" \
+ codalab/competitions-v2-compute-worker:nvidia
 ```
 
 # 2. Requirements 
