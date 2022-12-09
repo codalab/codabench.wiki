@@ -141,24 +141,48 @@ podman run -d \
 - `docker.io` configured in `/etc/containers/registries.conf`
 - Only for GPU compute worker. We need in addition `nvidia-container-runtime nvidia-containe-toolkit nvidia-driver-<version>` packages and `/usr/share/containers/oci/hooks.d/oci-nvidia-hook.json`
 
-## Changes needed in the code where `docker` is hard coded
+## Changes needed where `docker` is hard coded
 
 [/fabfile.py](https://github.com/codalab/codabench/blob/46f68ee91511a79d10fab817ca1164e35cd32d58/fabfile.py)
 
 There are some scripts needing to be adapted to `podman`:
+
 [/reset_db.sh](https://github.com/codalab/codabench/blob/46f68ee91511a79d10fab817ca1164e35cd32d58/reset_db.sh)
+
+[bin/pg_dump.py](https://github.com/codalab/codabench/blob/bd3ba4190bcad90266377646d232a9b06d0337c8/bin/pg_dump.py)
 
 ## For container images
 
 [/Dockerfile.compute_worker](https://github.com/codalab/codabench/blob/232490ddf2682b89feedc2f6b907e88110828077/Dockerfile.compute_worker)
+
 [/Dockerfile.compute_worker_gpu](https://github.com/codalab/codabench/blob/232490ddf2682b89feedc2f6b907e88110828077/Dockerfile.compute_worker_gpu)
 
-# 3. Other suggestions 
+# 3. Other suggestions
+
+Theses files belowing have `docker` in the name of some variables. After adding `podman` "feature", developers/admins could be confused when having `docker` variable while running `podman`. It's better to rename theses variables even it's less important.
 
 [src/apps/competitions/unpackers/v1.py](https://github.com/codalab/codabench/blob/46f68ee91511a79d10fab817ca1164e35cd32d58/src/apps/competitions/unpackers/v1.py#L12)
+
 [/docker-compose.yml](https://github.com/codalab/codabench/blob/46f68ee91511a79d10fab817ca1164e35cd32d58/docker-compose.yml) 
+
 [docker/compute_worker/compute_worker.py](https://github.com/codalab/codabench/blob/232490ddf2682b89feedc2f6b907e88110828077/docker/compute_worker/compute_worker.py#L184)
+
 [/server_config_sample.yaml](https://github.com/codalab/codabench/blob/46f68ee91511a79d10fab817ca1164e35cd32d58/server_config_sample.yaml)
 
+[src/static/riot/competitions/editor/_competition_details.tag](https://github.com/codalab/codabench/blob/46f68ee91511a79d10fab817ca1164e35cd32d58/src/static/riot/competitions/editor/_competition_details.tag#L90)
 
+[src/apps/api/serializers/competitions.py](https://github.com/codalab/codabench/blob/46f68ee91511a79d10fab817ca1164e35cd32d58/src/apps/api/serializers/competitions.py#L115)
  
+[src/tests/functional/test_competitions.py](https://github.com/codalab/codabench/blob/dae434dce4b334e5e741780080fee7ac16ccf293/src/tests/functional/test_competitions.py#L85)
+
+[src/apps/competitions/unpackers/v2.py](https://github.com/codalab/codabench/blob/46f68ee91511a79d10fab817ca1164e35cd32d58/src/apps/competitions/unpackers/v2.py#L16)
+
+[src/static/riot/submissions/submission_management.tag](https://github.com/codalab/codabench/blob/46f68ee91511a79d10fab817ca1164e35cd32d58/src/static/riot/submissions/submission_management.tag#L61)
+
+[src/apps/competitions/tests/unpacker_test_data.py](https://github.com/codalab/codabench/blob/46f68ee91511a79d10fab817ca1164e35cd32d58/src/apps/competitions/tests/unpacker_test_data.py#L9)
+
+[src/apps/competitions/tasks.py](https://github.com/codalab/codabench/blob/12db363cf8585dfce6b06360cbf5ae99dc2120d3/src/apps/competitions/tasks.py)
+
+[src/apps/competitions/migrations/0001_initial.py](https://github.com/codalab/codabench/blob/46f68ee91511a79d10fab817ca1164e35cd32d58/src/apps/competitions/migrations/0001_initial.py)
+
+[src/apps/competitions/models.py](https://github.com/codalab/codabench/blob/46f68ee91511a79d10fab817ca1164e35cd32d58/src/apps/competitions/models.py)
