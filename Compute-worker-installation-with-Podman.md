@@ -152,6 +152,7 @@ There are some scripts needing to be adapted to `podman`:
 [bin/pg_dump.py](https://github.com/codalab/codabench/blob/bd3ba4190bcad90266377646d232a9b06d0337c8/bin/pg_dump.py)
 
 ## For container images
+As same as for the VM, the container itself has to have `podman` and/or `nvidia` packages installed. Therefore, we need to build the images supporting `podman` with `nvidia` (in GPU case). There are `Dockerfile` files belowing needing to be updated in order to build new images.
 
 [/Dockerfile.compute_worker](https://github.com/codalab/codabench/blob/232490ddf2682b89feedc2f6b907e88110828077/Dockerfile.compute_worker)
 
