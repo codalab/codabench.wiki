@@ -135,13 +135,30 @@ podman run -d \
 
 # 2. Requirements 
 
-## For VM 
+## For VM
+- OS Debian 11+, or Ubuntu 20+
+- `podman` installed
+- `docker.io` configured in `/etc/containers/registries.conf`
+- Only for GPU compute worker. We need in addition `nvidia-container-runtime nvidia-containe-toolkit nvidia-driver-<version>` packages and `/usr/share/containers/oci/hooks.d/oci-nvidia-hook.json`
 
-## Changes needed in the code 
+## Changes needed in the code where `docker` is hard coded
 
-## For container images 
+[/fabfile.py](https://github.com/codalab/codabench/blob/46f68ee91511a79d10fab817ca1164e35cd32d58/fabfile.py)
+
+There are some scripts needing to be adapted to `podman`:
+[/reset_db.sh](https://github.com/codalab/codabench/blob/46f68ee91511a79d10fab817ca1164e35cd32d58/reset_db.sh)
+
+## For container images
+
+[/Dockerfile.compute_worker](https://github.com/codalab/codabench/blob/232490ddf2682b89feedc2f6b907e88110828077/Dockerfile.compute_worker)
+[/Dockerfile.compute_worker_gpu](https://github.com/codalab/codabench/blob/232490ddf2682b89feedc2f6b907e88110828077/Dockerfile.compute_worker_gpu)
 
 # 3. Other suggestions 
- 
+
+[src/apps/competitions/unpackers/v1.py](https://github.com/codalab/codabench/blob/46f68ee91511a79d10fab817ca1164e35cd32d58/src/apps/competitions/unpackers/v1.py#L12)
+[/docker-compose.yml](https://github.com/codalab/codabench/blob/46f68ee91511a79d10fab817ca1164e35cd32d58/docker-compose.yml) 
+[docker/compute_worker/compute_worker.py](https://github.com/codalab/codabench/blob/232490ddf2682b89feedc2f6b907e88110828077/docker/compute_worker/compute_worker.py#L184)
+[/server_config_sample.yaml](https://github.com/codalab/codabench/blob/46f68ee91511a79d10fab817ca1164e35cd32d58/server_config_sample.yaml)
+
 
  
