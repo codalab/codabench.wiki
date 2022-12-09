@@ -6,26 +6,17 @@ Secondly, there are the packages, configurations for VM, the changes needed in t
 
 Finally, there are other places where “docker” term appears in the code. It couldn’t affect the correct functioning; however, it could make developer / admin confused after switching to Podman. 
 
- 
- 
+## Table of Contents
+1. [Compute worker installation]()
+- For CPU compute worker 
+- For GPU compute worker
 
-1. Compute worker installation 
+2. Requirements
+- For VM 
+- For the code 
+- For the container images
 
-For CPU compute worker 
-
-For GPU compute worker 
-
-2. Requirements 
-
-For VM 
-
-For the code 
-
-For the container images 
-
-3. Other suggestions 
-
- 
+3. Other suggestions
  
 
 # 1. Compute worker installation 
