@@ -25,7 +25,7 @@ We need to install Podman on the VM. We use Debian based OS, like Ubuntu. Ubuntu
 
 `sudo apt install podman `
 
-Then configure where Podman downloading the images to the docker hub, by adding this line belowing into `/etc/containers/registries.conf `
+Then configure where Podman downloading the images to the docker hub, by adding this line into `/etc/containers/registries.conf `:
 
 `unqualified-search-registries = ["docker.io"] `
 
@@ -54,7 +54,17 @@ podman run -d \
     codalab/competitions-v2-compute-worker:latest
 ```
 
-## For GPU case 
+## For GPU case
+
+You need to install nvidia packages supporting Podman:
+
+```
+distribution=$(. /etc/os-release;echo $ID$VERSION_ID) \
+    && curl -s -L https://nvidia.github.io/nvidia-docker/gpgkey | sudo apt-key add - \
+    && curl -s -L https://nvidia.github.io/nvidia-docker/$distribution/nvidia-docker.list | sudo tee /etc/apt/sources.list.d/nvidia-container.list
+sudo apt update
+sudo apt install nvidia-container-runtime nvidia-containe-toolkit nvidia-driver-525-open
+```
 
 # 2. Requirements 
 
