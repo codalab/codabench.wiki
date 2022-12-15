@@ -144,6 +144,7 @@ podman run -d \
 ## Changes needed where `docker` is hard coded
 
 [/fabfile.py](https://github.com/codalab/codabench/blob/46f68ee91511a79d10fab817ca1164e35cd32d58/fabfile.py)
+[docker/compute_worker/compute_worker.py] (https://github.com/codalab/codabench/blob/232490ddf2682b89feedc2f6b907e88110828077/docker/compute_worker/compute_worker.py#L498)
 
 There are some scripts needing to be adapted to `podman`:
 
