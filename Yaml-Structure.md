@@ -222,7 +222,7 @@ fact_sheet: {
   - computation options: sum, avg, min, max
 - **computation_indexes:** an array of indexes of the columns the computation should be applied to
 ```yaml
-leaderboard:
+leaderboards:
   - title: Results
     key: main
     columns:
