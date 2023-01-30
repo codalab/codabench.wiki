@@ -25,15 +25,15 @@ You may also create inverted benchmarks in which the role of datasets and algori
  - [Advanced Tutorial](https://github.com/codalab/competitions-v2/wiki/Advanced-Tutorial)
  - [Example: Cancer Benchmarks](https://github.com/codalab/competitions-v2/wiki/Cancer-Benchmarks)
 
-### Codalab Platform Technical Information + Management:
+### Codabench Platform Technical Information + Management:
 
  - [Overall Architecture](Overall-Architecture)
  - [Administrator procedures](Administrator-procedures)
  - [Submission Docker Container Layout](https://github.com/codalab/competitions-v2/wiki/Submission-Docker-Container-Layout)
  - [Backups: Creating, Automating, and Restoring](https://github.com/codalab/competitions-v2/wiki/Creating-and-Restoring-from-Backup)
- - [Codalab v2 Docker Architecture](https://github.com/codalab/competitions-v2/wiki/Codalab-v2-Architecture)
+ - [Codabench Docker Architecture](https://github.com/codalab/competitions-v2/wiki/Codalab-v2-Architecture)
  - [Submission Process Overview](https://github.com/codalab/competitions-v2/wiki/Submission-Process-Overview)
- - [Codalab v2 Basic Installation Guide](https://github.com/codalab/competitions-v2/wiki/Codalab-Competitions-v2-Installation)
+ - [Codabench Basic Installation Guide](https://github.com/codalab/competitions-v2/wiki/Codalab-Competitions-v2-Installation)
  - [Special prod settings](Production-settings)
  - [Robot submissions](Robot-submissions)
  - [Running tests](Running-tests)
