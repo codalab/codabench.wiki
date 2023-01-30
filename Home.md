@@ -1,10 +1,28 @@
+## Documentation
+
 Welcome to the Codabench wiki!
 
 Codabench is a platform allowing you to flexibly specify a benchmark. First you define tasks, e.g. datasets and metrics of success, then you specify the API for submissions of code (algorithms), add some documentation pages, and [CLICK] your benchmark is created, ready to accept submissions of new algorithms. Participant results get appended to an ever-growing leaderboard.
 
 You may also create inverted benchmarks in which the role of datasets and algorithms are swapped. You specify reference algorithms and your participants submit datasets.
 
-### General Information (Page Diagrams + FAQ):
+
+
+#### Table of contents
+1. [Participants](#1-participants)
+1. [Organizers](#2-organizers)
+1. [Developers and administrators](#3-developers-and-administrators)
+1. [How you can contribute](#4-how-you-can-contribute)
+1. [How to contact us](#5-how-to-contact-us)
+
+## 1. Participants
+
+* [List of Current Benchmarks and Competitions](https://www.codabench.org/competitions/public/?page=1)
+* [Participating in a Competition](User_Participating-in-a-Competition)
+
+## 2. Organizers
+
+#### General Information (Page Diagrams + FAQ):
  - [Competition Detail Page](https://github.com/codalab/competitions-v2/wiki/Competition-Detail-Page)
  - [Competition Management & List Page](https://github.com/codalab/competitions-v2/wiki/Competition-Management-&-List)
  - [Queue Management](https://github.com/codalab/competitions-v2/wiki/Queue-Management#action-buttons)
@@ -15,7 +33,7 @@ You may also create inverted benchmarks in which the role of datasets and algori
  - [Leaderboard Features](https://github.com/codalab/competitions-v2/wiki/Leaderboard-Functionality)
  - [How to Deploy Server](https://github.com/codalab/competitions-v2/wiki/How-to-deploy-competition-v2-on-your-server )
 
-### Organizer Information:
+#### Organizer Information:
  - [Getting started tutorial](https://github.com/codalab/competitions-v2/wiki/Getting-started-with-Codabench)
  - [Competition YAML Structure](https://github.com/codalab/competitions-v2/wiki/Yaml-Structure)
  - [Competition Bundle Structure](https://github.com/codalab/competitions-v2/wiki/Competition-Bundle-Structure)
@@ -25,7 +43,9 @@ You may also create inverted benchmarks in which the role of datasets and algori
  - [Advanced Tutorial](https://github.com/codalab/competitions-v2/wiki/Advanced-Tutorial)
  - [Example: Cancer Benchmarks](https://github.com/codalab/competitions-v2/wiki/Cancer-Benchmarks)
 
-### Codabench Platform Technical Information + Management:
+## 3. Developers and administrators
+
+#### Codabench Platform Technical Information + Management:
 
  - [Overall Architecture](Overall-Architecture)
  - [Administrator procedures](Administrator-procedures)
@@ -37,4 +57,17 @@ You may also create inverted benchmarks in which the role of datasets and algori
  - [Special prod settings](Production-settings)
  - [Robot submissions](Robot-submissions)
  - [Running tests](Running-tests)
+
+## 4. How you can contribute
+
+- Use [Codabench](https://codabench.org/) by either participating in a competition or hosting a new competition.
+- Find a bug? Got a feature request? Submit a [GitHub issue](https://github.com/codalab/codalab/issues?state=open).
+- Submit pull requests on GitHub to implement new features or fix bugs.
+- Improve this documentation.
+- Let others know about Codabench!
+
+## 5. How to contact us
+- The preferred way is via posting a [GitHub issue](https://github.com/codalab/codabench/issues?state=open).
+- In case of emergency, [contact us](mailto:info@codalab.org) directly.
+- If you wish to get in touch with the community, you can use the [Google Groups](https://groups.google.com/g/codalab-competitions).
 
