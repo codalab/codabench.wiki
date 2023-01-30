@@ -22,7 +22,7 @@ You may also create inverted benchmarks in which the role of datasets and algori
 
 ## 2. Organizers
 
-#### General Information (Page Diagrams + FAQ):
+#### General Information (Page Diagrams and FAQ)
  - [Competition Detail Page](https://github.com/codalab/competitions-v2/wiki/Competition-Detail-Page)
  - [Competition Management & List Page](https://github.com/codalab/competitions-v2/wiki/Competition-Management-&-List)
  - [Queue Management](https://github.com/codalab/competitions-v2/wiki/Queue-Management#action-buttons)
@@ -33,7 +33,7 @@ You may also create inverted benchmarks in which the role of datasets and algori
  - [Leaderboard Features](https://github.com/codalab/competitions-v2/wiki/Leaderboard-Functionality)
  - [How to Deploy Server](https://github.com/codalab/competitions-v2/wiki/How-to-deploy-competition-v2-on-your-server )
 
-#### Organizer Information:
+#### Organizer Information
  - [Getting started tutorial](https://github.com/codalab/competitions-v2/wiki/Getting-started-with-Codabench)
  - [Competition YAML Structure](https://github.com/codalab/competitions-v2/wiki/Yaml-Structure)
  - [Competition Bundle Structure](https://github.com/codalab/competitions-v2/wiki/Competition-Bundle-Structure)
@@ -45,7 +45,7 @@ You may also create inverted benchmarks in which the role of datasets and algori
 
 ## 3. Developers and administrators
 
-#### Codabench Platform Technical Information + Management:
+#### Codabench Platform Technical Information and Management
 
  - [Overall Architecture](Overall-Architecture)
  - [Administrator procedures](Administrator-procedures)
