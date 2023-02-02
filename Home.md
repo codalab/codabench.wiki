@@ -39,7 +39,7 @@ You may also create inverted benchmarks in which the role of datasets and algori
  - [Competition Bundle Structure](https://github.com/codalab/competitions-v2/wiki/Competition-Bundle-Structure)
  - [Compute Worker Management & Setup](https://github.com/codalab/competitions-v2/wiki/Compute-Worker-Management---Setup)
  - [Admin Features](https://github.com/codalab/competitions-v2/wiki/Admin-Features)
- - [Competition examples](https://github.com/codalab/competition-examples/tree/master/v2)
+ - [Competition examples](https://github.com/codalab/competition-examples/tree/master/codabench)
  - [Advanced Tutorial](https://github.com/codalab/competitions-v2/wiki/Advanced-Tutorial)
  - [Example: Cancer Benchmarks](https://github.com/codalab/competitions-v2/wiki/Cancer-Benchmarks)
 
