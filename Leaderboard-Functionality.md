@@ -1,4 +1,4 @@
-For specific information on leaderboard and column fields, see the explanations in the [yaml structure](https://github.com/codalab/competitions-v2/wiki/Yaml-Structure#leaderboards)
+For specific information on leaderboard and column fields, see the explanations in the [yaml structure](https://github.com/codalab/competitions-v2/wiki/Yaml-Structure#leaderboards).
 
 ## Writing scores
 A leaderboard and column are written to via their keys.
