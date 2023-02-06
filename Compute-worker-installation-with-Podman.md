@@ -42,6 +42,13 @@ distribution=$(. /etc/os-release;echo $ID$VERSION_ID) \
 sudo apt update
 sudo apt install nvidia-container-runtime nvidia-containe-toolkit nvidia-driver-<version>
 ```
+
+Edit the nvidia runtime config
+
+```
+sudo sed -i 's/^#no-cgroups = false/no-cgroups = true/;' /etc/nvidia-container-runtime/config.toml
+```
+
 Check if nvidia driver is working, by executing:
 
 ```
