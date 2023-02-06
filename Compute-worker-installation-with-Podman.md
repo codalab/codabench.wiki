@@ -26,6 +26,11 @@ HOST_DIRECTORY=/codabench
 CONTAINER_ENGINE_EXECUTABLE=podman
 ```
 
+**Create user for running Podman container**
+```
+useradd worker
+```
+
 ## For GPU compute worker VM
 
 You need to install nvidia packages supporting Podman and nvidia driver:
