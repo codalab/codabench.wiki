@@ -105,7 +105,6 @@ Run the compute worker container :
 
 ```
 podman run -d \ 
-    -v /codabench:/codabench \ 
     --env-file .env \ 
     --name compute_worker \
     --security-opt="label=disable" \
@@ -122,8 +121,8 @@ Run the GPU compute worker container
 
 ```
 podman run -d \
-    -v /codabench:/codabench \
-    --env-file .env \ 
+    --env-file .env \
+    --privileged \
     --name gpu_compute_worker \
     --device /dev/fuse --user worker \
     --security-opt="label=disable" \
