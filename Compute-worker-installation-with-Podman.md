@@ -122,6 +122,7 @@ Run the GPU compute worker container
 
 ```
 podman run -d \
+    -v /codabench:/codabench \
     --env-file .env \ 
     --name gpu_compute_worker \
     --device /dev/fuse --user worker \
