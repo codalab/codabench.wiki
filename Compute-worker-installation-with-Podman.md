@@ -10,15 +10,15 @@ Here is the specification for compute worker installation by using Podman.
 
 # 1. Requirements for VM host
 
-We need to install Podman on the VM. We use Debian based OS, like Ubuntu. Ubuntu is recommended, because it has Nvidia driver support better. 
+We need to install Podman on the VM. We use Debian based OS, like Ubuntu. Ubuntu is recommended, because it has better Nvidia driver support. 
 
 `sudo apt install podman `
 
-Then configure where Podman downloading the images by using the docker hub, by adding this line into `/etc/containers/registries.conf `:
+Then, configure where Podman will download the images: Podman will use Dockerhub by adding this line into `/etc/containers/registries.conf `:
 
 `unqualified-search-registries = ["docker.io"] `
 
-Create the `.env` file in order to add the compute worker into a queue (we use the default queue, if you use a particular queue then fill in your BROKER_URL generated when creating a new queue) : 
+Create the `.env` file in order to add the compute worker into a queue (here, the default queue is used. If you use a particular queue, then, fill in your BROKER_URL generated when creating this particular queue) : 
 
 ```
 BROKER_URL=pyamqp://<login>:<password>@codabench-test.lri.fr:5672 
@@ -33,7 +33,7 @@ useradd worker
 
 ## For GPU compute worker VM
 
-You need to install nvidia packages supporting Podman and nvidia driver:
+You need to install nvidia packages supporting Podman and nvidia drivers:
 
 ```
 distribution=$(. /etc/os-release;echo $ID$VERSION_ID) \
@@ -78,7 +78,7 @@ nvidia-smi
 
 The result should show gpu card information.
 
-We need to configure the OCI hook script for nvidia. Create this file `/usr/share/containers/oci/hooks.d/oci-nvidia-hook.json` if not exists:
+We need to configure the OCI hook (entry point to inject code) script for nvidia. Create this file `/usr/share/containers/oci/hooks.d/oci-nvidia-hook.json` if not exists:
 
 ```
 {
