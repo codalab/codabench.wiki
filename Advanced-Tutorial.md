@@ -3,9 +3,7 @@ Here is an advanced tutorial. If you are new to CodaBench, please refer to [get 
 
 In this article, I'm going to show you how to use the Codabench platform and create benchmark in two ways: Editor and Bundle.
 
-Before proceeding to our tutorial, make sure you have registered for an account on the Codabench website.If not, please click on the link below to register!
-
-[Codalab Competitions](https://www.codabench.org/)
+Before proceeding to our tutorial, make sure you have registered for an account on the [Codabench](https://www.codabench.org/) website.
 
 The image below is an overview of the benchmark creation process
 ![image](https://user-images.githubusercontent.com/50364579/102429234-771d4b00-404d-11eb-9ec3-bc75d39d3194.png)
