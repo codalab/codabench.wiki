@@ -7,7 +7,7 @@ Before proceeding to our tutorial, make sure you have registered for an account 
 
 1. [Create Benchmark by Editor](#create-benchmark-by-editor)
 1. [Create Benchmark by Bundle](#create-benchmark-by-bundle)
-1. [Benchmark Example](#benchmark-example)
+1. [Benchmark Examples](#benchmark-examples)
 1. [How do I set up submission comments for multiple submissions?](#how-do-i-set-up-submission-comments-for-multiple-submissions)
 
 The image below is an overview of the benchmark creation process
@@ -15,9 +15,7 @@ The image below is an overview of the benchmark creation process
 
 # Create Benchmark by Editor
 
-In this chapter, I'll take you step by step through the Editor's approach to creating benchmark, including algorithm type and dataset type
-
-## Create algorithm type benchmark
+In this chapter, I'll take you step by step through the Editor's approach to creating benchmark, including algorithm type and dataset type.
 
 ### Step 1: Click on Management in the top right corner of Codabench's home page under Competitions.
 ![image](https://user-images.githubusercontent.com/50364579/102429989-a9c74380-404d-11eb-8b99-9e7829fe8678.png)
@@ -85,10 +83,6 @@ Here are the screenshots of the 5 types of bundles after they were uploaded
 
 Creating benchmark through bundles is a much more efficient way than editors.
 
-I will show you 2 different levels of difficulty in the bundle to create the benchmark.
-
-## Create algorithm type benchmark
-
 ### Simple Version Example: CLASSIFY WHEAT SEEDS
 
 ### Step 1: Download bundle
@@ -124,19 +118,25 @@ After the bundle has been uploaded, you will see the screenshot shown below.
 
 
 
-## Create dataset type benchmark
-
-### Example: AutoWSL
-
-https://github.com/codalab/competitions-v2/tree/codabench/sample_bundle/src/tests/functional/test_files/AutoWSL_sample/dataset_submission
-
-
-# Benchmark Example
+# Benchmark Examples
 
 Example bundles for code & dataset competition could be found here:
 
 https://github.com/codalab/competition-examples/tree/master/codabench
 
+### Iris
+
+[Iris Codabench Bundle](https://github.com/codalab/competition-examples/tree/master/codabench/iris) is a simple benchmark involving two phases, code submission and results submission.
+
+### AutoWSL
+
+Two versions of the [Automated Weakly Supervised Learning Benchmark](https://github.com/codalab/competition-examples/tree/master/codabench/autowsl):
+- [Code submission benchmark](https://github.com/codalab/competition-examples/tree/master/codabench/autowsl/code_submission)
+- [Dataset submission benchmark](https://github.com/codalab/competition-examples/tree/master/codabench/autowsl/dataset_submission)
+
+### Mini-AutoML
+
+[Mini-AutoML Bundle](https://github.com/codalab/competition-examples/tree/master/codabench/mini-automl) is a benchmark template for Codabench, featuring code submission to multiple datasets (tasks).
 
 
 # How do I set up submission comments for multiple submissions?
