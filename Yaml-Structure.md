@@ -202,19 +202,23 @@ fact_sheet: {
 
 ## Leaderboards
 ### Leaderboard Details
+
 #### Required
 - **title:** Title of leaderboard
 - **key:** Key for scoring program to write to
 - **columns:** An array of columns (see column layout below)
+
 #### Optional
-- **submission_rule:** "Add", "Add_And_Delete", "Add_And_Delete_Multiple", "Force_Last", "Force_Latest_Multiple" or "Force_Best". It sets the behavior of the leaderboard regarding new submissions. See [Leaderboard Funcitonality](https://github.com/codalab/codabench/wiki/Leaderboard-Functionality) for more details.
+- **submission_rule:** "Add", "Add_And_Delete", "Add_And_Delete_Multiple", "Force_Last", "Force_Latest_Multiple" or "Force_Best". It sets the behavior of the leaderboard regarding new submissions. See [Leaderboard Functionality](https://github.com/codalab/codabench/wiki/Leaderboard-Functionality) for more details.
 - **hidden:** True/False. If True, the contents of this leaderboard will be hidden to all users who are not competition administrators or collaborators.
 
 ### Column Details
+
 #### Required
 - **title:** Title of the column
 - **key:** Key for the scoring program to write to
 - **index:** Number specifying the order the column should show up on the leaderboard
+
 #### Optional
 - **sorting:** sorting order for the column: Descending(desc) or Ascending(asc)
   - Ascending: smaller scores are better
@@ -226,6 +230,7 @@ fact_sheet: {
 leaderboards:
   - title: Results
     key: main
+    submission_rule: "Force_Last"
     columns:
       - title: Accuracy Score 1
         key: accuracy_1
