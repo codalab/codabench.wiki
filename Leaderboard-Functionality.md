@@ -67,6 +67,18 @@ Example (with Max Accuracy set as the primary column):
 ```
 So we sort the submissions by the primary column, (Max Accuracy) and then by columns from left to right, so accuracy 1, then accuracy 2, then duration, then by submission_at.
 
+## Submission rules
+
+The submission rule set the behavior of the leaderboard regarding new submissions. Submissions can be forced to the leaderboard or manually selected, can be unique or multiple on the leaderboard, etc.
+
+- Add: Only allow adding one submission
+- Add And Delete: Allow users to add a single submission and remove that submission
+- Add And Delete Multiple: Allow users to add a multiple submissions and remove those submission
+- Force Last: Force only the last submission
+- Force Lastest Multiple: Force latest submission to be added to leaderboard (multiple)
+- Force Best: Force only the best submission to the leaderboard
+
+_Note that currently this option can only be selected from the editor ([#770](https://github.com/codalab/codabench/issues/770))._
 
 ## Hidden Leaderboard
 If a leaderboard is marked as hidden, it will not be visible to participants in the competition. It will only be visible to platform administrators, competition administrators, and competition collaborators.
