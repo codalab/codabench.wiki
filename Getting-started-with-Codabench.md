@@ -4,13 +4,13 @@ This getting started tutorial shows a **simple example** of how to create a comp
 
 1. **Get ready**
 	- Create a [Codabench](https://codabench.org) account (if not done yet)
-	- Download the [sample competition](https://github.com/codalab/competitions-v2/blob/21d69f03c5738df690eb891ea5d27083b455a581/docs/competition.zip) and the [sample submission](https://github.com/codalab/competitions-v2/blob/21d69f03c5738df690eb891ea5d27083b455a581/docs/submission.zip).
+	- Download the [sample competition bundle](https://github.com/codalab/competition-examples/blob/master/codabench/wheat_seeds/code_submission_bundle.zip) and the [sample submission](https://github.com/codalab/competition-examples/blob/master/codabench/wheat_seeds/sample_code_submission.zip).
 	- Do not unzip them.
 
 1. **Create a competition** 
 	- From the front page of [Codabench](https://codabench.org), in the top menu, go to the **Benchmark > Management** 
 	- Click the green **Upload** button at the top right.
-	- Upload the (zipped) sample competition bundle => this will create your competition. It should look like [THIS](https://www.codabench.org/competitions/206/).
+	- Upload the (zipped) sample competition bundle => this will create your competition.
 
 1. **Make changes**
 	- Click on the **Edit** gray button at the top the enter the editor.
@@ -31,4 +31,4 @@ This getting started tutorial shows a **simple example** of how to create a comp
 
 
 You are done with this simple tutorial.
-Next, check the more [advanced tutorial](https://github.com/codalab/competitions-v2/tree/develop/docs/tutorial).
+Next, check the more [advanced tutorial](https://github.com/codalab/codabench/tree/develop/docs/tutorial).
