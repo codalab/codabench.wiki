@@ -79,13 +79,7 @@ Here are the screenshots of the 5 types of bundles after they were uploaded
 
 ![image](https://user-images.githubusercontent.com/50364579/102433657-9cf71f80-404e-11eb-9aa0-d23cf595c7db.png)
 
-### Reference link
 
-Here's a link to a wiki on how to create a Benchmark via Editor
-
-[codalab/competitions-v2](https://github.com/codalab/competitions-v2/wiki/Competition-Creation:-Form)
-
-## Create dataset type benchmark
 
 # Create Benchmark by Bundle
 
@@ -97,13 +91,14 @@ I will show you 2 different levels of difficulty in the bundle to create the ben
 
 ### Simple Version Example: CLASSIFY WHEAT SEEDS
 
-### Step 1: Download bundle via Github link
+### Step 1: Download bundle
 
-[codalab/competitions-v2](https://github.com/codalab/competitions-v2/tree/develop/src/tests/functional/test_files)
+https://github.com/codalab/competition-examples/blob/master/codabench/wheat_seeds/code_submission_bundle.zip
 
 Click on the link above to download the bundle in the screenshot.
 
 ![image](https://user-images.githubusercontent.com/50364579/102433828-aa140e80-404e-11eb-9886-3f6960eb6a5e.png)
+
 
 ### Step 2: Go to the benchmark upload page
 
@@ -113,11 +108,13 @@ Click on the link above to download the bundle in the screenshot.
 
 ![image](https://user-images.githubusercontent.com/50364579/102433974-c57f1980-404e-11eb-9b50-54b170755850.png)
 
+
 ### Step 3: Upload bundle
 
 After the bundle has been uploaded, you will see the screenshot shown below.
 
 ![image](https://user-images.githubusercontent.com/50364579/102433995-ce6feb00-404e-11eb-95c9-2ed9e5d8bb54.png)
+
 
 ### Step 4: View your new benchmark
 
@@ -125,39 +122,22 @@ After the bundle has been uploaded, you will see the screenshot shown below.
 
 ![image](https://user-images.githubusercontent.com/50364579/102434028-e182bb00-404e-11eb-9de8-002e4589db66.png)
 
-### Advanced Version Example: AutoWSL
 
-The steps are exactly the same as CLASSIFY WHEAT SEEDS, and the following is the download link of the bundle
-
-[codalab/competitions-v2](https://github.com/codalab/competitions-v2/tree/codabench/sample_bundle/src/tests/functional/test_files/AutoWSL_sample/code_submission)
-
-The term "advanced" in this context means that the internal structure of the competition bundle will be more complex than `CLASSIFY WHEAT SEEDS`.
-
-### Reference link
-
-Here's a link to a wiki on how to create a benchmark via Bundle upload
-
-[codalab/competitions-v2](https://github.com/codalab/competitions-v2/wiki/Competition-Creation:-Bundle)
 
 ## Create dataset type benchmark
 
 ### Example: AutoWSL
 
-[codalab/competitions-v2](https://github.com/codalab/competitions-v2/tree/codabench/sample_bundle/src/tests/functional/test_files/AutoWSL_sample/dataset_submission)
+https://github.com/codalab/competitions-v2/tree/codabench/sample_bundle/src/tests/functional/test_files/AutoWSL_sample/dataset_submission
+
 
 # Benchmark Example
 
-example bundles for code & dataset competition could be found here
+Example bundles for code & dataset competition could be found here:
 
-[codalab/competitions-v2](https://github.com/codalab/competitions-v2/tree/codabench/sample_bundle/src/tests/functional/test_files/AutoWSL_sample)
+https://github.com/codalab/competition-examples/tree/master/codabench
 
-## code submission
 
-[Codalab Competitions](https://www.codabench.org/competitions/194/)
-
-## dataset submission
-
-[Codalab Competitions](https://www.codabench.org/competitions/195/#/pages-tab)
 
 # How do I set up submission comments for multiple submissions?
 
