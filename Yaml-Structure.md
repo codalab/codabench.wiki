@@ -207,6 +207,7 @@ fact_sheet: {
 - **key:** Key for scoring program to write to
 - **columns:** An array of columns (see column layout below)
 #### Optional
+- **submission_rule:** "Add", "Add_And_Delete", "Add_And_Delete_Multiple", "Force_Last", "Force_Latest_Multiple" or "Force_Best". It sets the behavior of the leaderboard regarding new submissions. See [Leaderboard Funcitonality](https://github.com/codalab/codabench/wiki/Leaderboard-Functionality) for more details.
 - **hidden:** True/False. If True, the contents of this leaderboard will be hidden to all users who are not competition administrators or collaborators.
 
 ### Column Details
