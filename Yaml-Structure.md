@@ -1,6 +1,6 @@
 This page describes all the attributes in the Codalab competition definition language, using [YAML](https://yaml.org). This is used to create configuration files in Codalab competition bundles.
 
-[Iris competition Yaml file example!](https://github.com/codalab/competition-examples/blob/master/v2/iris/competition.yaml)
+[Iris competition Yaml file example!](https://github.com/codalab/competition-examples/blob/master/codabench/iris/competition.yaml)
 
 ## Versioning
 
