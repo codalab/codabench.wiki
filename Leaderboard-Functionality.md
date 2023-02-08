@@ -72,12 +72,12 @@ So we sort the submissions by the primary column, (Max Accuracy) and then by col
 
 The submission rule set the behavior of the leaderboard regarding new submissions. Submissions can be forced to the leaderboard or manually selected, can be unique or multiple on the leaderboard, etc.
 
-- Add: Only allow adding one submission
-- Add And Delete: Allow users to add a single submission and remove that submission
-- Add And Delete Multiple: Allow users to add a multiple submissions and remove those submission
-- Force Last: Force only the last submission
-- Force Lastest Multiple: Force latest submission to be added to leaderboard (multiple)
-- Force Best: Force only the best submission to the leaderboard
+- **Add**: Only allow adding one submission
+- **Add And Delete**: Allow users to add a single submission and remove that submission
+- **Add And Delete Multiple**: Allow users to add a multiple submissions and remove those submission
+- **Force Last**: Force only the last submission
+- **Force Lastest Multiple**: Force latest submission to be added to leaderboard (multiple)
+- **Force Best**: Force only the best submission to the leaderboard
 
 Here are the corresponding values for the YAML field `submission_rule`: "Add", "Add_And_Delete", "Add_And_Delete_Multiple", "Force_Last", "Force_Latest_Multiple" or "Force_Best".
 
