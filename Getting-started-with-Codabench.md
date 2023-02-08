@@ -31,4 +31,4 @@ This getting started tutorial shows a **simple example** of how to create a comp
 
 
 You are done with this simple tutorial.
-Next, check the more [advanced tutorial](https://github.com/codalab/codabench/tree/develop/docs/tutorial).
+Next, check the more [advanced tutorial](https://github.com/codalab/codabench/wiki/Advanced-Tutorial).
