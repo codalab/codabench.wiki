@@ -1,9 +1,14 @@
 # Overview
-Here is an advanced tutorial. If you are new to CodaBench, please refer to [get started tutorial](https://github.com/codalab/competitions-v2/wiki/Getting-started-with-Codabench) first.
-
-In this article, I'm going to show you how to use the Codabench platform and create benchmark in two ways: Editor and Bundle.
-
+Here is an advanced tutorial. If you are new to CodaBench, please refer to [get started tutorial](https://github.com/codalab/codabench/wiki/Getting-started-with-Codabench) first.
+In this article, you'll learn how to use more advanced features and how to create benchmarks using either the editor or bundles.
 Before proceeding to our tutorial, make sure you have registered for an account on the [Codabench](https://www.codabench.org/) website.
+
+### Table of contents
+
+1. [Create Benchmark by Editor](#create-benchmark-by-editor)
+1. [Create Benchmark by Bundle](#create-benchmark-by-bundle)
+1. [Benchmark Example](#benchmark-example)
+1. [How do I set up submission comments for multiple submissions?](#how-do-i-set-up-submission-comments-for-multiple-submissions)
 
 The image below is an overview of the benchmark creation process
 ![image](https://user-images.githubusercontent.com/50364579/102429234-771d4b00-404d-11eb-9ec3-bc75d39d3194.png)
@@ -184,11 +189,3 @@ example bundles for code & dataset competition could be found here
 ### step 6: check out leaderboard
 
 ![image](https://user-images.githubusercontent.com/50364579/102434153-27d81a00-404f-11eb-9aea-86763cc0d631.png)
-
-# Reference
-
-For the five types of datasets mentioned above (input_data, ingestion_program, reference_data, etc.), the corresponding explanations can be found in the github wiki.
-
-For more features of the Codabench platform, please refer to the wiki.
-
-[codalab/competitions-v2](https://github.com/codalab/competitions-v2/wiki)
