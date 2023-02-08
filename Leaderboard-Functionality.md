@@ -7,6 +7,7 @@ so a leaderboard declaration like so:
 leaderboard:
   - title: Results
     key: main
+    submission_rule: "Force_Last"
     columns:
       - title: Accuracy Score 1
         key: accuracy_1
@@ -78,7 +79,7 @@ The submission rule set the behavior of the leaderboard regarding new submission
 - Force Lastest Multiple: Force latest submission to be added to leaderboard (multiple)
 - Force Best: Force only the best submission to the leaderboard
 
-_Note that currently this option can only be selected from the editor ([#770](https://github.com/codalab/codabench/issues/770))._
+Here are the corresponding values for the YAML field `submission_rule`: "Add", "Add_And_Delete", "Add_And_Delete_Multiple", "Force_Last", "Force_Latest_Multiple" or "Force_Best".
 
 ## Hidden Leaderboard
 If a leaderboard is marked as hidden, it will not be visible to participants in the competition. It will only be visible to platform administrators, competition administrators, and competition collaborators.
