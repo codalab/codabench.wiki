@@ -31,7 +31,6 @@ You may also create inverted benchmarks in which the role of datasets and algori
  - [Competition Creation: Bundle](https://github.com/codalab/competitions-v2/wiki/Competition-Creation:-Bundle)
  - [Dataset competition creation and participate instruction](https://github.com/codalab/competitions-v2/wiki/Dataset-competition-creation-and-participate-instruction)
  - [Leaderboard Features](https://github.com/codalab/competitions-v2/wiki/Leaderboard-Functionality)
- - [How to Deploy Server](https://github.com/codalab/competitions-v2/wiki/How-to-deploy-competition-v2-on-your-server )
 
 #### Organizer Information
  - [Getting started tutorial](https://github.com/codalab/competitions-v2/wiki/Getting-started-with-Codabench)
@@ -50,10 +49,11 @@ You may also create inverted benchmarks in which the role of datasets and algori
  - [Overall Architecture](Overall-Architecture)
  - [Administrator procedures](Administrator-procedures)
  - [Submission Docker Container Layout](https://github.com/codalab/competitions-v2/wiki/Submission-Docker-Container-Layout)
+ - [Codabench Basic Installation Guide](https://github.com/codalab/competitions-v2/wiki/Codalab-Competitions-v2-Installation)
+ - [How to Deploy Server](https://github.com/codalab/codabench/wiki/How-to-deploy-Codabench-on-your-server)
  - [Backups: Creating, Automating, and Restoring](https://github.com/codalab/competitions-v2/wiki/Creating-and-Restoring-from-Backup)
  - [Codabench Docker Architecture](https://github.com/codalab/competitions-v2/wiki/Codalab-v2-Architecture)
  - [Submission Process Overview](https://github.com/codalab/competitions-v2/wiki/Submission-Process-Overview)
- - [Codabench Basic Installation Guide](https://github.com/codalab/competitions-v2/wiki/Codalab-Competitions-v2-Installation)
  - [Special prod settings](Production-settings)
  - [Robot submissions](Robot-submissions)
  - [Running tests](Running-tests)
