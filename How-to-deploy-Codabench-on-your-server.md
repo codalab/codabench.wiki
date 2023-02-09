@@ -2,14 +2,14 @@
 
 This document focuses on how to deploy the current project to the local machine or server you are on.
 
-## Pull competition-v2 dev branch code locally
+## Pull codabench develop branch code locally
 
 You need to complete the following steps
 
 - generate ssh keys in your machine.
 - put the ssh key into the github account.
 - cloning code locally.
-    - git clone [https://github.com/codalab/competitions-v2.git](https://github.com/codalab/competitions-v2.git)
+    - git clone [https://github.com/codalab/codabench.git](https://github.com/codalab/codabench.git)
 
 ## Installing docker and common docker commands
 
