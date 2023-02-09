@@ -22,25 +22,28 @@ You may also create inverted benchmarks in which the role of datasets and algori
 
 ## 2. Organizers
 
-#### General Information (Page Diagrams and FAQ)
- - [Competition Detail Page](https://github.com/codalab/competitions-v2/wiki/Competition-Detail-Page)
- - [Competition Management & List Page](https://github.com/codalab/competitions-v2/wiki/Competition-Management-&-List)
- - [Queue Management](https://github.com/codalab/competitions-v2/wiki/Queue-Management#action-buttons)
- - [Task & Dataset Management](https://github.com/codalab/competitions-v2/wiki/Task-&-Dataset-Management)
+### Benchmark creation
+
+ - [Getting Started Tutorial](https://github.com/codalab/competitions-v2/wiki/Getting-started-with-Codabench)
+ - [Advanced Tutorial](https://github.com/codalab/competitions-v2/wiki/Advanced-Tutorial)
  - [Competition Creation: Form](https://github.com/codalab/competitions-v2/wiki/Competition-Creation:-Form)
  - [Competition Creation: Bundle](https://github.com/codalab/competitions-v2/wiki/Competition-Creation:-Bundle)
+ - [Competition YAML Structure](https://github.com/codalab/competitions-v2/wiki/Yaml-Structure)
+ - [Competition Bundle Structure](https://github.com/codalab/competitions-v2/wiki/Competition-Bundle-Structure) 
  - [Dataset competition creation and participate instruction](https://github.com/codalab/competitions-v2/wiki/Dataset-competition-creation-and-participate-instruction)
  - [Leaderboard Features](https://github.com/codalab/competitions-v2/wiki/Leaderboard-Functionality)
+ - [Competition Examples](https://github.com/codalab/competition-examples/tree/master/codabench)
+ - [Example: Cancer Benchmarks](https://github.com/codalab/competitions-v2/wiki/Cancer-Benchmarks)
 
-#### Organizer Information
- - [Getting started tutorial](https://github.com/codalab/competitions-v2/wiki/Getting-started-with-Codabench)
- - [Competition YAML Structure](https://github.com/codalab/competitions-v2/wiki/Yaml-Structure)
- - [Competition Bundle Structure](https://github.com/codalab/competitions-v2/wiki/Competition-Bundle-Structure)
+### Running a benchmark
+
+ - [Benchmark Management & List Page](https://github.com/codalab/competitions-v2/wiki/Competition-Management-&-List)
+ - [Benchmark Detail Page](https://github.com/codalab/competitions-v2/wiki/Competition-Detail-Page)
+ - [Queue Management](https://github.com/codalab/competitions-v2/wiki/Queue-Management#action-buttons)
+ - [Task & Dataset Management](https://github.com/codalab/competitions-v2/wiki/Task-&-Dataset-Management)
  - [Compute Worker Management & Setup](https://github.com/codalab/competitions-v2/wiki/Compute-Worker-Management---Setup)
  - [Admin Features](https://github.com/codalab/competitions-v2/wiki/Admin-Features)
- - [Competition examples](https://github.com/codalab/competition-examples/tree/master/codabench)
- - [Advanced Tutorial](https://github.com/codalab/competitions-v2/wiki/Advanced-Tutorial)
- - [Example: Cancer Benchmarks](https://github.com/codalab/competitions-v2/wiki/Cancer-Benchmarks)
+
 
 ## 3. Developers and administrators
 
