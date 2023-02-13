@@ -1,8 +1,6 @@
-# Overview
+# Installation Guide
 
 Installing Codabench should be relatively easy since you no longer have to worry about special ways to setup SSL or storage. We include default solutions that should handle that for most basic uses.
-
-# Installation Guide
 
 ## 1. Pre-requisites
 
