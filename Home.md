@@ -50,13 +50,13 @@ You may also create inverted benchmarks in which the role of datasets and algori
 #### Codabench Platform Technical Information and Management
 
  - [Overall Architecture](Overall-Architecture)
- - [Codabench Basic Installation Guide](https://github.com/codalab/competitions-v2/wiki/Codalab-Codabench-Installation)
+ - [Codabench Basic Installation Guide](https://github.com/codalab/codabench/wiki/Codabench-Installation)
  - [How to Deploy Server](https://github.com/codalab/codabench/wiki/How-to-deploy-Codabench-on-your-server)
  - [Administrator procedures](Administrator-procedures)
- - [Codabench Docker Architecture](https://github.com/codalab/competitions-v2/wiki/Codabench-Architecture)
- - [Submission Docker Container Layout](https://github.com/codalab/competitions-v2/wiki/Submission-Docker-Container-Layout)
+ - [Codabench Docker Architecture](https://github.com/codalab/codabench/wiki/Codabench-Architecture)
+ - [Submission Docker Container Layout](https://github.com/codalab/codabench/wiki/Submission-Docker-Container-Layout)
  - [Backups: Creating, Automating, and Restoring](https://github.com/codalab/competitions-v2/wiki/Creating-and-Restoring-from-Backup)
- - [Submission Process Overview](https://github.com/codalab/competitions-v2/wiki/Submission-Process-Overview)
+ - [Submission Process Overview](https://github.com/codalab/codabench/wiki/Submission-Process-Overview)
  - [Special prod settings](Production-settings)
  - [Robot submissions](Robot-submissions)
  - [Running tests](Running-tests)
