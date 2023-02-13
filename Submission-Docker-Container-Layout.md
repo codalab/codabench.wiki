@@ -5,7 +5,10 @@ When you make a submission to Codalab, the information and file are saved to the
 The site worker can be thought of exactly how it sounds. It's a local celery worker for the site to handle different Celery tasks and other miscellaneous functions. This is what is responsible for creating competition dumps, unpacking competitions, firing off the tasks for re-running submissions, etc.
 
 # Compute Worker
-Is a remote and or local celery worker that listens to the main RabbitMQ server for tasks. A compute worker can be given a special queue to listen to, or listen to the default queue. For more information on setting up a custom queue and compute worker, see this link:
+Is a remote and or local celery worker that listens to the main RabbitMQ server for tasks. A compute worker can be given a special queue to listen to, or listen to the default queue. For more information on setting up a custom queue and compute worker, see:
+
+- [Queue Management](https://github.com/codalab/codabench/wiki/Queue-Management)
+- [Compute Worker Management and Setup](https://github.com/codalab/codabench/wiki/Compute-Worker-Management---Setup)
 
 # Submission Container
 The submission container is the container that participant's submissions get ran in. The image used to create this container is either the codalab competitions default if the organizer's haven't specified an image, or if they did specify an image, that one is used instead.
