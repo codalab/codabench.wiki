@@ -29,7 +29,7 @@ Once done, save and quit the crontab editor, and verify your changes held by lis
 
 ## Restoring From Backup
 
-Re-install Codabench according to the documentation here:
+Re-install Codabench according to the documentation here: [Codabench Installation](https://github.com/codalab/codabench/wiki/Codabench-Installation).
 
 Once Codabench is re-installed and working, we're ready to restore our database backup. Upload the database backup to the webserver. It should go under the `codabench` install folder in the `/backups` directory. For example your path might look like:
 `/Users/ubuntu/codabench/backups`
