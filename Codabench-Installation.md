@@ -82,3 +82,7 @@ https://django-storages.readthedocs.io/en/latest/
 ## Remote Compute Workers
 For setting up remote compute workers, please see this link to the wiki article on setting up compute workers:
 [Compute Worker Management](https://github.com/codalab/competitions-v2/wiki/Compute-Worker-Management---Setup)
+
+## Troubleshooting
+
+Read the following guide for troubleshooting: [How to deploy Codabench](https://github.com/codalab/codabench/wiki/How-to-deploy-Codabench-on-your-server).
