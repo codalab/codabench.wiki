@@ -50,7 +50,13 @@ SUBMISSIONS_API_URL=http://example.com/api
 AWS_S3_ENDPOINT_URL=http://docker.for.mac.localhost:9000/
 ```
 
-## 4. Start the service
+
+## 4. Run the following commands
+`sudo docker-compose exec django ./manage.py migrate` : create the required tables in the database  
+`sudo docker-compose exec django ./manage.py collectstatic --noinput` : generate the required static resource files  
+
+
+## 5. Start the service
 
 To deploy the platform, run:
 
