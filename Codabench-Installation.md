@@ -50,13 +50,7 @@ SUBMISSIONS_API_URL=http://example.com/api
 AWS_S3_ENDPOINT_URL=http://docker.for.mac.localhost:9000/
 ```
 
-
-## 4. Run the following commands
-`sudo docker-compose exec django ./manage.py migrate` : create the required tables in the database  
-`sudo docker-compose exec django ./manage.py collectstatic --noinput` : generate the required static resource files  
-
-
-## 5. Start the service
+## 4. Start the service
 
 To deploy the platform, run:
 
@@ -65,6 +59,21 @@ docker-compose up -d
 ``` 
 
 You should be able to verify it is running correctly by looking at the logs with `docker-compose logs -f` and by visting `localhost:80` (Depending on your configuration).
+
+## 5. Run the following commands
+
+Create the required tables in the database:
+
+```
+sudo docker-compose exec django ./manage.py migrate
+```
+
+Generate the required static resource files:
+
+```
+sudo docker-compose exec django ./manage.py collectstatic --noinput
+```  
+
 
 
 # Advanced Configuration
