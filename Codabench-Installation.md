@@ -33,7 +33,7 @@ cp .env_sample .env
 
 Then edit the necessary settings inside. The most important are the database, storage, and Caddy/SSL settings.
 
-#### For Mac
+#### For MacOS
 
 In `.env`, replace:
 ```
