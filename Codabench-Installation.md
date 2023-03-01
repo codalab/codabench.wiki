@@ -65,13 +65,13 @@ You should be able to verify it is running correctly by looking at the logs with
 Create the required tables in the database:
 
 ```
-sudo docker-compose exec django ./manage.py migrate
+docker-compose exec django ./manage.py migrate
 ```
 
 Generate the required static resource files:
 
 ```
-sudo docker-compose exec django ./manage.py collectstatic --noinput
+docker-compose exec django ./manage.py collectstatic --noinput
 ```  
 
 
