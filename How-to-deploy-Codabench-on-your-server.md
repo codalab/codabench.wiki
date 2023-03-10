@@ -79,6 +79,11 @@ competitions-v2_site_worker_1      bash -c watchmedo auto-res ...   Up
 - eventually generate mock data: `sudo docker-compose exec django ./manage.py generate_data`
 - generate the required static resource files: `sudo docker-compose exec django ./manage.py collectstatic --noinput`
 
+## Set public bucket policy to read/write!
+
+This can easily be done via the minio web console (local url minio:9000)
+![minio-9000-bucketPolicy](https://user-images.githubusercontent.com/19392699/224348279-65fd619a-28ce-4b65-bdb1-c791508c9d21.png)
+
 ## Checkout the log of the specified container
 
 The following commands can help you debug
