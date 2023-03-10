@@ -59,20 +59,17 @@ If you are deploying on a linux server, which usually has a firewall, you need t
 - Check if the service is started properly `sudo docker-compose ps -a`
 
 ```bash
-Name                            Command                 State                                 Ports                            
----------------------------------------------------------------------------------------------------------------------------------------------
-competitions-v2_builder_1          docker-entrypoint.sh /bin/ ...   Up                                                                       
-competitions-v2_caddy_1            /bin/parent caddy --conf / ...   Up           2015/tcp, 0.0.0.0:443->443/tcp, 0.0.0.0:80->80/tcp          
-competitions-v2_compute_worker_1   bash -c watchmedo auto-res ...   Up                                                                       
-competitions-v2_createbuckets_1    /bin/sh -c  set -x while ! ...   Exit 0                                                                   
-competitions-v2_db_1               docker-entrypoint.sh postgres    Up           0.0.0.0:5432->5432/tcp                                      
-competitions-v2_django_1           bash -c cd /app/src && wat ...   Up           0.0.0.0:8000->8000/tcp                                      
-competitions-v2_flower_1           flower                           Restarting                                                               
-competitions-v2_minio_1            /usr/bin/docker-entrypoint ...   Up           0.0.0.0:9000->9000/tcp                                      
-competitions-v2_rabbit_1           docker-entrypoint.sh rabbi ...   Up           15671/tcp, 0.0.0.0:15672->15672/tcp, 25672/tcp, 4369/tcp,   
-                                                                                 5671/tcp, 0.0.0.0:5672->5672/tcp                            
-competitions-v2_redis_1            docker-entrypoint.sh redis ...   Up           0.0.0.0:6379->6379/tcp                                      
-competitions-v2_site_worker_1      bash -c watchmedo auto-res ...   Up
+codabench_compute_worker_1   "bash -c 'watchmedo …"   running      
+codabench_caddy_1            "/bin/parent caddy -…"   running      0.0.0.0:80->80/tcp, :::80->80/tcp, 0.0.0.0:443->443/tcp, :::443->443/tcp, 2015/tcp
+codabench_site_worker_1      "bash -c 'watchmedo …"   running      
+codabench_django_1           "bash -c 'cd /app/sr…"   running      0.0.0.0:8000->8000/tcp, :::8000->8000/tcp
+codabench_flower_1           "flower"                 restarting   
+codabench_rabbit_1           "docker-entrypoint.s…"   running      4369/tcp, 5671/tcp, 0.0.0.0:5672->5672/tcp, :::5672->5672/tcp, 15671/tcp, 25672/tcp, 0.0.0.0:15672->15672/tcp, :::15672->15672/tcp
+codabench_minio_1            "/usr/bin/docker-ent…"   running      0.0.0.0:9000->9000/tcp, :::9000->9000/tcp
+codabench_db_1               "docker-entrypoint.s…"   running      0.0.0.0:5432->5432/tcp, :::5432->5432/tcp
+codabench_builder_1          "docker-entrypoint.s…"   running      
+codabench_redis_1            "docker-entrypoint.s…"   running      0.0.0.0:6379->6379/tcp, :::6379->6379/tcp
+
 ```
 
 - create the required tables in the database: `sudo docker-compose exec django ./manage.py migrate`
