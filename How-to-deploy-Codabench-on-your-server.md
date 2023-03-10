@@ -14,20 +14,12 @@ You need to complete the following steps
 ## Installing docker and common docker commands
 
 - `sudo snap install docker` : installing docker on ubuntu
-- `sudo docker-compose up -d` : start the docker-compose service
-- `sudo docker-compose ps -a` ： checkout docker-compose service status
-- `sudo docker-compose down --volumes` : stop the docker-compose service
-- `sudo docker logs -f competitions-v2_django_1` : checkout django container logs in the docker-compose service
-- `sudo docker logs -f competitions-v2_site_worker_1` :  checkout site-worker container logs in the docker-compose service
-- `sudo docker logs -f competitions-v2_compute_worker_1` ： checkout compute-worker container logs in the docker-compose service
-- `sudo docker logs -f competitions-v2_minio_1` : checkout minio container logs in the docker-compose service
-- `sudo docker-compose exec django ./manage.py migrate` : create the required tables in the database
-- `sudo docker-compose exec django ./manage.py generate_data` : generate mock data
-- `sudo docker-compose exec django ./manage.py collectstatic --noinput` : generate the required static resource files
+or
+- Install the official version of docker: (https://docs.docker.com/engine/install/ubuntu/)
 
 ## Modify .env file configuration
 
-- go to the folder where competition-v2 is located
+- go to the folder where codabench is located
 - `cp .env_sample .env` ：generate an .env file to set the environment variables required by the service
 - get the ip address of the local machine
     - The following commands will get you the private IP address of your interfaces:
@@ -35,10 +27,10 @@ You need to complete the following steps
         - **`ip** addr (**ip** a)`
         - `hostname -I | awk '{print $1}'`
         - `nmcli -p device show.`
-- replace the value of ip address in the following environment variable to the ip address of your server
-    - `SUBMISSIONS_API_URL`
-    - `RABBITMQ_HOST`
-    - `AWS_S3_ENDPOINT_URL`
+- replace the value of ip address in the following environment variables according to your infrastructure configuration:
+    - `SUBMISSIONS_API_URL` can be https://codabench-test.yourdomain.com/api or localhost or simply http://django:8000/api
+    - `DOMAIN_NAME` can be codabench-test.yourdomain.com or simply localhost:80
+    - `AWS_S3_ENDPOINT_URL` can be https://minio-test.yourdomain.com or simply http://minio:9000
     - notice: If you are deploying on an azure machine, then AWS_S3_ENDPOINT_URL needs to be set to an ip address that is accessible on the external network
 
 ## Open Access Permissions for following port number
@@ -51,7 +43,7 @@ If you are deploying on a linux server, which usually has a firewall, you need t
 
 ## Modify django-related configuration
 
-- go to the folder where competition-v2 is located
+- go to the folder where codabench is located
 - Go to the settings directory and modify `[base.py](http://base.py)` file
     - `cd src/settings/`
     - `vi base.py`
@@ -84,16 +76,17 @@ competitions-v2_site_worker_1      bash -c watchmedo auto-res ...   Up
 ```
 
 - create the required tables in the database: `sudo docker-compose exec django ./manage.py migrate`
+- eventually generate mock data: `sudo docker-compose exec django ./manage.py generate_data`
 - generate the required static resource files: `sudo docker-compose exec django ./manage.py collectstatic --noinput`
 
 ## Checkout the log of the specified container
 
 The following commands can help you debug
 
-- `sudo docker logs -f competitions-v2_django_1` : checkout django container logs in the docker-compose service
-- `sudo docker logs -f competitions-v2_site_worker_1` :  checkout site-worker container logs in the docker-compose service
-- `sudo docker logs -f competitions-v2_compute_worker_1` ： checkout compute-worker container logs in the docker-compose service
-- `sudo docker logs -f competitions-v2_minio_1` : checkout minio container logs in the docker-compose service
+- `sudo docker logs -f codabench_django_1` : checkout django container logs in the docker-compose service
+- `sudo docker logs -f codabench_site_worker_1` :  checkout site-worker container logs in the docker-compose service
+- `sudo docker logs -f codabench_compute_worker_1` ： checkout compute-worker container logs in the docker-compose service
+- `sudo docker logs -f codabench_minio_1` : checkout minio container logs in the docker-compose service
 
 ## Stop Service
 
@@ -103,7 +96,7 @@ The following commands can help you debug
 
 ### Invalid HTTP method
 
-Exception detail(by using `sudo docker logs -f competitions-v2_django_1`)
+Exception detail(by using `sudo docker logs -f codabench_django_1`)
 
 ```java
 Traceback (most recent call last):
@@ -151,7 +144,7 @@ botocore.exceptions.EndpointConnectionError: Could not connect to the endpoint U
 
 Solution: Set AWS_S3_ENDPOINT_URL to an address that is accessible to the external network
 
-- `vi competition-v2/.env`
+- `vi codabench/.env`
 
 ![image](https://user-images.githubusercontent.com/50364579/113236903-66c96d00-92d8-11eb-9186-2fac1b0a6918.png)
 
@@ -163,10 +156,16 @@ Make sure the ip address and port number is accessible by external network, You 
 ps: This problem may also be caused by a bug in minio, you need to do the following steps
 
 - Upgrade the minio docker image to the latest version
-- delete the previous minio directory folder in your competition-v2 code under /var/minio directory
+- delete the previous minio directory folder in your cdabench code under /var/minio directory
 - stop the current minio container
 - delete the current minio container and the corresponding image
 - re-execute docker-compose up -d 
+
+### display logos error: logos don't upload from minio:
+Check bucket policy of public minio bucket: read/write access should be allowed.
+This can easily be done via the minio web console (local url minio:9000)
+![minio-9000-bucketPolicy](https://user-images.githubusercontent.com/19392699/224348279-65fd619a-28ce-4b65-bdb1-c791508c9d21.png)
+
 
 ### Compute worker execution with insufficient privileges
 
