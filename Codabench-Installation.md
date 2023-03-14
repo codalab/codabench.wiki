@@ -50,6 +50,8 @@ SUBMISSIONS_API_URL=http://example.com/api
 AWS_S3_ENDPOINT_URL=http://docker.for.mac.localhost:9000/
 ```
 
+_/!\ Warning: currently, MacOS installation may require extra setps, such as manually creating the buckets. /!\\_
+
 ## 4. Start the service
 
 To deploy the platform, run:
