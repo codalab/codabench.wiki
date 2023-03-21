@@ -90,6 +90,31 @@ To enable SSL:
 
 - If you already have a DNS for your server that is appropriate, in the .env simply set `DOMAIN_NAME` to your DNS. Remove any port designation like `:80`. This will have Caddy serve both HTTP and HTTPS.
 
+## Validate user account on local instance
+
+When deploying a local instance, the email server is not configured by default, so you won't receive the confirmation email during signup.
+
+To manually confirm your account:
+
+1. Find the confirmation link in the Django logs using `docker-compose logs -f django`
+2. Replace `example.com` by `localhost`on the URL and open it on the browser.
+
+Another way is to go inside the Django containers and use commands like in [administrator procedures](https://github.com/codalab/codabench/wiki/Administrator-procedures).
+
+## Troubleshooting storage endpoint URL
+
+You may have to manually change the endpoint URL to have your local instance working. This may be an OS related issue.
+Here is a possible fix:
+
+1. `docker-compose logs -f minio`
+2. Grab first of these:
+```
+minio_1           | Browser Access:
+minio_1           |    http://172.27.0.5:9000  http://127.0.0.1:9000
+```
+3. Set `AWS_S3_ENDPOINT_URL=http://172.27.0.5:9000`in your `.env` file.
+
+
 ## Storage
 By default v2 uses a built-in minio container. Some users may want a different solution such as S3 or Azure. The configuration will vary slightly for each different type of storage.
 
