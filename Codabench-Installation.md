@@ -31,7 +31,7 @@ cd codabench
 cp .env_sample .env
 ```
 
-Then edit the necessary settings inside. The most important are the database, storage, and Caddy/SSL settings.
+Then edit the necessary settings inside. The most important are the database, storage, and Caddy/SSL settings. For a quick local setup, you should not need to edit this file.
 
 #### For MacOS
 
