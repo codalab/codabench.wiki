@@ -37,9 +37,9 @@ Then edit the necessary settings inside. The most important are the database, st
 
 In `.env`, replace:
 ```
-SUBMISSIONS_API_URL=http://localhost/api
+SUBMISSIONS_API_URL=http://django:8000/api
 [...]
-AWS_S3_ENDPOINT_URL=http://localhost:9000/
+AWS_S3_ENDPOINT_URL=http://minio:9000/
 ```
 
 by
