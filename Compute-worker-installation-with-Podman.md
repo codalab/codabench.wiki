@@ -31,6 +31,8 @@ CONTAINER_ENGINE_EXECUTABLE=podman
 useradd worker
 ```
 
+> Note: In order to use podman later to launch the computer worker, you need to have logged out completely first from whatever user you were using and log in as "worker". If you fail to do so, your environment will likely store environment variables tied to the original user and launching podman will not work.
+
 ## For GPU compute worker VM
 
 You need to install nvidia packages supporting Podman and nvidia drivers:
