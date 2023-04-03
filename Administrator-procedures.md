@@ -1,5 +1,10 @@
 # Administrator procedures
 
+### :warning: Restart Codabench stack :warning: 
+
+By default, Codabench uses Caddy with Let's Encrypt certificate for serving HTTPS. Let's Encrypt has the limit of 5 certificates (duplicate) per week and the limit of 5 failures per account, per hostname, per hour. Therefore, you should not restart Codabench stack too many times per week by using command `docker-compose down` and `docker-compose up -d`. Because, everytime Caddy container restated, it requests Let's Encrypt new certificate. If your requests exceed the rate limits, you will be banded for a week.
+
+
 ### Give superuser privileges to an user
 
 ```python
