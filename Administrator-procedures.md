@@ -2,8 +2,18 @@
 
 ### :warning: Restart Codabench stack :warning: 
 
-By default, Codabench uses Caddy with Let's Encrypt certificate for serving HTTPS. Let's Encrypt has the limit of 5 certificates (duplicate) per week and the limit of 5 failures per account, per hostname, per hour. Therefore, you should not restart Codabench stack too many times per week by using command `docker-compose down` and `docker-compose up -d`. Because, everytime Caddy container restated, it requests Let's Encrypt new certificate. If your requests exceed the rate limits, you will be banded for a week.
+By default, Codabench uses Caddy with Let's Encrypt certificate for serving HTTPS. Let's Encrypt has the limit of 5 certificates (duplicate) per week and the limit of 5 failures per account, per hostname, per hour. Therefore, you should not restart Codabench stack too many times per week by using command `docker-compose down` and `docker-compose up -d`. Because, everytime Caddy container restated, it requests Let's Encrypt new certificate. If your requests exceed the rate limits, you will be banded for a week. (See more at : https://letsencrypt.org/docs/rate-limits/)
 
+During the development, if you want to update or restart some services (e.g : django), you should follow the bellowing steps:
+
+```
+docker-compose stop django
+docker-compose rm django # remove old django container
+docker-compose create django # create new django container with the changes from your development
+docker-compose start django
+```
+
+This procedure helps you update changes of your development on Django without restarting all Codabench stack (included Caddy).
 
 ### Give superuser privileges to an user
 
