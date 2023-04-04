@@ -37,16 +37,12 @@ Then edit the necessary settings inside. The most important are the database, st
 
 In `.env`, replace:
 ```
-SUBMISSIONS_API_URL=http://django:8000/api
-[...]
 AWS_S3_ENDPOINT_URL=http://minio:9000/
 ```
 
 by
 
 ```
-SUBMISSIONS_API_URL=http://example.com/api
-[...]
 AWS_S3_ENDPOINT_URL=http://docker.for.mac.localhost:9000/
 ```
 
