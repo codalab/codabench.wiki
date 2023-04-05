@@ -43,7 +43,7 @@ Make a file `.env` and put this in it:
 BROKER_URL=<desired broker URL>
 
 # Location to store submissions/cache -- absolute path!
-HOST_DIRECTORY=/codabench/storage
+HOST_DIRECTORY=/codabench
 
 # If SSL is enabled, then uncomment the following line
 #BROKER_USE_SSL=True
