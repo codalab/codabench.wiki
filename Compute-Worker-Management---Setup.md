@@ -53,11 +53,11 @@ Remarks:
 
 - The broker URL is an unique identifier of the job queue that the worker should listen to. To create a queue or obtain the broker URL of an existing queue, you can refer to [Queue Management](https://github.com/codalab/codabench/wiki/Queue-Management) wiki page.
 
-- `/codabench/storage` -- this path needs to be volumed into `/codabench` on the worker, as you can see below. You can select another location if convenient.
+- `/codabench` -- this path needs to be volumed into `/codabench` on the worker, as you can see below. You can select another location if convenient.
 
 ```bash
 docker run \
-    -v /codabench/storage:/codabench \
+    -v /codabench:/codabench \
     -v /var/run/docker.sock:/var/run/docker.sock \
     -d \
     --env-file .env \
