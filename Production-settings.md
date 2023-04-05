@@ -1,6 +1,6 @@
 # Disabling docker containers on prod
 
-To override settings on your production server, create a `docker-compose.override.yml` in the `competitions-v2` source directory.
+To override settings on your production server, create a `docker-compose.override.yml` in the `codabench` root directory.
 
 Add this to your `docker-compose.override.yml`:
 
