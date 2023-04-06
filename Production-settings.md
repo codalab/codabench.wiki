@@ -17,6 +17,7 @@ services:
     command: "/bin/true"
   createbuckets:
     entrypoint: "/bin/true"
+    restart: "no"
 ```
 
 This forces the worker to close instantly instead of running on the web host.
