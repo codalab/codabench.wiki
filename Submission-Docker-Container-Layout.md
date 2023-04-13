@@ -13,6 +13,8 @@ Is a remote and or local celery worker that listens to the main RabbitMQ server 
 # Submission Container
 The submission container is the container that participant's submissions get ran in. The image used to create this container is either the codalab competitions default if the organizer's haven't specified an image, or if they did specify an image, that one is used instead.
 
+The default docker image is `codalab/codalab-legacy:py37`. Organizers can specify their own image using either the [YAML file](https://github.com/codalab/codabench/wiki/Yaml-Structure) or the [editor](https://github.com/codalab/codabench/wiki/Competition-Management-&-List#6-edit-competition-button).
+
 This container is also created with some specific directories, some of which are only available at specific steps of the run. For example, generally for a submission there are 2 steps. The prediction step (If the submission needs to make predictions) and the scoring step, where the predictions are scored against the truth reference data.
 
 Here are the following directories:
