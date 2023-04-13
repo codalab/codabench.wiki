@@ -58,4 +58,8 @@ A container to build RiotJS tags into a single unified tag that can then be moun
 Task/Message management container. Organizes queues for Celery Tasks and compute workers. Any queues that get created are accessible through rabbit's own command line interface.
 
 ## Flower
-Administrative utility container for Celery tasks and qeues.
+Administrative utility container for Celery tasks and queues.
+
+## Competition docker image
+
+The services of Codabench run inside Docker environnments. This should not be confused with the Docker environnment used to run the submissions, which may vary for each benchmark. The docker running submissions is discussed here: https://github.com/codalab/codabench/wiki/Submission-Docker-Container-Layout.
