@@ -18,6 +18,9 @@ services:
   createbuckets:
     entrypoint: "/bin/true"
     restart: "no"
+    depends_on:
+      minio:
+        condition: service_started
 ```
 
 This forces the worker to close instantly instead of running on the web host.
