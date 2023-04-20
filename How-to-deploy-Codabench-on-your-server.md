@@ -163,7 +163,7 @@ ps: This problem may also be caused by a bug in minio, you need to do the follow
 - delete the current minio container and the corresponding image
 - re-execute docker-compose up -d 
 
-### display logos error: logos don't upload from minio:
+### Display logos error: logos don't upload from minio:
 Check bucket policy of public minio bucket: read/write access should be allowed.
 This can easily be done via the minio web console (local url minio:9000)
 ![minio-9000-bucketPolicy](https://user-images.githubusercontent.com/19392699/224348279-65fd619a-28ce-4b65-bdb1-c791508c9d21.png)
@@ -177,3 +177,31 @@ Solution
 
 - Uninstall snap docker
 - Install the official version of docker
+
+
+### Disabling docker containers on prod
+
+To override settings on your production server, create a `docker-compose.override.yml` in the `codabench` root directory.
+If on your production server, you are using remote MinIO or another cloud storage provider then you don't need **minio** container.
+If you have already buckets available for your s3 storage, you don't need **createbuckets** container.
+Therefore you should disable minio and createbuckets containers.
+
+Add this to your `docker-compose.override.yml`:
+
+```
+version: '3.4'
+services:
+  compute_worker:
+    command: "/bin/true"
+  minio:
+    restart: "no"
+    command: "/bin/true"
+  createbuckets:
+    entrypoint: "/bin/true"
+    restart: "no"
+    depends_on:
+      minio:
+        condition: service_started
+```
+
+This forces the worker to close instantly instead of running on the web host.
