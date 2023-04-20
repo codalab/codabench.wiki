@@ -2,6 +2,18 @@
 
 This document focuses on how to deploy the current project to the local machine or server you are on.
 
+- [Pull codabench develop branch code locally](#pull-codabench-develop-branch-code-locally)
+- [Installing docker and common docker commands](#installing-docker-and-common-docker-commands)
+- [Modify .env file configuration](#modify-env-file-configuration)
+- [Open Access Permissions for following port number](#open-access-permissions-for-following-port-number)
+- [Modify django-related configuration](#modify-django-related-configuration)
+- [Start service](#start-service)
+- [Set public bucket policy to read/write](#set-public-bucket-policy-to-readwrite)
+- [Checkout the log of the specified container](#checkout-the-log-of-the-specified-container)
+- [Stop service](#stop-service)
+- [Disabling docker containers on production](#disabling-docker-containers-on-production) (disabling local MinIO, local compute worker, etc.)
+- [Frequently asked questions (FAQs)](#frequently-asked-questions-faqs)
+
 ## Pull codabench develop branch code locally
 
 You need to complete the following steps
@@ -53,7 +65,8 @@ If you are deploying on a linux server, which usually has a firewall, you need t
 - Comment out the following code
 
     ![image](https://user-images.githubusercontent.com/50364579/112937133-b59cc880-9159-11eb-8bc8-06a11e63b293.png)
-## Start Service
+
+## Start service
 
 - execute command `sudo docker-compose up -d`
 - Check if the service is started properly `sudo docker-compose ps -a`
@@ -90,11 +103,40 @@ The following commands can help you debug
 - `sudo docker logs -f codabench_compute_worker_1` ： checkout compute-worker container logs in the docker-compose service
 - `sudo docker logs -f codabench_minio_1` : checkout minio container logs in the docker-compose service
 
-## Stop Service
+## Stop service
 
 - execute command `sudo docker-compose down --volumes`
 
-## FAQs
+
+## Disabling docker containers on production
+
+To override settings on your production server, create a `docker-compose.override.yml` in the `codabench` root directory.
+If on your production server, you are using remote MinIO or another cloud storage provider then you don't need **minio** container.
+If you have already buckets available for your s3 storage, you don't need **createbuckets** container.
+Therefore you should disable minio and createbuckets containers. You may also want to disable the compute worker that is contained in the main server compute, to keep only remote compute workers.
+
+Add this to your `docker-compose.override.yml`:
+
+```
+version: '3.4'
+services:
+  compute_worker:
+    command: "/bin/true"
+  minio:
+    restart: "no"
+    command: "/bin/true"
+  createbuckets:
+    entrypoint: "/bin/true"
+    restart: "no"
+    depends_on:
+      minio:
+        condition: service_started
+```
+
+This forces the worker to close instantly instead of running on the web host.
+
+
+## Frequently asked questions (FAQs)
 
 ### Invalid HTTP method
 
@@ -123,7 +165,7 @@ Solution
     - sudo docker-compose down --volumes
     - sudo docker-compose up -d
 
-### missing static resources(css/js)
+### Missing static resources(css/js)
 
 Solution: Change the value of the DEBUG parameter to True
 
@@ -163,6 +205,7 @@ ps: This problem may also be caused by a bug in minio, you need to do the follow
 - delete the current minio container and the corresponding image
 - re-execute docker-compose up -d 
 
+
 ### Display logos error: logos don't upload from minio:
 Check bucket policy of public minio bucket: read/write access should be allowed.
 This can easily be done via the minio web console (local url minio:9000)
@@ -177,31 +220,3 @@ Solution
 
 - Uninstall snap docker
 - Install the official version of docker
-
-
-### Disabling docker containers on prod
-
-To override settings on your production server, create a `docker-compose.override.yml` in the `codabench` root directory.
-If on your production server, you are using remote MinIO or another cloud storage provider then you don't need **minio** container.
-If you have already buckets available for your s3 storage, you don't need **createbuckets** container.
-Therefore you should disable minio and createbuckets containers.
-
-Add this to your `docker-compose.override.yml`:
-
-```
-version: '3.4'
-services:
-  compute_worker:
-    command: "/bin/true"
-  minio:
-    restart: "no"
-    command: "/bin/true"
-  createbuckets:
-    entrypoint: "/bin/true"
-    restart: "no"
-    depends_on:
-      minio:
-        condition: service_started
-```
-
-This forces the worker to close instantly instead of running on the web host.
