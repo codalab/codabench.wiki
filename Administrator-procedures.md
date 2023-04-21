@@ -33,3 +33,17 @@ Once you are logged in an account with superuser privileges, you have access to 
 <img width="443" alt="Capture d’écran 2023-01-25 à 15 19 14" src="https://user-images.githubusercontent.com/11784999/214587579-53b8f79c-dc51-4323-b48d-360dd7b5774f.png">
 
 From this interface, you can manage user accounts and more.
+
+
+### Migration
+
+```
+docker-compose exec django ./manage.py makemigrations
+docker-compose exec django ./manage.py migrate
+```
+
+### Collect static files
+
+```
+docker-compose exec django ./manage.py collectstatic --noinput
+```
