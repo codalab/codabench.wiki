@@ -19,7 +19,7 @@ This procedure helps you update changes of your development on Django without re
 
 ```python
 docker-compose exec django bash
-python manage.py shell_plus
+python manage.py shell_plus --plain
 >>> u = User.objects.get(username=<USERNAME>) # can also use email
 >>> u.is_staff = True
 >>> u.is_superuser = True
