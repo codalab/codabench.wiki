@@ -226,6 +226,7 @@ fact_sheet: {
 - **computation:** computation to be applied *must be accompanied by computation indexes*
   - computation options: sum, avg, min, max
 - **computation_indexes:** an array of indexes of the columns the computation should be applied to
+- **precision:** (*integer, default=2*) to round the score to *precision* number of degigits 
 ```yaml
 leaderboards:
   - title: Results
@@ -236,15 +237,18 @@ leaderboards:
         key: accuracy_1
         index: 0
         sorting: desc
+        precision: 2
       - title: Accuracy Score 2
         key: accuracy_2
         index: 1
         sorting: desc
+        precision: 3
       - title: Max Accuracy
         key: max_accuracy
         index: 2
         sorting: desc
         computation: max
+        precision: 3
         computation_indexes:
           - 0
           - 1
@@ -252,4 +256,5 @@ leaderboards:
         key: duration
         index: 3
         sorting: asc
+        precision: 2
 ```
