@@ -59,6 +59,7 @@ You may also create inverted benchmarks in which the role of datasets and algori
  - [Submission Process Overview](https://github.com/codalab/codabench/wiki/Submission-Process-Overview)
  - [Robot submissions](Robot-submissions)
  - [Running tests](Running-tests)
+ - [Manual validation](manual-validation)
 
 ## 4. How you can contribute
 
