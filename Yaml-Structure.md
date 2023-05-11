@@ -18,7 +18,7 @@ A version for the yaml is required as this platform can support multiple version
 - **description:** A brief description of the competition
 - **registration_auto_approve:** True/False. If True, participation requests will not require approval by competition administration. Defaults to False
 - **docker_image:** Can specify a specific docker image for the competition to use. Defaults to `codalab/codalab-legacy:py3`
-- **queue:** Queue submissions are sent to. Can be used to specify competition specific compute workers. Defaults to the standard queue shared by all competitions.
+- **queue:** Queue submissions are sent to. Can be used to specify competition specific compute workers. Defaults to the standard queue shared by all competitions. The queue should be referenced by its **Vhost**, not by its name. You can find the Vhost in ``Queue Management'' and the eye button ``View Queue Detail''.
 - **enable_detailed_results:** True/False. If True, competition will watch for a `detailed_results.html` file and send its contents to storage. More information [here](https://github.com/codalab/codabench/wiki/Detailed-Results-and-Visualizations).
 
 
