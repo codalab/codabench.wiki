@@ -75,7 +75,7 @@ docker run \
 
 ```bash
 nvidia-docker run \
-    -v /codabench/storage:/codabench \
+    -v /codabench:/codabench \
     -v /var/run/docker.sock:/var/run/docker.sock \
     -v /var/lib/nvidia-docker/nvidia-docker.sock:/var/lib/nvidia-docker/nvidia-docker.sock \
     -d \
