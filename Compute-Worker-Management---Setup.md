@@ -89,7 +89,7 @@ nvidia-docker run \
 
 ---
 
-### Optional: put data directly inside the compute worker
+## Optional: put data directly inside the compute worker
 
 The folder `HOST_DIRECTORY`, usually `/codabench`, is shared between the host (the compute worker) and the container running the submission (a new container is created for each submission). This means that you can put data in your worker, in this folder, so submissions can access it. You'll need to modify the scoring and/or ingestion programs accordingly, to points to the right path. This is especially useful if you work with confidential data, or with a heavy dataset.
 
