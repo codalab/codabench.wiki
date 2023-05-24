@@ -91,6 +91,8 @@ command: python3 /app/program/scoring.py /app/input/ /app/output/
 
 This specifies that python3 is going to run the scoring program (which is going to be located in /app/program/scoring.py) and from args using the input folder, which contains either the users own results or predictions from ingestion, to score and put the contents to the output folder also passed as an arg. The arguments are optional, but passing them may be more convenient.
 
+The scoring program can also output detailed results as a HTML file for each submission. [Click here for more information].
+
 ### Ingestion Program
 The ingestion program is a file that gets ran to generate the predictions from the submissions if necessary. As well this is usually a python script or a script in another language, but it can generally be anything.
 
