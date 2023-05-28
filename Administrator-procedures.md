@@ -54,14 +54,14 @@ docker-compose exec django ./manage.py collectstatic --noinput
 # Begin in codabench root directory
 cd codabench
 
-# see data we are going to purge
+# See data we are going to purge
 ls var
 
 # Purge data
 sudo rm -r var/postgres/*
 sudo rm -r var/minio/*
 
-# restart services and recreate database tables
+# Restart services and recreate database tables
 docker-compose down
 docker-compose up -d
 docker-compose exec django ./manage.py migrate
