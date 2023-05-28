@@ -51,13 +51,18 @@ docker-compose exec django ./manage.py collectstatic --noinput
 
 ### :warning: Delete POSTGRESDB and MINIO :warning: 
 ```bash
+# Begin in codabench root directory
 cd codabench
 
 # see data we are going to purge
 ls var
+
+# Purge data
 sudo rm -r var/postgres/*
 sudo rm -r var/minio/*
 
-# restart services
+# restart services and recreate database tables
+docker-compose down
 docker-compose up -d
+docker-compose exec django ./manage.py migrate
 ```
