@@ -58,7 +58,7 @@ pages:
 - **max_submissions:** Total submissions allowed per participant for the entire phase
 - **max_submissions_per_day:** Submission limit for each participant for a given day
 - **auto_migrate_to_this_phase:** Cannot be set on the first phase of the competition. This will re-submit all successful submissions from the previous phase to this phase at the time the phase starts.
-- **execution_time_limit_ms:** Execution time limit for submissions, given in milliseconds. Default is 600.
+- **execution_time_limit:** Execution time limit for submissions, given in seconds. Default is 600.
 - **hide_output:** True/False. If True, stdout/stderr for all submissions to this phase will be hidden from users who are not competition administrators or collaborators.
 
 ```yaml
@@ -68,7 +68,7 @@ phases:
     description: Tune your models
     start: 2019-12-12
     end: 2020-02-01
-    execution_time_limit_ms: 1200
+    execution_time_limit: 1200
     tasks:
       - 0
   - index: 1
