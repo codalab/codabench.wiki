@@ -39,6 +39,8 @@ The HTTP/HTTPs web server. It acts as a proxy for the Django container. This con
 ## Postgres (Labeled DB in docker-compose)
 The default database container. It will contain the default Postgres database used by codalab. (Name/user/pass,etc determined by .env.) If you need to make manual DB changes, this is the container to look into.
 
+Here is the DB schema ![codabench_db](https://github.com/codalab/codabench/assets/7440668/7d8caf1d-cfdb-46cb-af48-2a2bcdc979eb)
+
 ## Compute Worker
 The container(s) (can be external) that runs submissions for the codalab instance on their associated queues. The default workers are tied to the default queue.
 
