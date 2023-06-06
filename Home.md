@@ -49,7 +49,6 @@ You may also create inverted benchmarks in which the role of datasets and algori
 
 #### Codabench Platform Technical Information and Management
 
- - [Overall Architecture](Overall-Architecture)
  - [Codabench Basic Installation Guide](https://github.com/codalab/codabench/wiki/Codabench-Installation)
  - [How to Deploy Server](https://github.com/codalab/codabench/wiki/How-to-deploy-Codabench-on-your-server)
  - [Administrator procedures](Administrator-procedures)
