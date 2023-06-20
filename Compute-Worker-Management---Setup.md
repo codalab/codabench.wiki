@@ -87,6 +87,22 @@ nvidia-docker run \
     codalab/competitions-v2-compute-worker:nvidia 
 ```
 
+## Cleaning up periodically
+
+It is recommended to clean up docker images and containers regularly to avoid filling up the storage.
+
+1. Run the following command:
+
+```
+sudo crontab -e
+```
+
+2. Add the following line:
+
+```
+@daily docker system prune -af
+```
+
 ---
 
 ## Optional: put data directly inside the compute worker
