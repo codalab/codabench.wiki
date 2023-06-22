@@ -55,7 +55,7 @@ and these are applied across the columns specified as `computation_indexes`.
 So in the example above, the computation option specified is `max` and the indexes are 0 and 1, meaning we will take the max score of columns at index 0 and 1 (ie: .5 and .75) so .75 is returned in the computation.
 
 ## Primary columns
-Ranking is determined first by the primary column of the leaderboard. In the yaml, this is the column at index 0. This option can be changed in the competition editor.
+**Ranking is determined first by the primary column of the leaderboard**. In the `competition.yaml`, this is the column at index 0. This option can be changed in the competition editor.
 After sorting scores by the primary column (asc or desc as specified on the column) sorting then continues from left to right. Final sorting is done by the `submitted_at` timestamp, so that if submissions have identical scores (as in the case of baselines), the earlier submissions will be ranked higher.
 Example (with Max Accuracy set as the primary column):
 ```
