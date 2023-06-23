@@ -17,6 +17,8 @@ This procedure helps you update changes of your development on Django without re
 
 ### Give superuser privileges to an user
 
+With superuser privileges, the user can edit any benchmark and can access the Django admin interface.
+
 ```python
 docker-compose exec django bash
 python manage.py shell_plus --plain
@@ -25,15 +27,6 @@ python manage.py shell_plus --plain
 >>> u.is_superuser = True
 >>> u.save()
 ```
-
-### Django Admin interface
-
-Once you are logged in an account with superuser privileges, you have access to the "Django Admin" interface:
-
-<img width="443" alt="Capture d’écran 2023-01-25 à 15 19 14" src="https://user-images.githubusercontent.com/11784999/214587579-53b8f79c-dc51-4323-b48d-360dd7b5774f.png">
-
-From this interface, you can manage user accounts and more.
-
 
 ### Migration
 
@@ -47,7 +40,6 @@ docker-compose exec django ./manage.py migrate
 ```
 docker-compose exec django ./manage.py collectstatic --noinput
 ```
-
 
 ### :warning: Delete POSTGRESDB and MINIO :warning: 
 ```bash
@@ -66,3 +58,39 @@ docker-compose down
 docker-compose up -d
 docker-compose exec django ./manage.py migrate
 ```
+
+
+# Django Admin interface
+
+Once you are logged in an account with superuser privileges, you have access to the "Django Admin" interface:
+
+<img width="443" alt="Capture d’écran 2023-01-25 à 15 19 14" src="https://user-images.githubusercontent.com/11784999/214587579-53b8f79c-dc51-4323-b48d-360dd7b5774f.png">
+
+From this interface, you can manage user accounts and more.
+
+### Edit announcement and news
+
+In the Django admin interface, click on `Announcements` or `New posts`:
+
+<img width="656" alt="Capture d’écran 2023-06-23 à 14 06 14" src="https://github.com/codalab/codabench/assets/11784999/de2a053f-c804-4c2a-a7ff-0df189c1d79c">
+
+For announcement, only the first announcement is read by the front page. For news, all objects are read as separate news.
+You can create and edit objects using the interface. Write the announcement and news using HTML to format the text, add links, and more:
+
+<img width="626" alt="Capture d’écran 2023-06-23 à 14 08 19" src="https://github.com/codalab/codabench/assets/11784999/38c0d1ce-9b27-44bb-804b-c4eed55613df">
+
+
+### Delete an user
+
+Go to `Users`:
+
+<img width="658" alt="Capture d’écran 2023-06-23 à 14 09 13" src="https://github.com/codalab/codabench/assets/11784999/47b45c3e-13ed-4870-a83d-a25338aeaa39">
+
+Select it, select the `Delete selected users` action and click on `Go`:
+ 
+<img width="444" alt="Capture d’écran 2023-06-23 à 14 09 52" src="https://github.com/codalab/codabench/assets/11784999/c0fdd7ff-0c46-4bae-b9e2-7d4e0b774ec2">
+
+
+
+
+
