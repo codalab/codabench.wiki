@@ -46,7 +46,7 @@ by
 AWS_S3_ENDPOINT_URL=http://docker.for.mac.localhost:9000/
 ```
 
-_If needed, some troubleshooting of this step is provided at the end of this page._
+_If needed, some troubleshooting of this step is provided at [the end of this page](#troubleshooting-storage-endpoint-url) or [in this page](https://github.com/codalab/codabench/wiki/How-to-deploy-Codabench-on-your-server#frequently-asked-questions-faqs)._
 
 ## 4. Start the service
 
