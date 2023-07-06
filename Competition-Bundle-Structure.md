@@ -94,8 +94,7 @@ This specifies that python3 is going to run the scoring program (which is going 
 The scoring program outputs a `scores.json` file containing the results for each columns of the leaderboard. After computing a submission, this file should look like something like this:
 
 ```json
-accuracy: 0.886
-duration: 42.4
+{"accuracy": 0.886, "duration": 42.4}
 ```
 
 The keys should match the leaderboard columns keys defined in [the `competition.yaml` file](https://github.com/codalab/codabench/wiki/Yaml-Structure).
