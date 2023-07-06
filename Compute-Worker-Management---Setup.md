@@ -87,6 +87,14 @@ nvidia-docker run \
     codalab/competitions-v2-compute-worker:nvidia 
 ```
 
+## Check logs
+
+Use the following command to check logs and ensure eveything is working fine:
+
+```
+docker logs -f compute_worker
+```
+
 ## Cleaning up periodically
 
 It is recommended to clean up docker images and containers regularly to avoid filling up the storage.
