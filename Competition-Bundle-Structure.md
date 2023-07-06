@@ -91,6 +91,15 @@ command: python3 /app/program/scoring.py /app/input/ /app/output/
 
 This specifies that python3 is going to run the scoring program (which is going to be located in /app/program/scoring.py) and from args using the input folder, which contains either the users own results or predictions from ingestion, to score and put the contents to the output folder also passed as an arg. The arguments are optional, but passing them may be more convenient.
 
+The scoring program outputs a `scores.json` file containing the results for each columns of the leaderboard. After computing a submission, this file should look like something like this:
+
+```json
+accuracy: 0.886
+duration: 42.4
+```
+
+The keys should match the leaderboard columns keys defined in [the `competition.yaml` file](https://github.com/codalab/codabench/wiki/Yaml-Structure).
+
 The scoring program can also output detailed results as a HTML file for each submission. [Click here for more information](https://github.com/codalab/codabench/wiki/Detailed-Results-and-Visualizations).
 
 ### Ingestion Program
