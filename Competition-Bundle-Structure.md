@@ -97,7 +97,7 @@ The scoring program outputs a `scores.json` file containing the results for each
 {"accuracy": 0.886, "duration": 42.4}
 ```
 
-The keys should match the leaderboard columns keys defined in [the `competition.yaml` file](https://github.com/codalab/codabench/wiki/Yaml-Structure).
+The keys should match the leaderboard columns keys defined in [the `competition.yaml` file](https://github.com/codalab/codabench/wiki/Yaml-Structure#leaderboards).
 
 The scoring program can also output detailed results as a HTML file for each submission. [Click here for more information](https://github.com/codalab/codabench/wiki/Detailed-Results-and-Visualizations).
 
