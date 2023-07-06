@@ -216,7 +216,7 @@ fact_sheet: {
 
 #### Required
 - **title:** Title of the column
-- **key:** Key for the scoring program to write to
+- **key:** Key for the scoring program to write to. The keys must match the keys of the `scores.json` file returned by the scoring program, as mentionned [here](https://github.com/codalab/codabench/wiki/Competition-Bundle-Structure#scoring-program).
 - **index:** Number specifying the order the column should show up on the leaderboard
 
 #### Optional
