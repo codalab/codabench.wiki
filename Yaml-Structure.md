@@ -60,6 +60,8 @@ pages:
 - **auto_migrate_to_this_phase:** Cannot be set on the first phase of the competition. This will re-submit all successful submissions from the previous phase to this phase at the time the phase starts.
 - **execution_time_limit:** Execution time limit for submissions, given in seconds. Default is 600.
 - **hide_output:** True/False. If True, stdout/stderr for all submissions to this phase will be hidden from users who are not competition administrators or collaborators.
+- **starting_kit:** path to the starting kit, a folder that participants will be able to download. Put there any useful files to help participants (example submissions, notebooks, documentation).
+- **public_data:** path to public data, that participants will be able to download.
 
 ```yaml
 phases:
@@ -69,6 +71,8 @@ phases:
     start: 2019-12-12
     end: 2020-02-01
     execution_time_limit: 1200
+    starting_kit: starting_kit
+    public_data: public_data
     tasks:
       - 0
   - index: 1
