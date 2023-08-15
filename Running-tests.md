@@ -14,6 +14,14 @@ $ open vnc://0.0.0.0:5900
 # And login with password "secret"
 ```
 
+#### CircleCI
+
+To simulate the tests run by CircleCI locally, run the following command:
+
+```sh
+docker-compose -f docker-compose.yml -f docker-compose.selenium.yml exec django py.test src/ -m "not e2e"
+```
+
 ## Example competitions
 
 The repo comes with a couple examples that are used during tests:
