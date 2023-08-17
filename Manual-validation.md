@@ -12,3 +12,4 @@ This is especially useful when validating a "bump" pull request made by the depe
 1. Delete queue
 1. Delete competition
 1. Admin page
+1. Look at the logs for any problematic messages (`docker-compose logs -f`)
