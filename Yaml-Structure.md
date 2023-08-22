@@ -31,6 +31,8 @@ description: Calculate pi to as many digits as possible, as quick as you can.
 image: images/pi.png
 terms: pages/terms.md
 registration_auto_approve: True
+contact_email: orginizer_email@competition.com
+reward: $1000 for the winner
 ```
 
 ## Pages
