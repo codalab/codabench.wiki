@@ -45,10 +45,7 @@ The trash icon deletes the current queue. There will be a confirmation dialogue.
 
 # Compute workers setup
 
-See [compute worker management and setup](https://github.com/codalab/codabench/wiki/Compute-Worker-Management---Setup) for more information about workers configuration.
-
-
----
+See **[compute worker management and setup](https://github.com/codalab/codabench/wiki/Compute-Worker-Management---Setup)** for more information about workers configuration.
 
 Internal and external compute workers can be linked to CodaLab competitions. The queues dispatch the jobs between the compute workers. Note that a queue can receive jobs (submissions) from several competitions, and can send them to several compute workers. The general architecture of queues and workers can be represented like this:
 
