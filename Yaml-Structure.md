@@ -20,7 +20,8 @@ A version for the yaml is required as this platform can support multiple version
 - **docker_image:** Can specify a specific docker image for the competition to use. Defaults to `codalab/codalab-legacy:py3`
 - **queue:** Queue submissions are sent to. Can be used to specify competition specific compute workers. Defaults to the standard queue shared by all competitions. The queue should be referenced by its **Vhost**, not by its name. You can find the Vhost in `Queue Management` and the eye button `View Queue Detail`.
 - **enable_detailed_results:** True/False. If True, competition will watch for a `detailed_results.html` file and send its contents to storage. [More information here](https://github.com/codalab/codabench/wiki/Detailed-Results-and-Visualizations).
-
+- **contact_email:**  a valid contact email  
+- **reward:** a string to show reward of a competition e.g. $1000 for competition
 
 
 ```yaml
