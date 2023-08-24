@@ -1,6 +1,4 @@
-**August 2023:** This page is outdated and need some improvements:
-- New screenshots because the interface has changed,
-- Proof-reading and re-writing.
+**August 2023:** This page is outdated and will be updated soon.
 
 ---
 
