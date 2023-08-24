@@ -30,7 +30,20 @@ Your choices are:
 - Create Competition Dump: Creates a competition dump from the current competition state. The file will appear in the same modal once it's done.
 - Refresh Table: Refreshes the current files, for example any competition dumps that have just finished.
 
-### Manage Submissions
+# Overview
+
+## Organizer Admin Features
+
+### Submissions
+To access these features, simply visit the competition detail page, click the admin access icon, and select manage submissions. From here you can:
+ - Delete submissions
+ - Re-run submissions
+ - Set a submissions score
+ - Force a submission to leaderboard
+
+You can also view the logs, and all output associated with a submission.
+
+#### Manage Submissions
 ![image](https://user-images.githubusercontent.com/28552312/71231464-f04f5a00-22a2-11ea-9ee6-a9280c97e220.png)
 
 - Download CSV: Download a CSV file with all submission info
@@ -44,7 +57,13 @@ Your choices are:
    - Red Trash Can: Deletes the submission
    - Green arrow: Puts this submission on the leaderboard
 
-### Manage Participants
+### Participants
+To access these functions, simply visit the participants page. From here you should be able to:
+ - Email all participants
+ - Approve/Deny participants
+ - Revoke participants
+
+#### Manage Participants
 ![image](https://user-images.githubusercontent.com/28552312/71231630-aa46c600-22a3-11ea-8efd-2390914de2e8.png)
 
 - Search: Search for a participant by username or email address.
