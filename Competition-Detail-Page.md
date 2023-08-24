@@ -1,3 +1,9 @@
+**August 2023:** This page is outdated and need some improvements:
+- New screenshots because the interface has changed,
+- Proof-reading and re-writing.
+
+---
+
 # Overview
 The competition detail page is the main way to interact with competitions. This is where your participants (Or if you are a participant) will read the pages you uploaded, register, make submissions, and check results.
 
