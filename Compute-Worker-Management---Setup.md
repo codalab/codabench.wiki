@@ -143,7 +143,7 @@ To build the GPU version:
 docker build -t codalab/competitions-v2-compute-worker:nvidia -f Dockerfile.compute_worker_gpu .
 ```
 
-Updating the image
+Updating the image (add tag `:latest`, `:nvidia` or else if needed)
 
 ```bash
 docker push codalab/competitions-v2-compute-worker
