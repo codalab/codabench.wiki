@@ -43,6 +43,7 @@ Here is the DB schema ![codabench_db](https://github.com/codalab/codabench/asset
 
 ## Compute Worker
 The container(s) (can be external) that runs submissions for the codalab instance on their associated queues. The default workers are tied to the default queue.
+Commands to re-build to compute worker Docker image can be found [here](https://github.com/codalab/codabench/wiki/Compute-Worker-Management---Setup#building-compute-worker).
 
 ## Site Worker
 The container that runs various tasks for the Django container such as unpacking and processing a competition bundle.
