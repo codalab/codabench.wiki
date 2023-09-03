@@ -2,7 +2,7 @@
 
 This page is where you will create, edit, and manage tasks, datasets, programs and submissions. Datasets that have been created by bundle upload can be show here as well.
 
-You can access this interface by clicking on "Resources" in the top right corner:
+You can access this interface by clicking on "**Resources**" in the top right corner:
 
 <img width="563" alt="Capture d’écran 2023-09-03 à 18 30 38" src="https://github.com/codalab/codabench/assets/11784999/4cc8e083-2111-434e-acc7-bfa9f0c78703">
 
@@ -13,7 +13,7 @@ Here is an overview of the interface:
 
 <img width="1180" alt="Capture d’écran 2023-09-03 à 18 32 36" src="https://github.com/codalab/codabench/assets/11784999/154638a9-63a1-4720-b3e3-bc6d7e122f30">
 
-Note that there are three tabs: "submissions", "datasets and programs" and "tasks".
+Note that there are three tabs: "**submissions**", "**datasets and programs**" and "**tasks**".
 
 ### Show Auto Created
 When checked, this checkbox enables displaying datasets that were made through processing competition bundles, and other methods besides using the site's form interfaces.
