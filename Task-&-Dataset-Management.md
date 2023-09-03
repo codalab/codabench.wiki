@@ -1,38 +1,25 @@
 # Overview
-This page is where you will create, edit, and manage tasks and datasets. Datasets that have been created by bundle upload can be show here as well.
 
-For a general breakdown of the roles of different types of datasets, see this link: [Competition Bundle Structure: Data types and their role](https://github.com/codalab/competitions-v2/wiki/Competition-Bundle-Structure#data-types-and-their-role)
+This page is where you will create, edit, and manage tasks, datasets, programs and submissions. Datasets that have been created by bundle upload can be show here as well.
 
-![wip_codalab_v2_task_management_label](https://user-images.githubusercontent.com/28552312/71229509-a82c3980-229a-11ea-8267-db8a6e774c3b.png)
+You can access this interface by clicking on "Resources" in the top right corner:
 
-![image](https://user-images.githubusercontent.com/28552312/71229794-ca728700-229b-11ea-9958-568485086d80.png)
+<img width="563" alt="Capture d’écran 2023-09-03 à 18 30 38" src="https://github.com/codalab/codabench/assets/11784999/4cc8e083-2111-434e-acc7-bfa9f0c78703">
 
-1) Navigation tabs
-1) Search Inputs
-   - Text search
-   - Type filtering (Dataset only)
-   - Show Auto Created/Show Public Tasks
-1) Add Dataset/Task
-1) Delete Button
-1) Pagination
 
-## Navigation Tabs
-The navigation tabs are used to switch between the dataset management, and task management views (Does not change the page).
+For a general breakdown of the roles of different types of datasets, see this link: [Competition Bundle Structure: Data types and their role](https://github.com/codalab/competitions-v2/wiki/Competition-Bundle-Structure#data-types-and-their-role).
 
-## Search Inputs
-The search inputs are used to filter for specific datasets/tasks, or ones matching the criteria you set (Only yours or those that are public).
+Here is an overview of the interface:
 
-### Text Search
-Used for text matching. Use this if you know the name of the dataset you are looking for.
+<img width="1180" alt="Capture d’écran 2023-09-03 à 18 32 36" src="https://github.com/codalab/codabench/assets/11784999/154638a9-63a1-4720-b3e3-bc6d7e122f30">
 
-### Type filtering (Dataset only)
-Use this to filter for specific types of datasets. For example if you want to find your last submission, if you filter the type by submission, the first one should be the last submission made.
+Note that there are three tabs: "submissions", "datasets and programs" and "tasks".
 
-### Show Auto Created (Dataset only)
+### Show Auto Created
 When checked, this checkbox enables displaying datasets that were made through processing competition bundles, and other methods besides using the site's form interfaces.
 
-### Show Public Tasks (Task only)
-This will enable showing all tasks marked as public.
+### Show Public
+This will enable showing all objects marked as public.
 
 ## Add Dataset:
 
