@@ -7,6 +7,6 @@ To begin, just click the paper clip icon, or the bar next to it. It should open 
 
 ![image (8)](https://user-images.githubusercontent.com/28552312/71214435-27ede000-226a-11ea-8dde-6bf4bf470677.png)
 
-### Retro-compatibility
+### Backward compatibility
 
 If you previously used [CodaLab Competitions](https://github.com/codalab/codalab-competitions), note that Codabench is compatible with CodaLab bundles.
