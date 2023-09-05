@@ -111,6 +111,18 @@ sudo crontab -e
 @daily docker system prune -af
 ```
 
+## Keep track of the worker
+
+It is recommended to store the docker container hostname to identify the worker. This way, it is easier to troubleshoot issues when having multiple workers in one queue. To get the hostname, simply run `docker ps` and look at the key `CONTAINER ID` at the beginning of the output:
+
+```sh
+$ docker ps
+CONTAINER ID   IMAGE                                           COMMAND                  CREATED      STATUS      PORTS     NAMES
+1a2b3d4e5f67   codalab/competitions-v2-compute-worker:latest   "/bin/sh -c 'celery …"   3 days ago   Up 3 days             compute_worker
+```
+
+For each submission made to your queue, you can know what worker computed the ingestion and the scoring jobs in the [server status page]().
+
 ---
 
 ## Optional: put data directly inside the compute worker
