@@ -121,7 +121,7 @@ CONTAINER ID   IMAGE                                           COMMAND          
 1a2b3d4e5f67   codalab/competitions-v2-compute-worker:latest   "/bin/sh -c 'celery …"   3 days ago   Up 3 days             compute_worker
 ```
 
-For each submission made to your queue, you can know what worker computed the ingestion and the scoring jobs in the [server status page]().
+For each submission made to your queue, you can know what worker computed the ingestion and the scoring jobs in the [server status page](https://github.com/codalab/codabench/wiki/Server-status-page).
 
 ---
 
