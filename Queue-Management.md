@@ -1,5 +1,5 @@
 # Overview
-The queue management page lists all queues you have access to, and optionally all current public queues. For queues you've created, it will also show options for editing, deleting, and copying and displaying the broker url. You can also create new Queues from this page.
+The queue management page lists all queues you have access to, and optionally all current public queues. For queues you've created, it will also show options for editing, deleting, and copying and displaying the broker url. You can also create new Queues from this page. You can use the [server status page](https://github.com/codalab/codabench/wiki/Server-status-page) to have an overview of the submissions made to a queue you own.
 
 
 ![wip_codalab_v2_q_mgmt](https://user-images.githubusercontent.com/28552312/71212869-0dfece00-2267-11ea-9971-e5a13b65ea0a.png)
