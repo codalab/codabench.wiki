@@ -4,11 +4,11 @@ The server status page gives information about past and current submissions, and
 
 <img width="1164" alt="Capture d’écran 2023-09-05 à 14 28 45" src="https://github.com/codalab/codabench/assets/11784999/4bdc0662-ad72-4894-9611-966978652443">
 
-Note that `*` refers to the default queue of the platform.
+Note that `*` refers to the default queue of the platform. "Hostname" refers to the docker container ID of the compute worker that computed the job.
 
 ### How to access the interface
 
-You can access it either from the top right menu, or from the "Queue management" page, as shown in the screenshots below.
+You can access it either from the top right menu, or from the "[Queue management](https://github.com/codalab/codabench/wiki/Queue-Management)" page, as shown in the screenshots below.
 
 <img width="502" alt="Capture d’écran 2023-09-05 à 14 24 24" src="https://github.com/codalab/codabench/assets/11784999/0d87060c-b095-42eb-a69f-272d4ba94215">
 
