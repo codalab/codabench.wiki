@@ -220,3 +220,8 @@ Solution
 
 - Uninstall snap docker
 - Install the official version of docker
+
+## Securing Codabench and Minio
+If you secure codabench (https) then communication with minio breaks as browsers won't let a secure site reach out and talk to unsecure ones. Below are the steps to secure both.
+
+### Certbot and Letsencrpyt
