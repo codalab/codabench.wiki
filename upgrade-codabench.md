@@ -1,3 +1,3 @@
 # Instructions for upgrading Codabench's version
 
-* [Upgrade RabbitMQ](upgrade-codabench/upgrade-rabbitmq)
+* [Upgrade RabbitMQ](https://github.com/codalab/codabench/wiki/Upgrade-RabbitMQ)
