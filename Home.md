@@ -59,6 +59,7 @@ You may also create inverted benchmarks in which the role of datasets and algori
  - [Robot submissions](Robot-submissions)
  - [Running tests](Running-tests)
  - [Manual validation](manual-validation)
+ - [Upgrade Codabench](upgrade-codabench)
 
 ## 4. How you can contribute
 
