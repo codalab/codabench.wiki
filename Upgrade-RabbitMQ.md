@@ -22,7 +22,7 @@ Add `WORKER_CONNECTION_TIMEOUT=<your timeout value>` into your `.env` file with 
 
 ```
 git pull
-docker build rabbit
+docker-compose build rabbit
 docker-compose up -d
 ```
 
