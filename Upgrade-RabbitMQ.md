@@ -13,7 +13,7 @@ For example:
 
 ```
 docker-compose stop rabbit && docker-compose rm rabbit
-rm -rvf .var/rabbitmq/*
+sudo rm -rvf var/rabbit/*
 ```
 
 ## Switch to the lastest RabbitMQ version
