@@ -66,7 +66,7 @@ You may also create inverted benchmarks in which the role of datasets and algori
 - Use [Codabench](https://codabench.org/) by either participating in a competition or hosting a new competition.
 - Find a bug? Got a feature request? Submit a [GitHub issue](https://github.com/codalab/codalab/issues?state=open).
 - [P1 issues](https://github.com/codalab/codabench/issues?q=is%3Aissue+is%3Aopen+label%3AP1) are the most important ones.
-- Submit pull requests on GitHub to implement new features or fix bugs.
+- Submit pull requests on GitHub to implement new features or fix bugs (see [contributing.md](https://github.com/codalab/codabench/blob/develop/.github/CONTRIBUTING.md)).
 - Improve this documentation.
 - Let others know about Codabench!
 
