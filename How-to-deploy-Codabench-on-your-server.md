@@ -227,3 +227,7 @@ Codabench uses **Caddy** to manage HTTPS and secure Codabench. What you need is 
 For securing MinIO, you should install a reverse-proxy, e.g: Nginx, and have a valid SSL certificate. Here is a tutorial sample:
 
 [Secure MinIO with Certbot and Letsencrypt](https://blog.min.io/minio-nginx-letsencrypt-certbot/)
+
+**Don't forget to update your AWS_S3_ENDPOINT_URL parameter**
+
+Update it to `AWS_S3_ENDPOINT_URL=https://<your minio>`
