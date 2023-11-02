@@ -224,6 +224,7 @@ Solution
 ## Securing Codabench and Minio
 Codabench uses **Caddy** to manage HTTPS and secure Codabench. What you need is a valid DNS which's IP pointed to your instance.
 
+### Secure Minio with a reverse proxy
 For securing MinIO, you should install a reverse-proxy, e.g: Nginx, and have a valid SSL certificate. Here is a tutorial sample:
 
 [Secure MinIO with Certbot and Letsencrypt](https://blog.min.io/minio-nginx-letsencrypt-certbot/)
@@ -231,3 +232,56 @@ For securing MinIO, you should install a reverse-proxy, e.g: Nginx, and have a v
 **Don't forget to update your AWS_S3_ENDPOINT_URL parameter**
 
 Update it to `AWS_S3_ENDPOINT_URL=https://<your minio>`
+
+### Secure Minio on the same server as codabench (simpler)
+Summary:
+* Use same ssl certs from letsencrypt (certbot) but change fullchain.pem -> public.crt and privkey.pem -> private.key. I copied from ./certs/caddy (for django/caddy) to ./certs/minio/certs.
+* You need to change the command for minio to "server /export --certs-dir /root/.minio/certs" and not just "server /export"
+* Mount  in certs: 
+  - Add "- ./certs/minio:/root/.minio" under the minio service's "volumes" section
+* Certs must be in /${HOME}/.minio and for dockers ends up being /root/.minio
+* Here is an example docker-compose.yml change for this:
+```bash
+  #-----------------------------------------------
+  # Minio local storage helper
+  #-----------------------------------------------
+  minio:
+    image: minio/minio:RELEASE.2020-10-03T02-19-42Z
+    command: server /export --certs-dir /root/.minio/certs
+    volumes:
+      - ./var/minio:/export
+      - ./certs/minio:/root/.minio
+    restart: unless-stopped
+    ports:
+      - $MINIO_PORT:9000
+    env_file: .env
+    healthcheck:
+      test: ["CMD", "nc", "-z", "minio", "9000"]
+      interval: 5s
+      retries: 5
+  createbuckets:
+    image: minio/mc
+    depends_on:
+      minio:
+        condition: service_healthy
+    env_file: .env
+    # volumes:
+    #   This volume is shared with `minio`, so `z` to share it
+    #   - ./var/minio:/export
+    entrypoint: >
+      /bin/sh -c "
+      set -x;
+      if [ -n \"$MINIO_ACCESS_KEY\" ] && [ -n \"$MINIO_SECRET_KEY\" ] && [ -n \"$MINIO_PORT\" ]; then
+        until /usr/bin/mc config host add minio_docker https://minio:$MINIO_PORT $MINIO_ACCESS_KEY $MINIO_SECRET_KEY && break; do 
+          echo '...waiting...' && sleep 5; 
+        done;
+        /usr/bin/mc mb minio_docker/$AWS_STORAGE_BUCKET_NAME || echo 'Bucket $AWS_STORAGE_BUCKET_NAME already exists.';
+        /usr/bin/mc mb minio_docker/$AWS_STORAGE_PRIVATE_BUCKET_NAME || echo 'Bucket $AWS_STORAGE_PRIVATE_BUCKET_NAME already exists.';
+        /usr/bin/mc anonymous set download minio_docker/$AWS_STORAGE_BUCKET_NAME;
+      else
+        echo 'MINIO_ACCESS_KEY, MINIO_SECRET_KEY, or MINIO_PORT are not defined. Skipping buckets creation.';
+      fi;
+      exit 0;
+      "
+
+```
