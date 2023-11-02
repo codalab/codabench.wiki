@@ -283,5 +283,7 @@ Summary:
       fi;
       exit 0;
       "
-
 ```
+![image](https://github.com/codalab/codabench/assets/7649007/893b1d55-3d6e-45ed-887b-3df882c7e127)
+
+> Note: Don't forget to change the entrypoint to run **https** and not **http**.
