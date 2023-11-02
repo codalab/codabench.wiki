@@ -222,6 +222,8 @@ Solution
 - Install the official version of docker
 
 ## Securing Codabench and Minio
-If you secure codabench (https) then communication with minio breaks as browsers won't let a secure site reach out and talk to unsecure ones. Below are the steps to secure both.
+Codabench uses **Caddy** to manage HTTPS and secure Codabench. What you need is a valid DNS which's IP pointed to your instance.
 
-### Certbot and Letsencrpyt
+For securing MinIO, you should install a reverse-proxy, e.g: Nginx, and have a valid SSL certificate. Here is a tutorial sample:
+
+[Secure MinIO with Certbot and Letsencrypt](https://blog.min.io/minio-nginx-letsencrypt-certbot/)
