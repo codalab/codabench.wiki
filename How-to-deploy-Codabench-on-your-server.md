@@ -240,6 +240,16 @@ Summary:
 * Mount  in certs: 
   - Add "- ./certs/minio:/root/.minio" under the minio service's "volumes" section
 * Certs must be in /${HOME}/.minio and for dockers ends up being /root/.minio
+* Edit the .env with minio cert location:
+```bash
+MINIO_CERT_FILE=/root/.minio/certs/public.crt
+MINIO_KEY_FILE=/root/.minio/certs/private.key
+# MINIO_CERTS_DIR=/certs/caddy # was told .pem files could work but for now separating
+MINIO_CERTS_DIR=/root/.minio/certs # either this or the CERT\KEY above is redundant...but it works for now.
+# NOTE! if you change this port, change it in AWS_S3_ENDPOINT_URL as well
+MINIO_PORT=9000
+
+```
 * Here is an example docker-compose.yml change for this:
 ```bash
   #-----------------------------------------------
