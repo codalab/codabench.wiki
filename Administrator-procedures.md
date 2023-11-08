@@ -105,7 +105,28 @@ Flower is a web based tool for monitoring and administrating Celery clusters. By
 For more information on flower, please visit:
 https://flower.readthedocs.io/en/latest/
 
+# Storage analytics
+## The interface
+The storage analytics page is accessible at [codalab-url/analytics/](https://www.codabench.org/analytics/) under the storage tab.
 
+![image](https://github.com/codalab/codabench/assets/15732780/5107b308-b445-45a3-91d9-b1fbfb5a1ed9)
 
+From this interface you will have access to various analytics data:
+- A storage usage history chart
+- A competitions focus storage evolution, distribution and table
+- A users focus storage evolution, distribution and table
 
+All of those data can be filtered by date range and resolution, and exported as CSVs.
 
+The data displayed in those charts are only shaped from a background analysis that takes place every Sunday at 02:00 UTC time (value editable in the `src/settings/base.py`).
+
+## The background task
+
+The analytics task is a celery tasked named `analytics.tasks.create_storage_analytics_snapshot`.
+What it does:
+- It scans the database looking for file sizes that are not set or flagged in error
+- Actually measures their size and saves it in the database
+- Aggregate the storage space used by day and by Competition/User(for example everyday for the last year for each competition) by looking at the database file size fields
+- For data related to the _Platform Administration_ it measures as well the database backup folder directly from the storage instance.
+- Everything is saved as multiple snapshot in time in each Category table (i.g.: `UserStorageDataPoint`)
+- This tasks also runs a database <-> storage inconsistency check and saves the results in a log file located in the the `logs/` folder
