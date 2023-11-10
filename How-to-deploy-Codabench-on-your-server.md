@@ -12,6 +12,7 @@ This document focuses on how to deploy the current project to the local machine 
 - [Checkout the log of the specified container](#checkout-the-log-of-the-specified-container)
 - [Stop service](#stop-service)
 - [Disabling docker containers on production](#disabling-docker-containers-on-production) (disabling local MinIO, local compute worker, etc.)
+- [Personalize the main banner](#personalize-main-banner)
 - [Frequently asked questions (FAQs)](#frequently-asked-questions-faqs)
 
 ## Pull codabench develop branch code locally
@@ -134,6 +135,19 @@ services:
 ```
 
 This forces the worker to close instantly instead of running on the web host.
+
+
+## Personalize Main Banner
+The main banner on the Codabench home page shows 3 organization logos
+- LISN (https://www.lisn.upsaclay.fr/)
+- Université Paris-Saclay (https://www.universite-paris-saclay.fr/)
+- CNRS (https://www.cnrs.fr/)
+<img width="1494" alt="Screenshot 2023-11-10 at 9 26 25 PM" src="https://github.com/codalab/codabench/assets/13259262/6ec1780d-227f-472e-84fd-1d08847a24b8">
+
+You can update these by:
+1. replacing the logos in `src/static/img/` folder
+2. updating the code in `src/templates/pages/home.html` to point to the right websites of your organizations
+
 
 
 ## Frequently asked questions (FAQs)
