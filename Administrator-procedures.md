@@ -130,3 +130,15 @@ What it does:
 - For data related to the _Platform Administration_ it measures as well the database backup folder directly from the storage instance.
 - Everything is saved as multiple snapshot in time in each Category table (i.g.: `UserStorageDataPoint`)
 - This tasks also runs a database <-> storage inconsistency check and saves the results in a log file located in the the `logs/` folder
+
+To manually start the task you can do the following:
+- Start codabench `docker-compose up -d`
+- Bash into the django container and start a python console:
+  - `docker-compose exec django bash`
+  - `python manage.py shell_plus --plain`
+- Manually start the task:
+  - `from analytics.tasks import create_storage_analytics_snapshot`
+  - `eager_results = create_storage_analytics_snapshot.apply_async()`
+  - If you check the logs of the app you should see "Task create_storage_analytics_snapshot started" coming from the worker_site container
+  - If you have to restart the task, don't worry it will only compute the size of the files that hasn't been computed yet.
+- Once the task is over you should be able to see the results on the web page
