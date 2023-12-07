@@ -11,15 +11,15 @@ The main steps are:
 
 # 1. Local testing and validation of the changes
 
-        "Maintain" role is needed on the repository
+"Maintain" role is needed on the repository
 
-        A working local installation is needed
+A working local installation is needed
 
-        Testing must be thorough, really trying to break the new changes. Do not trust the contributor.
+Testing must be thorough, really trying to break the new changes. Do not trust the contributor.
 
-        In addition to the checklist of the PR, follow this checklist: https://github.com/codalab/codabench/wiki/manual-validation
+In addition to the checklist of the PR, follow this checklist: https://github.com/codalab/codabench/wiki/manual-validation
 
-        Use "squash and merge" if there are too many commits
+Use "squash and merge" if there are too many commits
 
 
 # 2. Update the test server
@@ -79,7 +79,13 @@ docker compose exec django ./manage.py collectstatic --noinput
 
 # 3. Merge develop into master
 
-...
+Once some pull requests (~3 - 10) were merged into `develop`, we can prepare a merge into `master`.
+Simply create a new pull request from Github interface, selecting `master` as the base branch:
+
+<img width="488" alt="Capture d’écran 2023-12-07 à 16 45 53" src="https://github.com/codalab/codabench/assets/11784999/c1fd3ba3-f3a8-457b-a0fd-c664ae7e361d">
+
+In the text of the PR, link all relevant PR made to develop, and indicate the URL of the test server. 
+Example: https://github.com/codalab/codabench/pull/1166
 
 # 4. Update the production server
 
