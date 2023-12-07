@@ -2,14 +2,14 @@
 
 The main steps are:
 
-1. Local testing and validation of the changes
-2. Update the test server
-3. Merge develop into master
-4. Update the production server
+1. [Local testing and validation of the changes](#1-local-testing-and-validation-of-the-changes)
+2. [Update the test server](#2-update-the-test-server)
+3. [Merge develop into master](#3-merge-develop-into-master)
+4. [Update the production server](#4-update-the-production-server)
 
 
 
-### 1. Local testing and validation of the changes
+# 1. Local testing and validation of the changes
 
         "Maintain" role is needed on the repository
 
@@ -22,15 +22,65 @@ The main steps are:
         Use "squash and merge" if there are too many commits
 
 
-### 2. Update the test server
-    
-        After the deployment, live testing on the online platform must be done (a hard refresh may be needed)
+# 2. Update the test server
+
+Here are the necessary steps to update the Codabench server to reflect the last changes. We prodive here general guidelines that work for both the test server and the production server.
+
+### Log into the server
+```
+ssh codabench-server
+cd /home/codalab/codabench
+```
+
+Replace `codabench-server` by your own SSH host setting, or the IP address of the server.
+
+**Optional:** use codalab user account
+```
+sudo su codalab
+```
+
+### Pull the last change
+
+**On the test server always stay on `develop` branch. On the production server, always stay on `master` branch.**
+```
+git status
+git pull
+```
+
+### Restart Django
+```
+docker compose stop django
+docker compose rm django
+docker compose create django
+docker compose start django
+```
+
+If `docker compose` does not exist, use `docker-compose`.
+
+### Database migration 
+
+```
+docker compose exec django ./manage.py migrate
+```
+
+**Do not use `makemigrations`.** _Remark: [we need to solve the migration files configuration](https://github.com/codalab/codabench/issues/1109). In the meantime, `makemigrations --merge` may be needed._
+
+### Collect static files
+```
+docker compose exec django ./manage.py collectstatic --noinput
+```
+
+### Final testing
+
+- Access the platform from your browser
+- You may need a hard refresh (Maj + R) so the changes take effect.
+- Check that everything is working fine, the new changes, and the basic functionalities of the platform
 
 
-### 3. Merge develop into master
+# 3. Merge develop into master
 
 ...
 
-### 4. Update the production main server
+# 4. Update the production server
 
 Same procedure as 2.
