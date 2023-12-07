@@ -11,9 +11,26 @@ The main steps are:
 
 # 1. Local testing and validation of the changes
 
-"Maintain" role is needed on the repository
+Required:
+- "Maintain" role on the repository
+- A working local installation
 
-A working local installation is needed
+Pull the changes, checkout the branch you are testing and deploy your local instance:
+
+```
+cd codabench
+git pull
+git checkout branch
+docker-compose up -d
+```
+
+If necessary, migrate and collect static files (see https://github.com/codalab/codabench/wiki/Codabench-Installation).
+
+_💡 Remark: if the branch with the changes is from an external repository, you can create a branch in Codabench's repository and make a first merging into this new branch. Then, you'll be able to merge the new branch into master. This way, the automatic tests will be triggered._
+
+Here is the usual checklist in order to validate the pull request:
+<img width="237" alt="Capture d’écran 2023-12-07 à 16 48 32" src="https://github.com/codalab/codabench/assets/11784999/3b003311-df9b-42bb-9c20-0d3231db328a">
+
 
 Testing must be thorough, really trying to break the new changes. Do not trust the contributor.
 
@@ -89,4 +106,5 @@ Example: https://github.com/codalab/codabench/pull/1166
 
 # 4. Update the production server
 
-Same procedure as 2.
+Same procedure as [2. Update the test server](#2-update-the-test-server), but on the production server.
+Do not forget to access the platform and perform a final round of live testing after the deployment.
