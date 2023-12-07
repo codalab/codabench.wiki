@@ -11,6 +11,8 @@ The main steps are:
 
 # 1. Local testing and validation of the changes
 
+### Setup
+
 Required:
 - "Maintain" role on the repository
 - A working local installation
@@ -28,15 +30,24 @@ If necessary, migrate and collect static files (see https://github.com/codalab/c
 
 _💡 Remark: if the branch with the changes is from an external repository, you can create a branch in Codabench's repository and make a first merging into this new branch. Then, you'll be able to merge the new branch into master. This way, the automatic tests will be triggered._
 
+### Testing
+
 Here is the usual checklist in order to validate the pull request:
+
 <img width="237" alt="Capture d’écran 2023-12-07 à 16 48 32" src="https://github.com/codalab/codabench/assets/11784999/3b003311-df9b-42bb-9c20-0d3231db328a">
 
+The contributor may have provided guidelines for testing that you should follow.
+In addition to this:
+- Testing must be thorough, really trying to break the new changes. Try as many use cases as possible. Do not trust the contributor.
+- In addition to the checklist of the PR, you can follow this checklist to check that the basic functionalities of the platform are still working: [manual validation](https://github.com/codalab/codabench/wiki/manual-validation)
 
-Testing must be thorough, really trying to break the new changes. Do not trust the contributor.
+### Merging
 
-In addition to the checklist of the PR, follow this checklist: https://github.com/codalab/codabench/wiki/manual-validation
+Once everything is validated, merge the pull request.
+If there are many minor commits, use "squash and merge" to merge them into one.
 
-Use "squash and merge" if there are too many commits
+<img width="690" alt="Capture d’écran 2023-12-07 à 16 57 16" src="https://github.com/codalab/codabench/assets/11784999/eaedaeae-1690-473b-8934-dc92271917c1">
+
 
 
 # 2. Update the test server
