@@ -120,4 +120,5 @@ Example: https://github.com/codalab/codabench/pull/1166
 # 4. Update the production server
 
 Same procedure as [2. Update the test server](#2-update-the-test-server), but on the production server.
-Do not forget to access the platform and perform a final round of live testing after the deployment.
+
+**Do not forget to access the platform and perform a final round of live testing after the deployment.**
