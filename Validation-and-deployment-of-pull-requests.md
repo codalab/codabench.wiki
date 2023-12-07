@@ -71,8 +71,10 @@ sudo su codalab
 
 **On the test server always stay on `develop` branch. On the production server, always stay on `master` branch.**
 ```
+docker compose down
 git status
 git pull
+docker compose up -d
 ```
 
 ### Restart Django
