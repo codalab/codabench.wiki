@@ -29,6 +29,7 @@ docker-compose up -d
 If necessary, migrate and collect static files (see https://github.com/codalab/codabench/wiki/Codabench-Installation).
 
 _💡 Remark: if the branch with the changes is from an external repository, you can create a branch in Codabench's repository and make a first merging into this new branch. Then, you'll be able to merge the new branch into master. This way, the automatic tests will be triggered._
+_EDIT: It may be possible to trigger the tests even if the branch is external. To be confirmed._
 
 ### Testing
 
