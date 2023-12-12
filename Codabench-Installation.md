@@ -51,7 +51,15 @@ AWS_S3_ENDPOINT_URL=http://docker.for.mac.localhost:9000/
 
 _If needed, some troubleshooting of this step is provided at [the end of this page](#troubleshooting-storage-endpoint-url) or [in this page](https://github.com/codalab/codabench/wiki/How-to-deploy-Codabench-on-your-server#frequently-asked-questions-faqs)._
 
-## 4. Run the following commands
+## 4. Start the service
+
+To deploy the platform, run:
+
+```
+docker-compose up -d
+``` 
+
+## 5. Run the following commands
 
 Create the required tables in the database:
 
@@ -64,14 +72,6 @@ Generate the required static resource files:
 ```
 docker-compose exec django ./manage.py collectstatic --noinput
 ```  
-
-## 5. Start the service
-
-To deploy the platform, run:
-
-```
-docker-compose up -d
-``` 
 
 You should be able to verify it is running correctly by looking at the logs with `docker-compose logs -f` and by visting `localhost:80` (Depending on your configuration).
 
