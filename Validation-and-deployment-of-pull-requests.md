@@ -49,6 +49,7 @@ If there are many minor commits, use "squash and merge" to merge them into one.
 
 <img width="690" alt="Capture d’écran 2023-12-07 à 16 57 16" src="https://github.com/codalab/codabench/assets/11784999/eaedaeae-1690-473b-8934-dc92271917c1">
 
+You can then safely click on `Delete the branch`. It is a good practice to keep the project clean.
 
 
 # 2. Update the test server
