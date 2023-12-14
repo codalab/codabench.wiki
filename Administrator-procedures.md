@@ -146,3 +146,12 @@ eager_results = create_storage_analytics_snapshot.apply_async()
   - If you check the logs (`docker-compose logs -f`) of the app you should see "Task create_storage_analytics_snapshot started" coming from the worker_site container
   - If you have to restart the task, don't worry it will only compute the size of the files that hasn't been computed yet.
 - Once the task is over you should be able to see the results on the web page
+
+
+# User Quota management
+To increase the user quota:
+- go the django admin page
+- click user table
+- select the user for whom you want to increase/decrease quota
+- update the quota filed with required quota
+![image](https://github.com/codalab/codabench/assets/13259262/90437955-e3bd-4912-ae5f-31230ad1c5a5)
