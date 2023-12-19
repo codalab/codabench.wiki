@@ -45,8 +45,8 @@ BROKER_URL=<desired broker URL>
 # Location to store submissions/cache -- absolute path!
 HOST_DIRECTORY=/codabench
 
-# If SSL is enabled, then uncomment the following line
-#BROKER_USE_SSL=True
+# If SSL isn't enabled, then comment or remove the following line
+BROKER_USE_SSL=True
 ```
 
 Remarks:
