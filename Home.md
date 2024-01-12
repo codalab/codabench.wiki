@@ -30,6 +30,7 @@ You may also create inverted benchmarks in which the role of datasets and algori
  - [Competition Creation: Bundle](https://github.com/codalab/competitions-v2/wiki/Competition-Creation:-Bundle)
  - [Competition YAML Structure](https://github.com/codalab/competitions-v2/wiki/Yaml-Structure)
  - [Competition Bundle Structure](https://github.com/codalab/competitions-v2/wiki/Competition-Bundle-Structure) 
+ - [Competition Docker image](https://github.com/codalab/codabench/wiki/Competition-docker-image)
  - [Dataset competition creation and participate instruction](https://github.com/codalab/competitions-v2/wiki/Dataset-competition-creation-and-participate-instruction)
  - [Leaderboard Features](https://github.com/codalab/competitions-v2/wiki/Leaderboard-Functionality)
  - [Competition Examples](https://github.com/codalab/competition-examples/tree/master/codabench)
