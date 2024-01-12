@@ -1,1 +1,35 @@
-In progress
+The competition docker image defines the docker environment in which the submissions of the competitions or benchmarks are run. Each competition can have a different docker environment, referred by its [DockerHub](https://hub.docker.com/) name and tag.
+
+### Default competition docker image
+
+The default competition docker image is `codalab/codalab-legacy:py37`. 
+More information here: https://github.com/codalab/codalab-dockers
+
+
+### Set up another image
+
+You can select another docker image:
+
+- In the `competition.yaml` file, using `docker_image: username/image:tag`
+- In the editor field "Competition Docker image" as shown in the following screenshot:
+<img width="289" alt="Capture d’écran 2024-01-12 à 15 52 54" src="https://github.com/codalab/codabench/assets/11784999/b8124291-92ea-4d1d-b743-00fd7a35c313">
+
+### Building an image
+
+If the default image does not suits your needs (missing libraries, etc.), you can either:
+- Select an existing image on DockerHub
+- Create your own image from scratch
+- "Fork" and edit an existing CodaLab image, as described below.
+
+If you wish to "fork" and edit an existing CodaLab image, you follow the following procedure:
+
+1) Install Docker
+2) Sign up to DockerHub
+3) `docker run -itd -u root codalab/codalab-legacy:py37 /bin/bash`
+4) Use `docker ps` to find running container id
+5) Now run `docker  exec -it -u root <CONTAINER ID> bash`
+6) Install anything you want at the docker container shell (`apt-get install`, `pip install`, etc.)
+7) Exit the shell with `exit`
+8) `docker commit <CONTAINER ID> username/image:tag`
+9) `docker login`
+10) `docker push username/image:tag`
