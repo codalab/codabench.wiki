@@ -1,0 +1,5 @@
+* [Home](Home)
+* [FAQ](Project_CodaBench_FAQ)
+* [Governance Document](https://github.com/codalab/codalab-competitions/wiki/Community-Governance)
+* [Privacy and Terms of Use](https://github.com/codalab/codalab-competitions/wiki/Privacy)
+* [About](https://github.com/codalab/codalab-competitions/wiki/Project_About_CodaLab)
