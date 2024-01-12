@@ -10,5 +10,6 @@ Page under construction. In the meantime, you can have a look to [CodaLab FAQ](h
     - Select another image from DockerHub
     - Create a new image from scratch
     - Edit the default image and push it to your own DockerHub account
+
 [More information here](https://github.com/codalab/codabench/wiki/Competition-docker-image).
 
