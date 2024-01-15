@@ -51,6 +51,8 @@ Check the `is bot` box, click save, and you can proceed with your robot submissi
 change CODALAB_URL address in following scripts:`get_competition_details.py`, `example_submission.py`, `get_submission_details.py`
 CODALAB_URL = 'https://www.codabench.org/'
 
+> Find scripts at `docs/example_scripts`
+
 ### Choose the competition
 Run the following command on the command line: `python3 get_competition_details.py`
 What you're about to see is something like this
