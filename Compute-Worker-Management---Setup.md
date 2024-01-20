@@ -214,3 +214,29 @@ You can execute commands against a role:
 ```
 
 See available commands with `fab -l`
+
+### Update docker image
+
+If the compute worker docker image was updated, you can reflect the changes using the following commands.
+
+Check no job is running:
+
+```sh
+docker ps
+```
+
+```sh
+docker stop compute_worker
+docker rm compute_worker
+docker pull codalab/competitions-v2-compute-worker:latest    # or other relevant docker image
+docker run \
+    -v /codabench:/codabench \
+    -v /var/run/docker.sock:/var/run/docker.sock \
+    -d \
+    --env-file .env \
+    --name compute_worker \
+    --restart unless-stopped \
+    --log-opt max-size=50m \
+    --log-opt max-file=3 \
+    codalab/competitions-v2-compute-worker:latest            # or other relevant docker image
+```
