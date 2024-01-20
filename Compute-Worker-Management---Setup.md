@@ -215,7 +215,7 @@ You can execute commands against a role:
 
 See available commands with `fab -l`
 
-### Update docker image
+# Update docker image
 
 If the compute worker docker image was updated, you can reflect the changes using the following commands.
 
