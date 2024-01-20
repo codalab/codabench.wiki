@@ -225,6 +225,8 @@ Check no job is running:
 docker ps
 ```
 
+Update the worker:
+
 ```sh
 docker stop compute_worker
 docker rm compute_worker
