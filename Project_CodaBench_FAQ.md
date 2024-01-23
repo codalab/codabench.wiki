@@ -2,14 +2,24 @@
 
 Page under construction. In the meantime, you can have a look to [CodaLab FAQ](https://github.com/codalab/codalab-competitions/wiki/Project_CodaLab_FAQ).
 
-## What is Codabench for?
+# General questions
+
+### What is Codabench for?
 Codabench benchmarks are aimed at researchers, scientists and other professionals who want to track algorithm performance via benchmarks or have participants participate in a competition to find the best solution to a problem. We run a free public instance at [https://www.codabench.org/](https://www.codabench.org/) and the raw code is on [Github](https://github.com/codalab/codabench).
 
 
-## Can CodaLab competitions be privately hosted?
+### Can CodaLab competitions be privately hosted?
 Yes, you can host your own CodaLab instance on a private or hosted server (e.g. Azure, GCP or AWS). For more information, see [how to deploy Ccodabench on your server](https://github.com/codalab/codabench/wiki/How-to-deploy-Codabench-on-your-server) and [local installation](https://github.com/codalab/codabench/wiki/Codabench-Installation) guide. However, most benchmark organizers do NOT need to run their own instance. If you run a computationally demanding competition, you can hook up your own [compute workers](https://github.com/codalab/codabench/wiki/Compute-Worker-Management---Setup) in the backend very easily. 
 
-## Technical Issues
+### How to change my username?
+
+Coming soon.
+
+### How to delete my account?
+
+Coming soon.
+
+# Technical questions
 
 ### Server Setup Issues
 > Many technical FAQ are already located in the [deploy your own server instructions.](https://github.com/codalab/codabench/wiki/How-to-deploy-Codabench-on-your-server)
