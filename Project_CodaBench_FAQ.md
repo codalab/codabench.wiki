@@ -9,7 +9,7 @@ Codabench benchmarks are aimed at researchers, scientists and other professional
 
 
 ### Can CodaLab competitions be privately hosted?
-Yes, you can host your own CodaLab instance on a private or hosted server (e.g. Azure, GCP or AWS). For more information, see [how to deploy Ccodabench on your server](https://github.com/codalab/codabench/wiki/How-to-deploy-Codabench-on-your-server) and [local installation](https://github.com/codalab/codabench/wiki/Codabench-Installation) guide. However, most benchmark organizers do NOT need to run their own instance. If you run a computationally demanding competition, you can hook up your own [compute workers](https://github.com/codalab/codabench/wiki/Compute-Worker-Management---Setup) in the backend very easily. 
+Yes, you can host your own CodaLab instance on a private or hosted server (e.g. Azure, GCP or AWS). For more information, see [how to deploy Codabench on your server](https://github.com/codalab/codabench/wiki/How-to-deploy-Codabench-on-your-server) and [local installation](https://github.com/codalab/codabench/wiki/Codabench-Installation) guide. However, most benchmark organizers do NOT need to run their own instance. If you run a computationally demanding competition, you can hook up your own [compute workers](https://github.com/codalab/codabench/wiki/Compute-Worker-Management---Setup) in the backend very easily. 
 
 ### How to change my username?
 
@@ -35,7 +35,7 @@ Questions already answered there:
 
 ### A library is missing in the docker environment. What do to?
 
-#### How does codalab user dockers?
+#### How does CodaLab user dockers?
 
 When you submit code to the Codabench platform, your code is executed inside a docker container. This environment can be exactly reproduced on your local machine by downloading the corresponding docker image.
 
