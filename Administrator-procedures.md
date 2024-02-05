@@ -158,10 +158,12 @@ To increase the user quota:
 
 
 # Codabench Statistics
-You can create a CSV file with competitions statistics.
+You can create a CSV file with competitions statistics by following the steps below:
 
-To start creatingthe statistics CSV you can do the following:
-- Start codabench `docker-compose up -d`
+- Start codabench 
+```
+docker-compose up -d
+```
 - Bash into the django container and start a python console:
 ```sh
 docker-compose exec django bash
