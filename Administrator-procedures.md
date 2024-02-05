@@ -155,3 +155,21 @@ To increase the user quota:
 - select the user for whom you want to increase/decrease quota
 - update the quota filed with required quota
 ![image](https://github.com/codalab/codabench/assets/13259262/90437955-e3bd-4912-ae5f-31230ad1c5a5)
+
+
+# Codabench Statistics
+You can create a CSV file with competitions statistics.
+
+To start creatingthe statistics CSV you can do the following:
+- Start codabench `docker-compose up -d`
+- Bash into the django container and start a python console:
+```sh
+docker-compose exec django bash
+python manage.py shell_plus --plain
+```
+- Import and call the function:
+```python
+from competitions.statistics import create_codabench_statistics
+create_codabench_statistics()
+```
+Note: the csv file is named `codabench_metadata.csv` and is generated in `statistics` folder
