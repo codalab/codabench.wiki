@@ -13,7 +13,13 @@ Yes, you can host your own CodaLab instance on a private or hosted server (e.g. 
 
 ### How to change my username?
 
-Coming soon.
+You cannot change your username BUT you can change your display name which will then be displayed instead of your username. To change your display name, follow these instructions:
+
+1. Login to Codabench
+2. Click your username in the top right corner
+3. Click `Edit Profile` in the list
+4. Set a display name you want to use
+5. Click `Submit` button to save changes
 
 ### How to delete my account?
 
