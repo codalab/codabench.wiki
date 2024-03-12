@@ -2,6 +2,18 @@
 
 # General questions
 
+<details>
+<summary>Click me to expand</summary>
+Here is all the content you want hidden until the section is expanded. You can include Markdown formatting here as well:
+- Item 1
+- Item 2
+  - Subitem 2.1
+  - Subitem 2.2
+```code```
+More text here.
+</details>
+
+
 ### What is Codabench for?
 Codabench benchmarks are aimed at researchers, scientists and other professionals who want to track algorithm performance via benchmarks or have participants participate in a competition to find the best solution to a problem. We run a free public instance at [https://www.codabench.org/](https://www.codabench.org/) and the raw code is on [Github](https://github.com/codalab/codabench).
 
