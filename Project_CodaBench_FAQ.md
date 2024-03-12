@@ -2,27 +2,21 @@
 
 # General questions
 
+### What is Codabench for?
 <details>
-<summary>### Click me to expand</summary>
-Here is all the content you want hidden until the section is expanded. You can include Markdown formatting here as well:
-- Item 1
-- Item 2
-  - Subitem 2.1
-  - Subitem 2.2
-```code```
-More text here.
+<summary>Click here to see answer</summary>
+Codabench benchmarks are aimed at researchers, scientists and other professionals who want to track algorithm performance via benchmarks or have participants participate in a competition to find the best solution to a problem. We run a free public instance at [https://www.codabench.org/](https://www.codabench.org/) and the raw code is on [Github](https://github.com/codalab/codabench).
 </details>
 
-
-### What is Codabench for?
-Codabench benchmarks are aimed at researchers, scientists and other professionals who want to track algorithm performance via benchmarks or have participants participate in a competition to find the best solution to a problem. We run a free public instance at [https://www.codabench.org/](https://www.codabench.org/) and the raw code is on [Github](https://github.com/codalab/codabench).
-
-
 ### Can CodaLab competitions be privately hosted?
+<details>
+<summary>Click here to see answer</summary>
 Yes, you can host your own CodaLab instance on a private or hosted server (e.g. Azure, GCP or AWS). For more information, see [how to deploy Codabench on your server](https://github.com/codalab/codabench/wiki/How-to-deploy-Codabench-on-your-server) and [local installation](https://github.com/codalab/codabench/wiki/Codabench-Installation) guide. However, most benchmark organizers do NOT need to run their own instance. If you run a computationally demanding competition, you can hook up your own [compute workers](https://github.com/codalab/codabench/wiki/Compute-Worker-Management---Setup) in the backend very easily. 
+</details>
 
 ### How to change my username?
-
+<details>
+<summary>Click here to see answer</summary>
 You cannot change your username BUT you can change your display name which will then be displayed instead of your username. To change your display name, follow these instructions:
 
 1. Login to Codabench
@@ -30,6 +24,7 @@ You cannot change your username BUT you can change your display name which will 
 3. Click `Edit Profile` in the list
 4. Set a display name you want to use
 5. Click `Submit` button to save changes
+</details>
 
 ### How to delete my account?
 
@@ -38,6 +33,7 @@ Coming soon.
 # Technical questions
 
 ### Server Setup Issues
+
 > Many technical FAQ are already located in the [deploy your own server instructions.](https://github.com/codalab/codabench/wiki/How-to-deploy-Codabench-on-your-server)
 
 Questions already answered there:
@@ -51,6 +47,8 @@ Questions already answered there:
 
 ### A library is missing in the docker environment. What do to?
 
+<details>
+<summary>Click here to see answer</summary>
 #### How does CodaLab user dockers?
 
 When you submit code to the Codabench platform, your code is executed inside a docker container. This environment can be exactly reproduced on your local machine by downloading the corresponding docker image.
@@ -65,8 +63,11 @@ When you submit code to the Codabench platform, your code is executed inside a d
     - Edit the default image and push it to your own DockerHub account
 
 [More information here](https://github.com/codalab/codabench/wiki/Competition-docker-image).
+</details>
 
 ### Emails are not showing up in my inbox for registration
+<details>
+<summary>Click here to see answer</summary>
 When deploying a local instance, the email server is not configured by default, so you won't receive the confirmation email during signup. In `.env` towards the bottom you will find:
 ```bash
 # Uncomment to enable email settings
@@ -78,8 +79,12 @@ When deploying a local instance, the email server is not configured by default, 
 #EMAIL_USE_TLS=True
 ```
 Uncomment and fill in SMPT server credentials. A good suggestion if you've never done this is to use [sendgrid](https://sendgrid.com/).
+</details>
 
-## Robots and automated submissions
+### Robots and automated submissions?
+<details>
+<summary>Click here to see answer</summary>
 What about robot policy, reckless, or malicious behavior?
 Codabench does not forbid the use of [robots](https://github.com/codalab/codabench/wiki/Robot-submissions) (bots) to access the website, provided that it is not done with malicious intentions to disturb the normal use and jam the system. A user who abuses their rights by knowingly, maliciously, or recklessly jamming the system, causing the system to crash, causing loss of data, or gaining access to unauthorized data, will be banned from accessing all Codalab services.
+</details>
 
