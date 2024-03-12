@@ -4,7 +4,7 @@
 
 ### What is Codabench for?
 <details>
-<summary>Click here to see answer</summary>
+<summary> ### Click here to see answer</summary>
 Codabench benchmarks are aimed at researchers, scientists and other professionals who want to track algorithm performance via benchmarks or have participants participate in a competition to find the best solution to a problem. We run a free public instance at [https://www.codabench.org/](https://www.codabench.org/) and the raw code is on [Github](https://github.com/codalab/codabench).
 </details>
 
@@ -49,6 +49,7 @@ Questions already answered there:
 
 <details>
 <summary>Click here to see answer</summary>
+
 #### How does CodaLab user dockers?
 
 When you submit code to the Codabench platform, your code is executed inside a docker container. This environment can be exactly reproduced on your local machine by downloading the corresponding docker image.
