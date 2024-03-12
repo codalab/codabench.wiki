@@ -3,7 +3,7 @@
 # General questions
 
 <details>
-<summary>Click me to expand</summary>
+<summary>### Click me to expand</summary>
 Here is all the content you want hidden until the section is expanded. You can include Markdown formatting here as well:
 - Item 1
 - Item 2
