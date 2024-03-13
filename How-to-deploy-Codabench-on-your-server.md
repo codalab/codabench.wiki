@@ -145,6 +145,7 @@ The default queue of the platform runs all jobs, except when a custom queue is s
 By default, the compute worker of the default queue is a docker container run by the main VM. If your server is used by many users and receives several submissions per day, it is recommended to use separate compute workers and to link them to the default queue.
 
 To setup a compute worker, follow this guide:
+
 https://github.com/codalab/codabench/wiki/Compute-Worker-Management---Setup
 
 In the `.env` file of the compute worker, the `BROKER_URL` should reflect settings of the `.env` file of the platform:
