@@ -12,6 +12,7 @@ This document focuses on how to deploy the current project to the local machine 
 - [Checkout the log of the specified container](#checkout-the-log-of-the-specified-container)
 - [Stop service](#stop-service)
 - [Disabling docker containers on production](#disabling-docker-containers-on-production) (disabling local MinIO, local compute worker, etc.)
+- [Link compute workers to default queue](#link-compute-workers-to-default-queue)
 - [Personalize the main banner](#personalize-main-banner)
 - [Frequently asked questions (FAQs)](#frequently-asked-questions-faqs)
 
@@ -137,6 +138,24 @@ services:
 This forces the worker to close instantly instead of running on the web host.
 
 
+
+## Link compute workers to default queue
+
+The default queue of the platform runs all jobs, except when a custom queue is specified by the competition or benchmark.
+By default, the compute worker of the default queue is a docker container run by the main VM. If your server is used by many users and receives several submissions per day, it is recommended to use separate compute workers and to link them to the default queue.
+
+To setup a compute worker, follow this guide:
+https://github.com/codalab/codabench/wiki/Compute-Worker-Management---Setup
+
+In the `.env` file of the compute worker, the `BROKER_URL` should reflect settings of the `.env` file of the platform:
+
+```sh
+BROKER_URL=pyamqp://<RABBITMQ_DEFAULT_USER>:<RABBITMQ_DEFAULT_PASS>@<DOMAIN_NAME>:<RABBITMQ_PORT>/
+HOST_DIRECTORY=/codabench
+BROKER_USE_SSL=True
+```
+
+
 ## Personalize Main Banner
 The main banner on the Codabench home page shows 3 organization logos
 - LISN (https://www.lisn.upsaclay.fr/)
@@ -150,7 +169,8 @@ You can update these by:
 
 
 
-## Frequently asked questions (FAQs)
+
+# Frequently asked questions (FAQs)
 
 ### Invalid HTTP method
 
