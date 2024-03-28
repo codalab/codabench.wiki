@@ -24,6 +24,9 @@ A version for the yaml is required as this platform can support multiple version
 - **enable_detailed_results:** True/False. If True, competition will watch for a `detailed_results.html` file and send its contents to storage. [More information here](https://github.com/codalab/codabench/wiki/Detailed-Results-and-Visualizations).
 - **contact_email:**  a valid contact email to reach the organizers.
 - **reward:** a string to show the reward of the competition e.g. "$1000" for competition.
+- **auto_run_submissions:** a boolean (default: `True`) if set to `False`, organizers have to manually run the submissions of each participant
+- **can_participants_make_submissions_public:** a boolean (default: `True`) if set to `False`, participants cannot make their submissions public from submissions panel.
+ 
 
 
 
