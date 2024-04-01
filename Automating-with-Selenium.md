@@ -28,3 +28,43 @@ pip install -r requitements.dev.txt
 pip install webdriver-manager
 pip install --upgrade selenium
 ```
+
+## Automate competition creation
+```python
+import os, time
+from selenium import webdriver
+from selenium.webdriver.common.by import By
+from selenium.webdriver.chrome.service import Service
+from webdriver_manager.chrome import ChromeDriverManager
+
+# Use `ChromeDriverManager` to ensure the `chromedriver` is installed and in PATH
+service = Service(ChromeDriverManager().install())
+driver = webdriver.Chrome(service=service)
+
+# ... now use `driver` to control the local Chrome instance
+driver.get("http://localhost/accounts/login")
+
+# Use CSS selectors to find the input fields and button
+username_input = driver.find_element(By.CSS_SELECTOR, 'input[name="username"]')
+password_input = driver.find_element(By.CSS_SELECTOR, 'input[name="password"]')
+submit_button = driver.find_element(By.CSS_SELECTOR, '.submit.button')
+
+# Type the credentials into the fields
+username_input.send_keys('bbearce')
+password_input.send_keys('testtest')
+
+# Click the submit button
+submit_button.click()
+
+comp_path = "/home/bbearce/Documents/codabench/src/tests/functional/test_files/competition_v2_multi_task.zip"
+def upload_competition(competition_zip_path):
+    driver.get("http://localhost/competitions/upload")
+    file_input = driver.find_element(By.CSS_SELECTOR, 'input[ref="file_input"]')
+    file_input.send_keys(os.path.join(competition_zip_path))
+
+
+for i in range(30):
+    upload_competition(comp_path)
+    time.sleep(5) # tune for your system
+
+```
