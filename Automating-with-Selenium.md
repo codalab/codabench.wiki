@@ -30,9 +30,9 @@ pip install --upgrade selenium
 ```
 
 ## Automate competition creation
-[Main Selenium Docs](https://selenium-python.readthedocs.io/)
-[Install](https://selenium-python.readthedocs.io/installation.html)
-[Getting Started](https://selenium-python.readthedocs.io/getting-started.html)
+[Main Selenium Docs](https://selenium-python.readthedocs.io/)  
+[Install](https://selenium-python.readthedocs.io/installation.html)  
+[Getting Started](https://selenium-python.readthedocs.io/getting-started.html)  
 > When in doubt use AI
 
 ```python
