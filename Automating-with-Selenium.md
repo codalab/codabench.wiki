@@ -19,3 +19,12 @@ pyenv install 3.8
 pyenv virtualenv 3.8 codabench
 pyenv activate codabench
 ```
+
+## Requirements
+We have a couple extra things like `webdriver-manager` for getting a driver programatically and `selenium` needs to be upgraded to use modern client interface.
+```bash
+pip install -r requitements.txt
+pip install -r requitements.dev.txt
+pip install webdriver-manager
+pip install --upgrade selenium
+```
