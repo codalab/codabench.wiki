@@ -22,6 +22,8 @@ A version for the yaml is required as this platform can support multiple version
 - **make_input_data_available:** Can specify whether to share the input data with participants or not. Always available to competition organizer.
 - **queue:** Queue submissions are sent to. Can be used to specify competition specific compute workers. Defaults to the standard queue shared by all competitions. The queue should be referenced by its **Vhost**, not by its name. You can find the Vhost in `Queue Management` and the eye button `View Queue Detail`.
 - **enable_detailed_results:** True/False. If True, competition will watch for a `detailed_results.html` file and send its contents to storage. [More information here](https://github.com/codalab/codabench/wiki/Detailed-Results-and-Visualizations).
+- **show_detailed_results_in_submission_panel:** a boolean (default: `True`) If set to `True`, participants can see detailed results in the submission panel
+- **show_detailed_results_in_leaderboard:** a boolean (default: `True`) If set to `True`, participants can see detailed results in the leaderboard
 - **contact_email:**  a valid contact email to reach the organizers.
 - **reward:** a string to show the reward of the competition e.g. "$1000" for competition.
 - **auto_run_submissions:** a boolean (default: `True`) if set to `False`, organizers have to manually run the submissions of each participant
