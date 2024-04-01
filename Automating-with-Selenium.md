@@ -33,7 +33,7 @@ pip install --upgrade selenium
 [Main Selenium Docs](https://selenium-python.readthedocs.io/)
 [Install](https://selenium-python.readthedocs.io/installation.html)
 [Getting Started](https://selenium-python.readthedocs.io/getting-started.html)
-> When in doubt us AI
+> When in doubt use AI
 
 ```python
 import os, time
