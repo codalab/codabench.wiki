@@ -6,7 +6,7 @@ A competition is composed of a phase or many phases defining the active times of
 
 ## Example Competition Bundle Layout:
 
-[Some competition bundle examples!](https://github.com/codalab/competition-examples/tree/master/codabench)
+**[Some competition bundle examples!](https://github.com/codalab/competition-examples/tree/master/codabench)**
 
 *Note:* Files can be under a directory, they just have to be referenced by full path in the yaml. See the Competition YAML section below.
 
@@ -109,7 +109,7 @@ The ingestion program is also paired with a `metadata.yaml` that specifies how t
 command: python3 /app/program/ingestion.py /app/input_data/ /app/output/ /app/program /app/ingested_program
 ```
 
-Just like above this specifies we're using python to run our ingestion program. Please note it is not necessary to pass these directories as arguments to the programs, but it can be convenient.
+Just like above this specifies we're using python to run our ingestion program. Please note it is not necessary to pass these directories as arguments to the programs, but it can be convenient. More information about the folder layout [here](https://github.com/codalab/codabench/wiki/Submission-Docker-Container-Layout#submission-container).
 
 ### Input Data
 This is usually the test data used to generate predictions from a users code submission when paired with an ingestion program.
