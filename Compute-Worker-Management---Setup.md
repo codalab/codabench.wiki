@@ -71,7 +71,7 @@ docker run \
 
 ## Start GPU worker
 
-[nvidia installation instructions](https://github.com/NVIDIA/nvidia-docker#quickstart)
+[Nvidia installation instructions](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/index.html)
 
 ```bash
 nvidia-docker run \
