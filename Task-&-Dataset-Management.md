@@ -21,11 +21,11 @@ When checked, this checkbox enables displaying datasets that were made through p
 ### Show Public
 This will enable showing all objects marked as public.
 
-### Add Dataset
+### Add Dataset/Program
 
 ![image](https://user-images.githubusercontent.com/28552312/71230083-f93d2d00-229c-11ea-9533-d6b8f46fc505.png)
 
-Clicking the "Add Datset" button will bring up the above modal/form used to create (or edit) datasets. The following fields are available:
+Clicking the "Add Datset/Program" button will bring up the above modal/form used to create (or edit) datasets. The following fields are available:
 - Name: The name for your dataset
 - Description: The description for your dataset
 - Type: The type of the dataset
@@ -48,6 +48,8 @@ More fields are available under the dataset section. They are:
 - Input Data: A text input field to search for an input data by name
 
 ### Edit Task
+
+<img width="43" alt="Capture d’écran 2024-04-20 à 15 27 23" src="https://github.com/codalab/codabench/assets/11784999/88d0012d-888b-4ae4-af2e-419e145be714">
 
 If you wish to change the scoring program, ingestion program, input data, reference data or starting kit of a task, you can edit it.
 
