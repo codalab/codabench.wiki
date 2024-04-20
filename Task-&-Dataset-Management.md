@@ -21,7 +21,7 @@ When checked, this checkbox enables displaying datasets that were made through p
 ### Show Public
 This will enable showing all objects marked as public.
 
-## Add Dataset:
+### Add Dataset
 
 ![image](https://user-images.githubusercontent.com/28552312/71230083-f93d2d00-229c-11ea-9533-d6b8f46fc505.png)
 
@@ -31,7 +31,7 @@ Clicking the "Add Datset" button will bring up the above modal/form used to crea
 - Type: The type of the dataset
 - File: A zip archive containing your datset
 
-## Add Task:
+### Add Task
 
 ![image](https://user-images.githubusercontent.com/28552312/71230169-651f9580-229d-11ea-84fa-a5d6afef6789.png)
 ![image](https://user-images.githubusercontent.com/28552312/71230228-a7e16d80-229d-11ea-9da4-6c36e1b58fd5.png)
@@ -47,8 +47,15 @@ More fields are available under the dataset section. They are:
 - Reference Data: A text input field to search for a reference data by name
 - Input Data: A text input field to search for an input data by name
 
-## Delete Button:
+### Edit Task
+
+If you wish to change the scoring program, ingestion program, input data, reference data or starting kit of a task, you can edit it.
+
+Use the edit button, select a previously uploaded program or data, and save the changes.
+
+
+### Delete Button
 Used to delete a task or a dataset. There is a confirmation dialogue.
 
-## Pagination:
+### Pagination
 Used to move between different pages of the table. 
