@@ -47,17 +47,21 @@ More fields are available under the dataset section. They are:
 - Reference Data: A text input field to search for a reference data by name
 - Input Data: A text input field to search for an input data by name
 
+
 ### Edit Task
 
-<img width="43" alt="Capture d’écran 2024-04-20 à 15 27 23" src="https://github.com/codalab/codabench/assets/11784999/88d0012d-888b-4ae4-af2e-419e145be714">
+<img width="39" alt="Capture d’écran 2024-04-20 à 15 28 03" src="https://github.com/codalab/codabench/assets/11784999/f05c702c-14fb-4830-830a-475c50e457ef">
 
 If you wish to change the scoring program, ingestion program, input data, reference data or starting kit of a task, you can edit it.
-
-Use the edit button, select a previously uploaded program or data, and save the changes.
+Use the edit button, select a previously uploaded program or data, and save the changes. The change will be reflected instantly on competitions/benchmarks using the task.
 
 
 ### Delete Button
+
+<img width="41" alt="Capture d’écran 2024-04-20 à 15 27 57" src="https://github.com/codalab/codabench/assets/11784999/c038f058-26d6-4b68-9326-89fcf663596e">
+
 Used to delete a task or a dataset. There is a confirmation dialogue.
 
 ### Pagination
+
 Used to move between different pages of the table. 
