@@ -87,6 +87,8 @@ nvidia-docker run \
     codalab/competitions-v2-compute-worker:nvidia 
 ```
 
+Note that a competition docker image including CUDA and other GPU libraries, such as `codalab/codalab-legacy:gpu`, is then required.
+
 ## Check logs
 
 Use the following command to check logs and ensure eveything is working fine:
