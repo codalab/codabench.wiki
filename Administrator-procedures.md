@@ -20,8 +20,7 @@ This procedure helps you update changes of your development on Django without re
 With superuser privileges, the user can edit any benchmark and can access the Django admin interface.
 
 ```python
-docker-compose exec django bash
-python manage.py shell_plus
+docker-compose exec django ./manage.py shell_plus
 >>> u = User.objects.get(username='<USERNAME>') # can also use email
 >>> u.is_staff = True
 >>> u.is_superuser = True
