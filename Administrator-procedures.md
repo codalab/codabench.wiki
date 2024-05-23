@@ -164,8 +164,7 @@ docker-compose up -d
 ```
 - Bash into the django container and start a python console:
 ```sh
-docker-compose exec django bash
-python manage.py shell_plus --plain
+docker-compose exec django ./manage.py shell_plus
 ```
 - Import and call the function:
 ```python
