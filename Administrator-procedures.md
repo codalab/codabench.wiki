@@ -134,8 +134,7 @@ To manually start the task you can do the following:
 - Start codabench `docker-compose up -d`
 - Bash into the django container and start a python console:
 ```sh
-docker-compose exec django bash
-python manage.py shell_plus --plain
+docker-compose exec django ./manage.py shell_plus
 ```
 - Manually start the task:
 ```python
