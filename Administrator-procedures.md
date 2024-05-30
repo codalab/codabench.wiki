@@ -27,6 +27,15 @@ docker-compose exec django ./manage.py shell_plus
 >>> u.save()
 ```
 
+### Increase user quota
+
+```python
+docker-compose exec django ./manage.py shell_plus
+>>> u = User.objects.get(username='<USERNAME>') # can also use email
+>>> u.quota = u.quota * 3
+>>> u.save()
+```
+
 ### Migration
 
 ```
