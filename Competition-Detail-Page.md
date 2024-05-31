@@ -5,7 +5,7 @@
 # Overview
 The competition detail page is the main way to interact with competitions. This is where your participants (Or if you are a participant) will read the pages you uploaded, register, make submissions, and check results.
 
-![wip_codalab_v2_comp_detail](https://user-images.githubusercontent.com/28552312/71231154-7c608200-22a1-11ea-8c14-af99ceed83a8.png)
+<img width="1250" alt="codabench-overview-doc" src="https://github.com/codalab/codabench/assets/11784999/f6816bd8-af4e-4ab0-99b3-61a69d7e1278">
 
 1) Competition Admin Features (Cog/Gears icon)
 1) Copy competition secret url (Document icon, secret url covered)
@@ -14,6 +14,7 @@ The competition detail page is the main way to interact with competitions. This 
    - Phases
    - My Submissions
    - Results
+   - Forum (if enabled)
 1) Competition Detail Tab Pane Navigation
 
 ## Competition Admin Features:
