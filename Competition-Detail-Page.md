@@ -29,20 +29,11 @@ This features are only for competition organizers.
 - Manage dumps (save the current state of the competition as a bundle)
 - Migration
 
-### Manage Competition
-![image](https://user-images.githubusercontent.com/28552312/71231344-5c7d8e00-22a2-11ea-879e-6b2ceb6d403f.png)
 
-- Edit Competition: Takes you to the edit form for the competition
-- Draft/Published: Button used to publish/unpublish your competition that shows the current state. (Draft being unpublished)
-- Create Competition Dump: Creates a competition dump from the current competition state. The file will appear in the same modal once it's done.
-- Refresh Table: Refreshes the current files, for example any competition dumps that have just finished.
-
-# Overview
-
-## Organizer Admin Features
 
 ### Submissions
-To access these features, simply visit the competition detail page, click the admin access icon, and select manage submissions. From here you can:
+
+From here you can:
  - Delete submissions
  - Re-run submissions
  - Set a submissions score
@@ -50,8 +41,7 @@ To access these features, simply visit the competition detail page, click the ad
 
 You can also view the logs, and all output associated with a submission.
 
-#### Manage Submissions
-![image](https://user-images.githubusercontent.com/28552312/71231464-f04f5a00-22a2-11ea-9ee6-a9280c97e220.png)
+<img width="1056" alt="submissions" src="https://github.com/codalab/codabench/assets/11784999/e42ea472-4f52-4f0e-8dfb-a39cba8b3838">
 
 - Download CSV: Download a CSV file with all submission info
 - Re-run all submissions per phase: Re-runs all submissions in a phase.
@@ -65,25 +55,28 @@ You can also view the logs, and all output associated with a submission.
    - Green arrow: Puts this submission on the leaderboard
 
 ### Participants
-To access these functions, simply visit the participants page. From here you should be able to:
+
+From here you should be able to:
  - Email all participants
  - Approve/Deny participants
  - Revoke participants
 
-#### Manage Participants
-![image](https://user-images.githubusercontent.com/28552312/71231630-aa46c600-22a3-11ea-8efd-2390914de2e8.png)
+<img width="892" alt="participants" src="https://github.com/codalab/codabench/assets/11784999/4f331c80-7d24-47f7-ba4f-71d4bd9dc003">
+
 
 - Search: Search for a participant by username or email address.
 - Status: Filter participants by status
 - Email Participants: Opens a modal to email all participants:
    - Subject: The email subject
    - Content: The email content
-![image](https://user-images.githubusercontent.com/28552312/71231782-26410e00-22a4-11ea-8023-fba2e9aab6a0.png)
 
-## Copy Competition Secret URL:
+<img width="882" alt="email" src="https://github.com/codalab/codabench/assets/11784999/d369cbf6-a129-4599-ae39-defe99b8aaac">
+
+
+### Copy Competition Secret URL:
 Clicking the document icon copies the competition secret URL to your clipboard.
 
-## Competition Detail Tab Navigation
+### Competition Detail Tab Navigation
 Used to navigate between the different sections of the competition detail page.
 
 ### Get Started
