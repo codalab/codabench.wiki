@@ -1,7 +1,3 @@
-**August 2023:** This page is outdated and will be updated soon.
-
----
-
 # Overview
 The competition detail page is the main way to interact with competitions. This is where your participants (Or if you are a participant) will read the pages you uploaded, register, make submissions, and check results.
 
@@ -17,7 +13,8 @@ The competition detail page is the main way to interact with competitions. This 
    - Forum (if enabled)
 1) Competition Detail Tab Pane Navigation
 
-## Competition organizer features
+
+# Competition organizer features
 
 This features are only for competition organizers.
 
@@ -73,10 +70,11 @@ From here you should be able to:
 <img width="882" alt="email" src="https://github.com/codalab/codabench/assets/11784999/d369cbf6-a129-4599-ae39-defe99b8aaac">
 
 
-### Copy Competition Secret URL:
+### Copy competition secret URL
 Clicking the document icon copies the competition secret URL to your clipboard.
 
-### Competition Detail Tab Navigation
+
+# Competition Detail Tab Navigation
 Used to navigate between the different sections of the competition detail page.
 
 ### Get Started
@@ -93,7 +91,5 @@ This view contains a table with all your submissions, and allows you to upload n
 
 ### Results
 This view contains the leaderboard results.
-![image](https://user-images.githubusercontent.com/28552312/71232130-8dab8d80-22a5-11ea-8474-cd89dfcb6b5c.png)
 
-## Competition Detail Tab Pane Navigation (Only on Get Started Tab)
-These links are used to navigate between the default and user created pages for the competition.
+<img width="1183" alt="leaderboard" src="https://github.com/codalab/codabench/assets/11784999/ebf6b2b9-41f0-419f-9c95-cf0f4d8a5ffc">
