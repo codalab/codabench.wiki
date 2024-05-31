@@ -7,7 +7,7 @@ The competition detail page is the main way to interact with competitions. This 
 
 <img width="1250" alt="codabench-overview-doc" src="https://github.com/codalab/codabench/assets/11784999/f6816bd8-af4e-4ab0-99b3-61a69d7e1278">
 
-1) Competition Admin Features (Cog/Gears icon)
+1) Editor (organizer feature)
 1) Copy competition secret url (Document icon, secret url covered)
 1) Competition Detail Tab Navigation
    - Get Started
@@ -17,15 +17,17 @@ The competition detail page is the main way to interact with competitions. This 
    - Forum (if enabled)
 1) Competition Detail Tab Pane Navigation
 
-## Competition Admin Features:
-Clicking this icon will bring up a menu that looks like so:
+## Competition organizer features
 
-![image](https://user-images.githubusercontent.com/28552312/71231301-2cce8600-22a2-11ea-9063-41cca049a86a.png)
+This features are only for competition organizers.
 
-Your choices are:
-  - Manage Competition
-  - Manage Submissions
-  - Manage Participants
+<img width="942" alt="codabench-doc-2" src="https://github.com/codalab/codabench/assets/11784999/49ca5f21-a10f-4453-a04e-4ac30bfa27b2">
+
+- Editor
+- Manage participants
+- Manage submissions
+- Manage dumps (save the current state of the competition as a bundle)
+- Migration
 
 ### Manage Competition
 ![image](https://user-images.githubusercontent.com/28552312/71231344-5c7d8e00-22a2-11ea-879e-6b2ceb6d403f.png)
