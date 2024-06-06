@@ -8,6 +8,7 @@ Compute workers are simply machines that are able to accept/send celery messages
 **To use Docker, follow these instructions below:**
 
 Steps:
+ - Have a machine (_either physical or virtual, 100GB storage recommended_)
  - Install Docker
  - Pull Compute Worker Image
  - Run the compute worker via Docker
