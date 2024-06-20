@@ -85,7 +85,7 @@ nvidia-docker run \
     --restart unless-stopped \
     --log-opt max-size=50m \
     --log-opt max-file=3 \
-    codalab/competitions-v2-compute-worker:nvidia 
+    codalab/competitions-v2-compute-worker:gpu 
 ```
 
 Note that a competition docker image including CUDA and other GPU libraries, such as `codalab/codalab-legacy:gpu`, is then required.
@@ -155,10 +155,10 @@ docker build -t codalab/competitions-v2-compute-worker:latest -f Dockerfile.comp
 
 To build the GPU version:
 ```bash
-docker build -t codalab/competitions-v2-compute-worker:nvidia -f Dockerfile.compute_worker_gpu .
+docker build -t codalab/competitions-v2-compute-worker:gpu -f Dockerfile.compute_worker_gpu .
 ```
 
-To update the image (add tag `:latest`, `:nvidia` or else if needed)
+To update the image (add tag `:latest`, `:gpu` or else if needed)
 
 ```bash
 docker push codalab/competitions-v2-compute-worker
@@ -181,7 +181,7 @@ cp server_config_sample.yaml server_config.yaml
 ```
 
 Below is an example `server_config.yaml` that defines 2 roles `comp-gpu` and `comp-cpu`,
-one with gpu style workers (`is_gpu` and the nvidia `docker_image`) and one with cpu style workers
+one with gpu style workers (`is_gpu` and the gpu `docker_image`) and one with cpu style workers
 
 ```yaml
 comp-gpu:
@@ -190,7 +190,7 @@ comp-gpu:
     - ubuntu@12.34.56.79
   broker_url: pyamqp://user:pass@host:port/vhost-gpu
   is_gpu: true
-  docker_image: codalab/competitions-v2-compute-worker:nvidia
+  docker_image: codalab/competitions-v2-compute-worker:gpu
 
 comp-cpu:
   hosts:
@@ -208,7 +208,7 @@ You can execute commands against a role:
 ❯ fab -R comp-gpu status
 ..
 [ubuntu@12.34.56.78] out: CONTAINER ID        IMAGE                                           COMMAND                  CREATED             STATUS              PORTS               NAMES
-[ubuntu@12.34.56.78] out: 1d318268bee1        codalab/competitions-v2-compute-worker:nvidia   "/bin/sh -c 'celery …"   2 hours ago         Up 2 hours                              hardcore_greider
+[ubuntu@12.34.56.78] out: 1d318268bee1        codalab/competitions-v2-compute-worker:gpu   "/bin/sh -c 'celery …"   2 hours ago         Up 2 hours                              hardcore_greider
 ..
 
 ❯ fab -R comp-gpu update
