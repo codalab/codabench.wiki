@@ -257,17 +257,20 @@ leaderboards:
         index: 0
         sorting: desc
         precision: 2
+        hidden: False
       - title: Accuracy Score 2
         key: accuracy_2
         index: 1
         sorting: desc
         precision: 3
+        hidden: False
       - title: Max Accuracy
         key: max_accuracy
         index: 2
         sorting: desc
         computation: max
         precision: 3
+        hidden: False
         computation_indexes:
           - 0
           - 1
@@ -276,4 +279,5 @@ leaderboards:
         index: 3
         sorting: asc
         precision: 2
+        hidden: False
 ```
