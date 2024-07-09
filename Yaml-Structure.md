@@ -244,6 +244,8 @@ fact_sheet: {
   - computation options: sum, avg, min, max
 - **computation_indexes:** an array of indexes of the columns the computation should be applied to
 - **precision:** (*integer, default=2*) to round the score to *precision* number of degigits 
+- **hidden:** (*boolean, default=False*) to hide/unhide a column on leaderboard
+
 ```yaml
 leaderboards:
   - title: Results
