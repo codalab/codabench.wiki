@@ -26,6 +26,7 @@ You may also create inverted benchmarks in which the role of datasets and algori
 
  - [Getting Started Tutorial](https://github.com/codalab/competitions-v2/wiki/Getting-started-with-Codabench)
  - [Advanced Tutorial](https://github.com/codalab/competitions-v2/wiki/Advanced-Tutorial)
+ - [How to transition from CodaLab to Codabench?](https://github.com/codalab/codabench/wiki/How-to-transition-from-CodaLab-to-Codabench%3F)
  - [Competition Creation: Form](https://github.com/codalab/competitions-v2/wiki/Competition-Creation:-Form)
  - [Competition Creation: Bundle](https://github.com/codalab/competitions-v2/wiki/Competition-Creation:-Bundle)
  - [Competition YAML Structure](https://github.com/codalab/competitions-v2/wiki/Yaml-Structure)
