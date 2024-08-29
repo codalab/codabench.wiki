@@ -28,10 +28,10 @@ C -->|JS Asset Helper| I
 ```
 
 # Overview
-Codalab v2 is comprised of many docker containers that are connected and organized through docker-compose. Below is an overview of each container and their function:
+Codalab v2 is comprised of many docker containers that are connected and organized through docker compose. Below is an overview of each container and their function:
 
 ## Django
-The main container that runs and contains the python code (A Django project). This is the container that is mainly used for utillity functions like creating admins, creating backups, and manually making changes through the python django shell. It has a gunicorn webserver that serves internally on port 8000.
+The main container that runs and contains the python code (A Django project). This is the container that is mainly used for utility functions like creating admins, creating backups, and manually making changes through the python django shell. It has a gunicorn webserver that serves internally on port 8000.
 
 ## Caddy
 The HTTP/HTTPs web server. It acts as a proxy for the Django container. This container controls SSL/HTTPs functionallity and other web server configuration options. Serves on port 80.
