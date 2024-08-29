@@ -12,7 +12,7 @@ docker exec codabench-db-1 bash -c "PGPASSWORD=$DB_PASSWORD pg_dump -Fc -U $DB_U
 ```
 
 ### Upload
-There's a custom command on codabench that we use to upload database backups to storage. It should be accessible from inside the Django container (`docker-compose exec django bash`) with `python manage.py upload_backup <backup_path>`. It takes an argument `backup_path` which is the path relative to your backup folder, `codabench/backups` and storage bucket, `/backups`. For instance if I pass it as 2022/$DUMP_NAME.dump, the backup should look to the folder `codabench/backups/2022/$DUMP_NAME.dump` and upload to `/backups/2022/$DUMP_NAME.dump` in your storage bucket.
+There's a custom command on codabench that we use to upload database backups to storage. It should be accessible from inside the Django container (`docker compose exec django bash`) with `python manage.py upload_backup <backup_path>`. It takes an argument `backup_path` which is the path relative to your backup folder, `codabench/backups` and storage bucket, `/backups`. For instance if I pass it as 2022/$DUMP_NAME.dump, the backup should look to the folder `codabench/backups/2022/$DUMP_NAME.dump` and upload to `/backups/2022/$DUMP_NAME.dump` in your storage bucket.
 
 ## Scheduling Automatic Backups
 To schedule automatic backups, we're going to schedule a daily cronjob. To start, open the cron editor in a shell with `crontab -e`.
@@ -34,7 +34,7 @@ Re-install Codabench according to the documentation here: [Codabench Installatio
 Once Codabench is re-installed and working, we're ready to restore our database backup. Upload the database backup to the webserver. It should go under the `codabench` install folder in the `/backups` directory. For example your path might look like:
 `/Users/ubuntu/codabench/backups`
 
-Once the backup is located in the `/backups` folder, you'll want to get into the postgres container (`docker-compose exec db bash`). Make sure you know your `DB_NAME`, `DB_USERNAME`, and `DB_PASSWORD` variables from your .env.
+Once the backup is located in the `/backups` folder, you'll want to get into the postgres container (`docker compose exec db bash`). Make sure you know your `DB_NAME`, `DB_USERNAME`, and `DB_PASSWORD` variables from your .env.
 
 You can restore two ways. The first would be manually dropping the db, re-creating it, then using pg_restore to restore the data:
 ```
