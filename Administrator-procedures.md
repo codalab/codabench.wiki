@@ -7,10 +7,10 @@ By default, Codabench uses Caddy with Let's Encrypt certificate for serving HTTP
 During the development, if you want to update or restart some services (e.g : django), you should follow the bellowing steps:
 
 ```
-docker-compose stop django
-docker-compose rm django # remove old django container
-docker-compose create django # create new django container with the changes from your development
-docker-compose start django
+docker compose stop django
+docker compose rm django # remove old django container
+docker compose create django # create new django container with the changes from your development
+docker compose start django
 ```
 
 This procedure helps you update changes of your development on Django without restarting all Codabench stack (included Caddy).
@@ -20,7 +20,7 @@ This procedure helps you update changes of your development on Django without re
 With superuser privileges, the user can edit any benchmark and can access the Django admin interface.
 
 ```python
-docker-compose exec django ./manage.py shell_plus
+docker compose exec django ./manage.py shell_plus
 >>> u = User.objects.get(username='<USERNAME>') # can also use email
 >>> u.is_staff = True
 >>> u.is_superuser = True
@@ -30,7 +30,7 @@ docker-compose exec django ./manage.py shell_plus
 ### Increase user quota
 
 ```python
-docker-compose exec django ./manage.py shell_plus
+docker compose exec django ./manage.py shell_plus
 >>> u = User.objects.get(username='<USERNAME>') # can also use email
 >>> u.quota = u.quota * 3
 >>> u.save()
@@ -39,14 +39,14 @@ docker-compose exec django ./manage.py shell_plus
 ### Migration
 
 ```
-docker-compose exec django ./manage.py makemigrations
-docker-compose exec django ./manage.py migrate
+docker compose exec django ./manage.py makemigrations
+docker compose exec django ./manage.py migrate
 ```
 
 ### Collect static files
 
 ```
-docker-compose exec django ./manage.py collectstatic --noinput
+docker compose exec django ./manage.py collectstatic --noinput
 ```
 
 ### :warning: Delete POSTGRESDB and MINIO :warning: 
@@ -62,9 +62,9 @@ sudo rm -r var/postgres/*
 sudo rm -r var/minio/*
 
 # Restart services and recreate database tables
-docker-compose down
-docker-compose up -d
-docker-compose exec django ./manage.py migrate
+docker compose down
+docker compose up -d
+docker compose exec django ./manage.py migrate
 ```
 
 # Shell Based Admin Features
@@ -91,7 +91,7 @@ You can create and edit objects using the interface. Write the announcement and 
 <img width="626" alt="Capture d’écran 2023-06-23 à 14 08 19" src="https://github.com/codalab/codabench/assets/11784999/38c0d1ce-9b27-44bb-804b-c4eed55613df">
 
 
-### Delete an user
+### Delete a user
 
 Go to `Users`:
 
@@ -169,11 +169,11 @@ You can create a CSV file with competitions statistics by following the steps be
 
 - Start codabench 
 ```
-docker-compose up -d
+docker compose up -d
 ```
 - Bash into the django container and start a python console:
 ```sh
-docker-compose exec django ./manage.py shell_plus
+docker compose exec django ./manage.py shell_plus
 ```
 - Import and call the function:
 ```python
