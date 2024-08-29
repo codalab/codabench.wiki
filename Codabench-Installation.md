@@ -56,7 +56,7 @@ _If needed, some troubleshooting of this step is provided at [the end of this pa
 To deploy the platform, run:
 
 ```
-docker-compose up -d
+docker compose up -d
 ``` 
 
 ## 5. Run the following commands
@@ -64,23 +64,23 @@ docker-compose up -d
 Create the required tables in the database:
 
 ```
-docker-compose exec django ./manage.py migrate
+docker compose exec django ./manage.py migrate
 ```
 
 Generate the required static resource files:
 
 ```
-docker-compose exec django ./manage.py collectstatic --noinput
+docker compose exec django ./manage.py collectstatic --noinput
 ```  
 
-You should be able to verify it is running correctly by looking at the logs with `docker-compose logs -f` and by visting `localhost:80` (Depending on your configuration).
+You should be able to verify it is running correctly by looking at the logs with `docker compose logs -f` and by visiting `localhost:80` (Depending on your configuration).
 
 
 # Advanced Configuration
 
 ## Testing
 
-To run automated tests for your local instance, get inside the Django constainer with `docker-compose exec django bash` then run `py.test` to start the automated tests.
+To run automated tests for your local instance, get inside the Django container with `docker compose exec django bash` then run `py.test` to start the automated tests.
 
 
 ## SSL
@@ -94,7 +94,7 @@ When deploying a local instance, the email server is not configured by default, 
 
 To manually confirm your account:
 
-1. Find the confirmation link in the Django logs using `docker-compose logs -f django`
+1. Find the confirmation link in the Django logs using `docker compose logs -f django`
 2. Replace `example.com` by `localhost`on the URL and open it on the browser.
 
 Another way is to go inside the Django containers and use commands like in [administrator procedures](https://github.com/codalab/codabench/wiki/Administrator-procedures).
@@ -104,7 +104,7 @@ Another way is to go inside the Django containers and use commands like in [admi
 You may have to manually change the endpoint URL to have your local instance working. This may be an OS related issue.
 Here is a possible fix:
 
-1. `docker-compose logs -f minio`
+1. `docker compose logs -f minio`
 2. Grab first of these:
 ```
 minio_1           | Browser Access:
