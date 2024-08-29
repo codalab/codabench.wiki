@@ -1,7 +1,7 @@
 This documentation is for upgrading RabbitMQ 3.6 to the latest version or Codabench v1.0 to v1.1.
 
 ## Backup RabbitMQ settings
-Go to http://<instance_ip>:<rabbitmq_admin_port>/api/definitions and save the reponse (enter login and password as configured in `.env`)
+Go to http://<instance_ip>:<rabbitmq_admin_port>/api/definitions and save the response (enter login and password as configured in `.env`)
 
 For example:
 
@@ -12,7 +12,7 @@ For example:
 ## Stop and remove RabbitMQ's container and data
 
 ```
-docker-compose stop rabbit && docker-compose rm rabbit
+docker compose stop rabbit && docker compose rm rabbit
 sudo rm -rvf var/rabbit/*
 ```
 
@@ -22,8 +22,8 @@ Add `WORKER_CONNECTION_TIMEOUT=<your timeout value>` into your `.env` file with 
 
 ```
 git pull
-docker-compose build rabbit
-docker-compose up -d
+docker compose build rabbit
+docker compose up -d
 ```
 
 ## Restore the backup settings
@@ -33,6 +33,6 @@ Connect to the instance by ssh and upload your json file at 1st step, execute :
 curl -u <login>:<password> -H "Content-Type: application/json" -X POST -T <your definitions file>.json http://localhost:<rabbit_admin_port>/api/definitions
 ```
 
-You can check if it successed by doing the 1st step.
+You can check if it succeeded by doing the 1st step.
 
 ## Verify if your submission can be processed.
