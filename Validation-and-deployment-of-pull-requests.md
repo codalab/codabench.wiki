@@ -23,7 +23,7 @@ Pull the changes, checkout the branch you are testing and deploy your local inst
 cd codabench
 git pull
 git checkout branch
-docker-compose up -d
+docker compose up -d
 ```
 
 If necessary, migrate and collect static files (see https://github.com/codalab/codabench/wiki/Codabench-Installation).
