@@ -2,7 +2,7 @@
 
 ### :warning: Restart Codabench stack :warning: 
 
-By default, Codabench uses Caddy with Let's Encrypt certificate for serving HTTPS. Let's Encrypt has the limit of 5 certificates (duplicate) per week and the limit of 5 failures per account, per hostname, per hour. Therefore, you should not restart Codabench stack too many times per week by using command `docker-compose down` and `docker-compose up -d`. Because, everytime Caddy container restated, it requests Let's Encrypt new certificate. If your requests exceed the rate limits, you will be banded for a week. (See more at : https://letsencrypt.org/docs/rate-limits/)
+By default, Codabench uses Caddy with Let's Encrypt certificate for serving HTTPS. Let's Encrypt has the limit of 5 certificates (duplicate) per week and the limit of 5 failures per account, per hostname, per hour. Therefore, you should not restart Codabench stack too many times per week by using command `docker compose down` and `docker compose up -d`. Because, everytime Caddy container restated, it requests Let's Encrypt new certificate. If your requests exceed the rate limits, you will be banded for a week. (See more at : https://letsencrypt.org/docs/rate-limits/)
 
 During the development, if you want to update or restart some services (e.g : django), you should follow the bellowing steps:
 
@@ -68,7 +68,7 @@ docker compose exec django ./manage.py migrate
 ```
 
 # Shell Based Admin Features
-If you're running your own codalab instance, there are many utility commands, and ways to access the application directly. Inside the `django` container (`docker-compose exec django bash`) you can use `python manage.py help` to display all available commands and a brief description. By far the most useful are `createsuperuser` and `shell/shell_plus`. 
+If you're running your own codalab instance, there are many utility commands, and ways to access the application directly. Inside the `django` container (`docker compose exec django bash`) you can use `python manage.py help` to display all available commands and a brief description. By far the most useful are `createsuperuser` and `shell/shell_plus`. 
 
 
 # Django Admin interface
@@ -104,7 +104,7 @@ Select it, select the `Delete selected users` action and click on `Go`:
 
 
 # RabbitMQ Management
-The RabbitMQ management tool allows you to the status of various queues, virtual hosts, and jobs. By default you can access it at: `http://<your_codalab_instance>:15672/`. The username/password is your RabbitMQ env-var settings for username and password. The port is hard-set in `docker-compose` to 15672, but you can always change this if need be manually. For more information, see:
+The RabbitMQ management tool allows you to the status of various queues, virtual hosts, and jobs. By default you can access it at: `http://<your_codalab_instance>:15672/`. The username/password is your RabbitMQ env-var settings for username and password. The port is hard-set in `docker compose` to 15672, but you can always change this if need be manually. For more information, see:
 https://www.rabbitmq.com/management.html
 
 # Flower Management
@@ -140,17 +140,17 @@ What it does:
 - This tasks also runs a database <-> storage inconsistency check and saves the results in a log file located in the the `logs/` folder
 
 To manually start the task you can do the following:
-- Start codabench `docker-compose up -d`
+- Start codabench `docker compose up -d`
 - Bash into the django container and start a python console:
 ```sh
-docker-compose exec django ./manage.py shell_plus
+docker compose exec django ./manage.py shell_plus
 ```
 - Manually start the task:
 ```python
 from analytics.tasks import create_storage_analytics_snapshot
 eager_results = create_storage_analytics_snapshot.apply_async()
 ```
-  - If you check the logs (`docker-compose logs -f`) of the app you should see "Task create_storage_analytics_snapshot started" coming from the worker_site container
+  - If you check the logs (`docker compose logs -f`) of the app you should see "Task create_storage_analytics_snapshot started" coming from the worker_site container
   - If you have to restart the task, don't worry it will only compute the size of the files that hasn't been computed yet.
 - Once the task is over you should be able to see the results on the web page
 
