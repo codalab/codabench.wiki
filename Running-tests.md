@@ -2,7 +2,7 @@
 
 ```
 # Non "end to end tests"
-$ docker-compose exec django py.test -m "not e2e"
+$ docker compose exec django py.test -m "not e2e"
 
 # "End to end tests" (a shell script to launch a selenium docker container)
 $ ./run_selenium_tests.sh
@@ -19,7 +19,7 @@ $ open vnc://0.0.0.0:5900
 To simulate the tests run by CircleCI locally, run the following command:
 
 ```sh
-docker-compose -f docker-compose.yml -f docker-compose.selenium.yml exec django py.test src/ -m "not e2e"
+docker compose -f docker-compose.yml -f docker-compose.selenium.yml exec django py.test src/ -m "not e2e"
 ```
 
 ## Example competitions
