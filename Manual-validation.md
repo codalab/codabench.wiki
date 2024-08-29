@@ -1,7 +1,7 @@
-This is a checklist do follow in order to perform a manual validation of the platform's proper functioning.
+This is a checklist to follow in order to perform a manual validation of the platform's proper functioning.
 This is especially useful when validating a "bump" pull request made by the dependabot, a fresh installation or any change in the code base.
 
-1. Create an user account and login
+1. Create a user account and login
 1. Create a competition
 1. Create a queue
 1. Upload a submission
@@ -12,4 +12,4 @@ This is especially useful when validating a "bump" pull request made by the depe
 1. Delete queue
 1. Delete competition
 1. Admin page
-1. Look at the logs for any problematic messages (`docker-compose logs -f`)
+1. Look at the logs for any problematic messages (`docker compose logs -f`)
