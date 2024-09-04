@@ -1,10 +1,6 @@
 # Administrator procedures
 
-### :warning: Restart Codabench stack :warning: 
-
-By default, Codabench uses Caddy with Let's Encrypt certificate for serving HTTPS. Let's Encrypt has the limit of 5 certificates (duplicate) per week and the limit of 5 failures per account, per hostname, per hour. Therefore, you should not restart Codabench stack too many times per week by using command `docker compose down` and `docker compose up -d`. Because, everytime Caddy container restated, it requests Let's Encrypt new certificate. If your requests exceed the rate limits, you will be banded for a week. (See more at : https://letsencrypt.org/docs/rate-limits/)
-
-During the development, if you want to update or restart some services (e.g : django), you should follow the bellowing steps:
+During testing, if you want to update or restart some services (e.g : Django), you should follow the following steps:
 
 ```
 docker compose stop django
@@ -13,9 +9,9 @@ docker compose create django # create new django container with the changes from
 docker compose start django
 ```
 
-This procedure helps you update changes of your development on Django without restarting all Codabench stack (included Caddy).
+This procedure helps you update changes of your development on Django without having to restart every Codabench container.
 
-### Give superuser privileges to an user
+### Give superuser privileges to a user
 
 With superuser privileges, the user can edit any benchmark and can access the Django admin interface.
 
@@ -68,12 +64,12 @@ docker compose exec django ./manage.py migrate
 ```
 
 # Shell Based Admin Features
-If you're running your own codalab instance, there are many utility commands, and ways to access the application directly. Inside the `django` container (`docker compose exec django bash`) you can use `python manage.py help` to display all available commands and a brief description. By far the most useful are `createsuperuser` and `shell/shell_plus`. 
+If you're running your own Codabench instance, there are different ways to interact with the application. Inside the `django` container (`docker compose exec django bash`) you can use `python manage.py help` to display all available commands and a brief description. By far the most useful are `createsuperuser` and `shell/shell_plus`. 
 
 
 # Django Admin interface
 
-Once you are logged in an account with superuser privileges, you have access to the "Django Admin" interface:
+Once you log in an account with superuser privileges, you have access to the "Django Admin" interface:
 
 <img width="443" alt="Capture d’écran 2023-01-25 à 15 19 14" src="https://user-images.githubusercontent.com/11784999/214587579-53b8f79c-dc51-4323-b48d-360dd7b5774f.png">
 
@@ -104,29 +100,29 @@ Select it, select the `Delete selected users` action and click on `Go`:
 
 
 # RabbitMQ Management
-The RabbitMQ management tool allows you to the status of various queues, virtual hosts, and jobs. By default you can access it at: `http://<your_codalab_instance>:15672/`. The username/password is your RabbitMQ env-var settings for username and password. The port is hard-set in `docker compose` to 15672, but you can always change this if need be manually. For more information, see:
+The RabbitMQ management tool allows you to see the status of various queues, virtual hosts, and jobs. By default, you can access it at: `http://<your_codalab_instance>:15672/`. The username/password is your RabbitMQ `.env` settings for username and password. The port is hard-set in `docker-compose.yml` to 15672, but you can always change this if needed. For more information, see:
 https://www.rabbitmq.com/management.html
 
 # Flower Management
-Flower is a web based tool for monitoring and administrating Celery clusters. By default you can access the Flower web portal at `http://<your_codalab_instance>:5555/`. The username/password is your Flower env-var settings for username and password. 5555 is the default port, and cannot be changed without editing the `docker-compose.yml`file.
+Flower is a web based tool for monitoring and administrating Celery clusters. By default, you can access the Flower web portal at `http://<your_codalab_instance>:5555/`. The username/password is your Flower `.env` settings for username and password. 5555 is the default port, and cannot be changed without editing the `docker-compose.yml` file.
 
 For more information on flower, please visit:
 https://flower.readthedocs.io/en/latest/
 
 # Storage analytics
 ## The interface
-The storage analytics page is accessible at [codalab-url/analytics/](https://www.codabench.org/analytics/) under the storage tab.
+The storage analytics page is accessible at [codabench-url/analytics/](https://www.codabench.org/analytics/) under the storage tab.
 
 ![image](https://github.com/codalab/codabench/assets/15732780/5107b308-b445-45a3-91d9-b1fbfb5a1ed9)
 
-From this interface you will have access to various analytics data:
-- A storage usage history chart
-- A competitions focus storage evolution, distribution and table
-- A users focus storage evolution, distribution and table
+From this interface, you will have access to various analytics data:
+- A Storage usage history chart
+- A Competitions focused storage evolution, distribution and table
+- A Users focused storage evolution, distribution and table
 
 All of those data can be filtered by date range and resolution, and exported as CSVs.
 
-The data displayed in those charts are only shaped from a background analysis that takes place every Sunday at 02:00 UTC time (value editable in the `src/settings/base.py`).
+The data displayed in those charts are only calculated from a background analytics task that takes place every Sunday at 02:00 UTC time (value editable in the `src/settings/base.py`).
 
 ## The background task
 
@@ -134,12 +130,12 @@ The analytics task is a celery tasked named `analytics.tasks.create_storage_anal
 What it does:
 - It scans the database looking for file sizes that are not set or flagged in error
 - Actually measures their size and saves it in the database
-- Aggregate the storage space used by day and by Competition/User(for example everyday for the last year for each competition) by looking at the database file size fields
+- Aggregate the storage space used by day and by Competition/User (for example every day for the last year for each competition) by looking at the database file size fields
 - For data related to the _Platform Administration_ it measures as well the database backup folder directly from the storage instance.
 - Everything is saved as multiple snapshot in time in each Category table (i.g.: `UserStorageDataPoint`)
-- This tasks also runs a database <-> storage inconsistency check and saves the results in a log file located in the the `logs/` folder
+- This tasks also runs a database <-> storage inconsistency check and saves the results in a log file located in the `var/logs/` folder
 
-To manually start the task you can do the following:
+To manually start the task, you can do the following:
 - Start codabench `docker compose up -d`
 - Bash into the django container and start a python console:
 ```sh
@@ -150,17 +146,17 @@ docker compose exec django ./manage.py shell_plus
 from analytics.tasks import create_storage_analytics_snapshot
 eager_results = create_storage_analytics_snapshot.apply_async()
 ```
-  - If you check the logs (`docker compose logs -f`) of the app you should see "Task create_storage_analytics_snapshot started" coming from the worker_site container
-  - If you have to restart the task, don't worry it will only compute the size of the files that hasn't been computed yet.
+  - If you check the logs (`docker compose logs -f`) of the app you should see "Task create_storage_analytics_snapshot started" coming from the site_worker container
+  - If you have to restart the task, don't worry, it will only compute the size of the files that hasn't been computed yet.
 - Once the task is over you should be able to see the results on the web page
 
 
 # User Quota management
-To increase the user quota:
-- go the django admin page
-- click user table
-- select the user for whom you want to increase/decrease quota
-- update the quota filed with required quota
+To increase a user quota:
+- Go to the Django admin page
+- Click user table
+- Select the user for whom you want to increase/decrease quota
+- Update the quota field with new quota
 ![image](https://github.com/codalab/codabench/assets/13259262/90437955-e3bd-4912-ae5f-31230ad1c5a5)
 
 
