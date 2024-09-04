@@ -5,15 +5,15 @@ Before proceeding to our tutorial, make sure you have registered for an account 
 
 ### Table of contents
 
-1. [Create Benchmark by Editor](#create-benchmark-by-editor)
-1. [Create Benchmark by Bundle](#create-benchmark-by-bundle)
+1. [Creating a Benchmark by Editor](#create-benchmark-by-editor)
+1. [Creating a Benchmark by Bundle](#create-benchmark-by-bundle)
 1. [Benchmark Examples](#benchmark-examples)
 1. [How do I set up submission comments for multiple submissions?](#how-do-i-set-up-submission-comments-for-multiple-submissions)
 
 The image below is an overview of the benchmark creation process
 ![image](https://user-images.githubusercontent.com/50364579/102429234-771d4b00-404d-11eb-9ec3-bc75d39d3194.png)
 
-# Create Benchmark by Editor
+# Creating a Benchmark by Editor
 
 In this chapter, I'll take you step by step through the Editor's approach to creating benchmark, including algorithm type and dataset type.
 
@@ -25,19 +25,19 @@ When you click on it, you will see the screen as shown in the screenshot below.
 ### Step 2: Click on the Create button in the top right corner of Competition Management.
 ![image](https://user-images.githubusercontent.com/50364579/102430591-d24f3d80-404d-11eb-8adf-1f562d2f9cb4.png)
 
-### Step 3: Complete the Details tab content.
+### Step 3: Fill in the Details tab content.
 
 ![image](https://user-images.githubusercontent.com/50364579/102431578-12aebb80-404e-11eb-8d07-d74e9de46280.png)
 
-### Step 4: Complete the Participant Tab.
+### Step 4: Fill in the Participant Tab.
 
 ![image](https://user-images.githubusercontent.com/50364579/102431721-1d695080-404e-11eb-87a4-92a4b43b349c.png)
 
-### Step 5: Complete the Pages Tab.
+### Step 5: Fill in the Pages Tab.
 
 ![image](https://user-images.githubusercontent.com/50364579/102431937-2c500300-404e-11eb-9a28-344f26d79013.png)
 
-### Step 6: Complete the Phases Tab.
+### Step 6: Fill in the Phases Tab.
 
 ![image](https://user-images.githubusercontent.com/50364579/102432087-36720180-404e-11eb-9dda-a593d7a45af2.png)
 
@@ -65,13 +65,13 @@ Here are the screenshots of the 5 types of bundles after they were uploaded
 
 ![image](https://user-images.githubusercontent.com/50364579/102433142-7b963380-404e-11eb-9ad0-035eb60d7f64.png)
 
-### Step 7: Complete the Leaderboard Tab.
+### Step 7: Fill in the Leaderboard Tab.
 
 ![image](https://user-images.githubusercontent.com/50364579/102433276-84870500-404e-11eb-8638-60eeab21fe8d.png)
 
 ![image](https://user-images.githubusercontent.com/50364579/102433391-8c46a980-404e-11eb-871c-6d443be44062.png)
 
-### Step 8: Save and Publish Benchmark
+### Step 8: Save and Publish the Benchmark
 
 ![image](https://user-images.githubusercontent.com/50364579/102433537-95377b00-404e-11eb-8649-57f70a830564.png)
 
@@ -79,9 +79,9 @@ Here are the screenshots of the 5 types of bundles after they were uploaded
 
 
 
-# Create Benchmark by Bundle
+# Creating a Benchmark by Bundle
 
-Creating benchmark through bundles is a much more efficient way than editors.
+Creating a benchmark through bundles is a much more efficient way than using editors.
 
 ### Simple Version Example: CLASSIFY WHEAT SEEDS
 
@@ -103,7 +103,7 @@ Click on the link above to download the bundle in the screenshot.
 ![image](https://user-images.githubusercontent.com/50364579/102433974-c57f1980-404e-11eb-9b50-54b170755850.png)
 
 
-### Step 3: Upload bundle
+### Step 3: Upload the bundle
 
 After the bundle has been uploaded, you will see the screenshot shown below.
 
@@ -120,7 +120,7 @@ After the bundle has been uploaded, you will see the screenshot shown below.
 
 # Benchmark Examples
 
-Example bundles for code & dataset competition could be found here:
+Example bundles for code & dataset competition can be found here:
 
 https://github.com/codalab/competition-examples/tree/master/codabench
 
@@ -143,29 +143,29 @@ Two versions of the [Automated Weakly Supervised Learning Benchmark](https://git
 
 ## Steps
 
-### Step 1: click edit button
+### Step 1: Click the edit button
 
 ![image](https://user-images.githubusercontent.com/50364579/102434058-f5c6b800-404e-11eb-98e2-88ee12195d7a.png)
 
 
-### step 2: enabled multiple submissions on leaderboard
+### Step 2: Enable multiple submissions on leaderboard
 
 ![image](https://user-images.githubusercontent.com/50364579/102434073-fcedc600-404e-11eb-859c-658fdc57bb37.png)
 
 ![image](https://user-images.githubusercontent.com/50364579/102434089-04ad6a80-404f-11eb-9f70-faa80fa8b6ba.png)
 
-### step 3: set up submission comment
+### Step 3: Set up submission comment
 
 ![image](https://user-images.githubusercontent.com/50364579/102434105-0e36d280-404f-11eb-99b1-dae0127cb941.png)
 
-### step 4: save all changes
+### Step 4: Save all changes
 
 ![image](https://user-images.githubusercontent.com/50364579/102434120-168f0d80-404f-11eb-91e1-04f52a7dd77a.png)
 
-### step 5: leave a comment before making submission
+### Step 5: Leave a comment before making submission
 
 ![image](https://user-images.githubusercontent.com/50364579/102434132-1d1d8500-404f-11eb-8370-11fe623f3d2f.png)
 
-### step 6: check out leaderboard
+### Step 6: Check out the leaderboard
 
 ![image](https://user-images.githubusercontent.com/50364579/102434153-27d81a00-404f-11eb-9aea-86763cc0d631.png)
