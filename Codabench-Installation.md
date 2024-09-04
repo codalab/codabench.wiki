@@ -1,15 +1,15 @@
 # Installation Guide
 
-Installing Codabench should be relatively easy since you no longer have to worry about special ways to setup SSL or storage. We include default solutions that should handle that for most basic uses.
+Compared to Codalab, installing Codabench should be relatively easy since you no longer have to worry about special ways to set up SSL or storage. We include default solutions that should handle that for most basic uses.
 
 ## 1. Pre-requisites
 
 #### Install Docker
 Either:
 
-a) Install docker via the install script: https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-using-the-convenience-script
+a) Install docker via the installation script: https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-using-the-convenience-script
 
-b) Install manually following the steps at: https://docs.docker.com/install/
+b) Install manually, following the steps at: https://docs.docker.com/install/
 
 #### Install Docker-Compose
 https://docs.docker.com/compose/install/
@@ -24,7 +24,7 @@ git clone https://github.com/codalab/codabench
 ## 3. Edit the settings (.env)
 
 The `.env` file contains the settings of your instance.
-At first you don't have the `.env` file. To create it, copy the `.env_sample` as following: 
+On a fresh installation, you will need to use the following command to get your `.env` file: 
 
 ```
 cd codabench
@@ -86,7 +86,7 @@ To run automated tests for your local instance, get inside the Django container 
 ## SSL
 To enable SSL:
 
-- If you already have a DNS for your server that is appropriate, in the .env simply set `DOMAIN_NAME` to your DNS. Remove any port designation like `:80`. This will have Caddy serve both HTTP and HTTPS.
+- If you already have a DNS for your server that is appropriate, in the `.env` simply set `DOMAIN_NAME` to your DNS. Remove any port designation like `:80`. This will have Caddy serve both HTTP and HTTPS.
 
 ## Validate user account on local instance
 
@@ -95,7 +95,7 @@ When deploying a local instance, the email server is not configured by default, 
 To manually confirm your account:
 
 1. Find the confirmation link in the Django logs using `docker compose logs -f django`
-2. Replace `example.com` by `localhost`on the URL and open it on the browser.
+2. Replace `example.com` by `localhost`on the URL and open it in your browser.
 
 Another way is to go inside the Django containers and use commands like in [administrator procedures](https://github.com/codalab/codabench/wiki/Administrator-procedures).
 
@@ -105,7 +105,7 @@ You may have to manually change the endpoint URL to have your local instance wor
 Here is a possible fix:
 
 1. `docker compose logs -f minio`
-2. Grab first of these:
+2. Grab the first one of these IP addresses:
 ```
 minio_1           | Browser Access:
 minio_1           |    http://172.27.0.5:9000  http://127.0.0.1:9000
@@ -129,14 +129,14 @@ command: bash -c "celery -A compute_worker worker -l info -Q compute-worker -n c
 
 
 ## Storage
-By default v2 uses a built-in minio container. Some users may want a different solution such as S3 or Azure. The configuration will vary slightly for each different type of storage.
+By default, v2 uses a built-in MinIO container. Some users may want a different solution, such as S3 or Azure. The configuration will vary slightly for each different type of storage.
 
 For all possible supported storage solutions, see:
 https://django-storages.readthedocs.io/en/latest/
 
 ## Remote Compute Workers
-For setting up remote compute workers, please see this link to the wiki article on setting up compute workers:
-[Compute Worker Management](https://github.com/codalab/competitions-v2/wiki/Compute-Worker-Management---Setup)
+To set up remote compute workers, you can follow the steps described in our
+[Compute Worker Management](https://github.com/codalab/competitions-v2/wiki/Compute-Worker-Management---Setup) page.
 
 ## Troubleshooting
 
