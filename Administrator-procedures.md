@@ -2,7 +2,7 @@
 
 During testing, if you want to update or restart some services (e.g : Django), you should follow the following steps:
 
-```
+```sh
 docker compose stop django
 docker compose rm django # remove old django container
 docker compose create django # create new django container with the changes from your development
