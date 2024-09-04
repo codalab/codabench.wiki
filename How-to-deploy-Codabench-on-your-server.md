@@ -20,9 +20,9 @@ This document focuses on how to deploy the current project to the local machine 
 
 You need to complete the following steps
 
-- generate ssh keys in your machine.
-- put the ssh key into the github account.
-- cloning code locally.
+- Generate ssh keys on your machine.
+- Add the ssh key into the Github account.
+- Cloning the repository locally.
     - git clone [https://github.com/codalab/codabench.git](https://github.com/codalab/codabench.git)
 
 ## Installing docker and common docker commands
@@ -33,23 +33,23 @@ or
 
 ## Modify .env file configuration
 
-- go to the folder where codabench is located
-- `cp .env_sample .env` ：generate an .env file to set the environment variables required by the service
-- get the ip address of the local machine
-    - The following commands will get you the private IP address of your interfaces:
+- Go to the folder where codabench is located
+- `cp .env_sample .env` ： generate an `.env` file to set the environment variables required by the service
+- Get the IP address of the local machine
+    - The following commands will get you the private IP address of your interfaces:
         - `ifconfig -a.`
-        - **`ip** addr (**ip** a)`
+        - **`ip** addr (**ip** a)`
         - `hostname -I | awk '{print $1}'`
         - `nmcli -p device show.`
-- replace the value of ip address in the following environment variables according to your infrastructure configuration:
+- Replace the value of IP address in the following environment variables according to your infrastructure configuration:
     - `SUBMISSIONS_API_URL` can be https://codabench-test.yourdomain.com/api or localhost or simply http://django:8000/api
     - `DOMAIN_NAME` can be codabench-test.yourdomain.com or simply localhost:80
     - `AWS_S3_ENDPOINT_URL` can be https://minio-test.yourdomain.com or simply http://minio:9000
-    - notice: If you are deploying on an azure machine, then AWS_S3_ENDPOINT_URL needs to be set to an ip address that is accessible on the external network
+    - Notice: If you are deploying on an azure machine, then AWS_S3_ENDPOINT_URL needs to be set to an IP address that is accessible on the external network
 
 ## Open Access Permissions for following port number
 
-If you are deploying on a linux server, which usually has a firewall, you need to open access permissions to the following port numbers
+If you are deploying on a Linux server, which usually has a firewall, you need to open access permissions to the following port numbers
 
 - `5672`: rabbit mq port
 - `8000`: django port
@@ -57,7 +57,7 @@ If you are deploying on a linux server, which usually has a firewall, you need t
 
 ## Modify django-related configuration
 
-- go to the folder where codabench is located
+- Go to the folder where codabench is located
 - Go to the settings directory and modify `[base.py](http://base.py)` file
     - `cd src/settings/`
     - `vi base.py`
@@ -70,8 +70,8 @@ If you are deploying on a linux server, which usually has a firewall, you need t
 
 ## Start service
 
-- execute command `sudo docker-compose up -d`
-- Check if the service is started properly `sudo docker-compose ps -a`
+- Execute command `sudo docker compose up -d`
+- Check if the service is started properly `sudo docker compose ps`
 
 ```bash
 codabench_compute_worker_1   "bash -c 'watchmedo …"   running      
@@ -87,13 +87,13 @@ codabench_redis_1            "docker-entrypoint.s…"   running      0.0.0.0:637
 
 ```
 
-- create the required tables in the database: `sudo docker-compose exec django ./manage.py migrate`
-- eventually generate mock data: `sudo docker-compose exec django ./manage.py generate_data`
-- generate the required static resource files: `sudo docker-compose exec django ./manage.py collectstatic --noinput`
+- Create the required tables in the database: `sudo docker compose exec django ./manage.py migrate`
+- Eventually generate mock data: `sudo docker compose exec django ./manage.py generate_data`
+- Generate the required static resource files: `sudo docker compose exec django ./manage.py collectstatic --noinput`
 
 ## Set public bucket policy to read/write
 
-This can easily be done via the minio web console (local url minio:9000)
+This can easily be done via the minio web console (local URL: minio:9000)
 ![minio-9000-bucketPolicy](https://user-images.githubusercontent.com/19392699/224348279-65fd619a-28ce-4b65-bdb1-c791508c9d21.png)
 
 ## Checkout the log of the specified container
@@ -107,15 +107,15 @@ The following commands can help you debug
 
 ## Stop service
 
-- execute command `sudo docker-compose down --volumes`
-
+- Execute command `sudo docker compose down --volumes`
+**Warning**: Adding `--volumes` will delete the volumes created by docker. If you don't want to lose your data, only use `sudo docker compose down`
 
 ## Disabling docker containers on production
 
 To override settings on your production server, create a `docker-compose.override.yml` in the `codabench` root directory.
 If on your production server, you are using remote MinIO or another cloud storage provider then you don't need **minio** container.
 If you have already buckets available for your s3 storage, you don't need **createbuckets** container.
-Therefore you should disable minio and createbuckets containers. You may also want to disable the compute worker that is contained in the main server compute, to keep only remote compute workers.
+Therefore, you should disable minio and createbuckets containers. You may also want to disable the compute worker that is contained in the main server compute, to keep only remote compute workers.
 
 Add this to your `docker-compose.override.yml`:
 
@@ -144,7 +144,7 @@ This forces the worker to close instantly instead of running on the web host.
 The default queue of the platform runs all jobs, except when a custom queue is specified by the competition or benchmark.
 By default, the compute worker of the default queue is a docker container run by the main VM. If your server is used by many users and receives several submissions per day, it is recommended to use separate compute workers and to link them to the default queue.
 
-To setup a compute worker, follow this guide:
+To set up a compute worker, follow this guide:
 
 https://github.com/codalab/codabench/wiki/Compute-Worker-Management---Setup
 
@@ -165,8 +165,8 @@ The main banner on the Codabench home page shows 3 organization logos
 <img width="1494" alt="Screenshot 2023-11-10 at 9 26 25 PM" src="https://github.com/codalab/codabench/assets/13259262/6ec1780d-227f-472e-84fd-1d08847a24b8">
 
 You can update these by:
-1. replacing the logos in `src/static/img/` folder
-2. updating the code in `src/templates/pages/home.html` to point to the right websites of your organizations
+1. Replacing the logos in `src/static/img/` folder
+2. Updating the code in `src/templates/pages/home.html` to point to the right websites of your organizations
 
 
 
@@ -175,7 +175,7 @@ You can update these by:
 
 ### Invalid HTTP method
 
-Exception detail(by using `sudo docker logs -f codabench_django_1`)
+Exception detail (by using `sudo docker logs -f codabench_django_1`)
 
 ```java
 Traceback (most recent call last):
@@ -195,12 +195,19 @@ httptools.parser.errors.HttpParserInvalidMethodError: invalid HTTP method
 
 Solution
 
-- first, modify the .env file and set `DJANGO_SETTINGS_MODULE=settings.develop`
-- then, restart services by using following docker-compose command
-    - sudo docker-compose down --volumes
-    - sudo docker-compose up -d
+- First, modify the `.env` file and set `DJANGO_SETTINGS_MODULE=settings.develop`
 
-### Missing static resources(css/js)
+- Then, restart services by using following docker-compose command
+
+```
+
+sudo docker compose down --volumes
+
+sudo docker compose up -d
+
+```
+
+### Missing static resources (css/js)
 
 Solution: Change the value of the DEBUG parameter to True
 
@@ -215,7 +222,7 @@ Solution: Change the value of the DEBUG parameter to True
 
 ### CORS Error（could not upload bundle）
 
-Exception detail(by checkout google develop tools)
+Exception detail (by checkout google develop tools)
 
 ```java
 botocore.exceptions.EndpointConnectionError: Could not connect to the endpoint URL: "[http://docker.for.mac.localhost:9000/private/dataset/2021-02-18-1613624215/24533cfc523e/competition.zip](http://docker.for.mac.localhost:9000/private/dataset/2021-02-18-1613624215/24533cfc523e/competition.zip)"
@@ -227,29 +234,34 @@ Solution: Set AWS_S3_ENDPOINT_URL to an address that is accessible to the extern
 
 ![image](https://user-images.githubusercontent.com/50364579/113236903-66c96d00-92d8-11eb-9186-2fac1b0a6918.png)
 
-Make sure the ip address and port number is accessible by external network, You can check this by :
+Make sure the IP address and port number is accessible by external network, You can check this by :
 
 - `telnet {ip-address-filling-in AWS_S3_ENDPOINT_URL} {port-filling-in AWS_S3_ENDPOINT_URL}`
 - Make sure the firewall is closed on port 9000
 
-ps: This problem may also be caused by a bug in minio, you need to do the following steps
+ps: This problem may also be caused by a bug in MinIO, you need to do the following steps
 
 - Upgrade the minio docker image to the latest version
-- delete the previous minio directory folder in your cdabench code under /var/minio directory
-- stop the current minio container
-- delete the current minio container and the corresponding image
-- re-execute docker-compose up -d 
+- Delete the previous minio directory folder in your cdabench code under /var/minio directory
+- Stop the current minio container
+- Delete the current minio container and the corresponding image
+- Re-execute docker compose up -d
 
 
 ### Display logos error: logos don't upload from minio:
+
+
 Check bucket policy of public minio bucket: read/write access should be allowed.
-This can easily be done via the minio web console (local url minio:9000)
+
+This can easily be done via the minio web console (local URL: minio:9000)
+
+
 ![minio-9000-bucketPolicy](https://user-images.githubusercontent.com/19392699/224348279-65fd619a-28ce-4b65-bdb1-c791508c9d21.png)
 
 
 ### Compute worker execution with insufficient privileges
 
-This issue may be encountered when starting a docker container in a compute worker, the problem is caused by the installation of snap docker（if you are using ubuntu）
+This issue may be encountered when starting a docker container in a compute worker, the problem is caused by the installation of snap docker (if you are using Ubuntu).
 
 Solution
 
@@ -257,10 +269,10 @@ Solution
 - Install the official version of docker
 
 ## Securing Codabench and Minio
-Codabench uses **Caddy** to manage HTTPS and secure Codabench. What you need is a valid DNS which's IP pointed to your instance.
+Codabench uses **Caddy** to manage HTTPS and secure Codabench. What you need is a valid DNS pointed towards the IP address of your instance.
 
 ### Secure Minio with a reverse proxy
-For securing MinIO, you should install a reverse-proxy, e.g: Nginx, and have a valid SSL certificate. Here is a tutorial sample:
+To secure MinIO, you should install a reverse-proxy, e.g: Nginx, and have a valid SSL certificate. Here is a tutorial sample:
 
 [Secure MinIO with Certbot and Letsencrypt](https://blog.min.io/minio-nginx-letsencrypt-certbot/)
 
@@ -270,9 +282,9 @@ Update it to `AWS_S3_ENDPOINT_URL=https://<your minio>`
 
 ### Secure Minio on the same server as codabench (simpler)
 Summary:
-* Use same ssl certs from letsencrypt (certbot) but change fullchain.pem -> public.crt and privkey.pem -> private.key. I copied from ./certs/caddy (for django/caddy) to ./certs/minio/certs.
+* Use same SSL certs from letsencrypt (certbot) but change fullchain.pem -> public.crt and privkey.pem -> private.key. I copied from ./certs/caddy (for django/caddy) to ./certs/minio/certs.
 * You need to change the command for minio to "server /export --certs-dir /root/.minio/certs" and not just "server /export"
-* Mount  in certs: 
+* Mount in certs:
   - Add "- ./certs/minio:/root/.minio" under the minio service's "volumes" section
 * Certs must be in /${HOME}/.minio and for dockers ends up being /root/.minio
 * Edit the .env with minio cert location:
@@ -317,8 +329,8 @@ MINIO_PORT=9000
       /bin/sh -c "
       set -x;
       if [ -n \"$MINIO_ACCESS_KEY\" ] && [ -n \"$MINIO_SECRET_KEY\" ] && [ -n \"$MINIO_PORT\" ]; then
-        until /usr/bin/mc config host add minio_docker https://minio:$MINIO_PORT $MINIO_ACCESS_KEY $MINIO_SECRET_KEY && break; do 
-          echo '...waiting...' && sleep 5; 
+        until /usr/bin/mc config host add minio_docker https://minio:$MINIO_PORT $MINIO_ACCESS_KEY $MINIO_SECRET_KEY && break; do
+          echo '...waiting...' && sleep 5;
         done;
         /usr/bin/mc mb minio_docker/$AWS_STORAGE_BUCKET_NAME || echo 'Bucket $AWS_STORAGE_BUCKET_NAME already exists.';
         /usr/bin/mc mb minio_docker/$AWS_STORAGE_PRIVATE_BUCKET_NAME || echo 'Bucket $AWS_STORAGE_PRIVATE_BUCKET_NAME already exists.';
@@ -332,3 +344,4 @@ MINIO_PORT=9000
 ![image](https://github.com/codalab/codabench/assets/7649007/893b1d55-3d6e-45ed-887b-3df882c7e127)
 
 > Note: Don't forget to change the entrypoint to run **https** and not **http**.
+
