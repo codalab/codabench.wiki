@@ -2,14 +2,14 @@ This is a checklist to follow in order to perform a manual validation of the pla
 This is especially useful when validating a "bump" pull request made by the dependabot, a fresh installation or any change in the code base.
 
 1. Create a user account and login
-1. Create a competition
-1. Create a queue
-1. Upload a submission
-1. Check that the submission was processed (results, visualization tab, leaderboard)
-1. Change/recover password
-1. Delete user
-1. Delete submission
-1. Delete queue
-1. Delete competition
-1. Admin page
-1. Look at the logs for any problematic messages (`docker compose logs -f`)
+2. Create a competition
+3. Create a queue
+4. Upload a submission
+5. Check that the submission was processed (results, visualization tab, leaderboard)
+6. Change/recover password
+7. Delete user
+8. Delete submission
+9. Delete queue
+10. Delete competition
+11. Admin page
+12. Look at the logs for any problematic messages (`docker compose logs -f`)
