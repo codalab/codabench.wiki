@@ -108,7 +108,6 @@ The following commands can help you debug
 ## Stop service
 
 - Execute command `sudo docker compose down --volumes`
-**Warning**: Adding `--volumes` will delete the volumes created by docker. If you don't want to lose your data, only use `sudo docker compose down`
 
 ## Disabling docker containers on production
 
