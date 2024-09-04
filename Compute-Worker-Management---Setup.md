@@ -17,14 +17,14 @@ Steps:
 ## Install Docker
 Either:
 
-a) Install docker via the install script: https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-using-the-convenience-script
+a) Install docker via the installation script: https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-using-the-convenience-script
 
 ```bash
 curl https://get.docker.com | sudo sh
 sudo usermod -aG docker $USER
 ```
 
-b) Install manually following the steps at: https://docs.docker.com/install/
+b) Install manually, following the steps at: https://docs.docker.com/install/
 
 ## Pull Compute Worker Image
 On the compute worker machine, run the following command in a shell:
@@ -32,7 +32,7 @@ On the compute worker machine, run the following command in a shell:
 docker pull codalab/competitions-v2-compute-worker
 ```
 
-That will pull the latest image for the v2 worker. For specific versions see the docker hub page at:
+That will pull the latest image for the v2 worker. For specific versions, see the docker hub page at:
 https://hub.docker.com/r/codalab/competitions-v2-compute-worker/tags
 
 
@@ -52,10 +52,36 @@ BROKER_USE_SSL=True
 
 Remarks:
 
-- The broker URL is an unique identifier of the job queue that the worker should listen to. To create a queue or obtain the broker URL of an existing queue, you can refer to [Queue Management](https://github.com/codalab/codabench/wiki/Queue-Management) wiki page.
+- The broker URL is a unique identifier of the job queue that the worker should listen to. To create a queue or obtain the broker URL of an existing queue, you can refer to [Queue Management](https://github.com/codalab/codabench/wiki/Queue-Management) wiki page.
 
 - `/codabench` -- this path needs to be volumed into `/codabench` on the worker, as you can see below. You can select another location if convenient.
 
+Create a `docker-compose.yml` file and paste the following content in it:
+```yaml
+# Codabench Worker
+services:
+    worker:
+        image: codalab/competitions-v2-compute-worker:latest
+        container_name: compute_worker
+        volumes:
+            - /codabench:/codabench
+            - /var/run/docker.sock:/var/run/docker.sock
+        env_file:
+            - .env
+        restart: unless-stopped
+        logging:
+            options:
+                max-size: 50m
+                max-file: 3
+
+```
+You can then launch the worker by running this command in the terminal where the `docker-compose.yml` file is located:
+```bash
+docker compose up -d
+```
+
+
+Alternately, you can use the docker run below:
 ```bash
 docker run \
     -v /codabench:/codabench \
@@ -66,14 +92,47 @@ docker run \
     --restart unless-stopped \
     --log-opt max-size=50m \
     --log-opt max-file=3 \
-    codalab/competitions-v2-compute-worker:latest 
+    codalab/competitions-v2-compute-worker:latest
 ```
 
 
 ## Start GPU worker
+### NVIDIA toolkit (new method)
+[Nvidia toolkit installation instructions](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/index.html)
+Once you install and configure the NVIDIA container toolkit, you can create a `docker-compose.yml` file with the following content:
+```yaml
+services:
+    worker:
+        image: codalab/competitions-v2-compute-worker:gpu
+        container_name: compute_worker
+        volumes:
+            - /codabench:/codabench
+            - /var/run/docker.sock:/var/run/docker.sock
+        env_file:
+            - .env
+        restart: unless-stopped
+        logging:
+            options:
+                max-size: 50m
+                max-file: 3
+        runtime: nvidia
+        deploy:
+            resources:
+                reservations:
+                    devices:
+                        - driver: nvidia
+                          count: all
+                          capabilities:
+                              - gpu
+```
+You can then launch the worker by running this command in the terminal where the `docker-compose.yml` file is located:
+```bash
+docker compose up -d
+```
 
-[Nvidia installation instructions](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/index.html)
 
+### NVIDIA-docker Wrapper (old method)
+[Nvidia installation instructions](https://github.com/NVIDIA/nvidia-docker#quickstart)
 ```bash
 nvidia-docker run \
     -v /codabench:/codabench \
@@ -85,14 +144,14 @@ nvidia-docker run \
     --restart unless-stopped \
     --log-opt max-size=50m \
     --log-opt max-file=3 \
-    codalab/competitions-v2-compute-worker:gpu 
+    codalab/competitions-v2-compute-worker:gpu
 ```
 
 Note that a competition docker image including CUDA and other GPU libraries, such as `codalab/codalab-legacy:gpu`, is then required.
 
 ## Check logs
 
-Use the following command to check logs and ensure eveything is working fine:
+Use the following command to check logs and ensure everything is working fine:
 
 ```
 docker logs -f compute_worker
@@ -130,7 +189,7 @@ For each submission made to your queue, you can know what worker computed the in
 
 ## Optional: put data directly inside the compute worker
 
-The folder `$HOST_DIRECTORY/data`, usually `/codabench/data`, is shared between the host (the compute worker) and the container running the submission (a new container is created for each submission). It is mounted inside the container as `/app/data`. This means that you can put data in your worker, in `$HOST_DIRECTORY/data`, so it can be read-only accessed during job processings. You'll need to modify the scoring and/or ingestion programs accordingly, to points to `/app/data`. This is especially useful if you work with confidential data, or with a heavy dataset.
+The folder `$HOST_DIRECTORY/data`, usually `/codabench/data`, is shared between the host (the compute worker) and the container running the submission (a new container is created for each submission). It is mounted inside the container as `/app/data`. This means that you can put data in your worker, in `$HOST_DIRECTORY/data`, so it can be read-only accessed during the job's process. You'll need to modify the scoring and/or ingestion programs accordingly, to points to `/app/data`. This is especially useful if you work with confidential data, or with a heavy dataset.
 
 /!\ If you have several workers in your queue, remember to have the data accessible for each one.
 
@@ -139,13 +198,13 @@ The folder `$HOST_DIRECTORY/data`, usually `/codabench/data`, is shared between 
 
 ---
 
-_If you simply wish to setup some compute workers to increase the computing power of your benchmark, you don't need to scroll this page any further._
+_If you simply wish to set up some compute workers to increase the computing power of your benchmark, you don't need to scroll this page any further._
 
 ---
 
 # Building compute worker
 
-This is helpful only if you want to build the compute worker image. It is not needed if you simply want to setup compute workers to run submissions.
+This is helpful only if you want to build the compute worker image. It is not needed if you simply want to set up compute workers to run submissions.
 
 To build the normal image:
 
@@ -181,7 +240,7 @@ cp server_config_sample.yaml server_config.yaml
 ```
 
 Below is an example `server_config.yaml` that defines 2 roles `comp-gpu` and `comp-cpu`,
-one with gpu style workers (`is_gpu` and the gpu `docker_image`) and one with cpu style workers
+one with GPU style workers (`is_gpu` and the GPU `docker_image`) and one with CPU style workers
 
 ```yaml
 comp-gpu:
@@ -234,7 +293,7 @@ Update the worker:
 docker stop compute_worker
 docker rm compute_worker
 docker pull codalab/competitions-v2-compute-worker:latest    # or other relevant docker image
-docker run \
+docker run \                                                 # or docker compose up -d
     -v /codabench:/codabench \
     -v /var/run/docker.sock:/var/run/docker.sock \
     -d \
