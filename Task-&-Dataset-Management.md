@@ -25,11 +25,11 @@ This will enable showing all objects marked as public.
 
 ![image](https://user-images.githubusercontent.com/28552312/71230083-f93d2d00-229c-11ea-9533-d6b8f46fc505.png)
 
-Clicking the "Add Datset/Program" button will bring up the above modal/form used to create (or edit) datasets. The following fields are available:
+Clicking the "Add Dataset/Program" button will bring up the above modal/form used to create (or edit) datasets. The following fields are available:
 - Name: The name for your dataset
 - Description: The description for your dataset
 - Type: The type of the dataset
-- File: A zip archive containing your datset
+- File: A zip archive containing your dataset
 
 ### Add Task
 
@@ -41,7 +41,7 @@ Clicking the "Add Task" button will bring up the above modal/form used to create
 - Name: The name for your task
 - Description: The description for your task
 
-More fields are available under the dataset section. They are:
+More fields are available under the dataset section:
 - Scoring Program: A text input field to search for a scoring program by name
 - Ingestion Program: A text input field to search for an ingestion program by name
 - Reference Data: A text input field to search for a reference data by name
