@@ -1,26 +1,28 @@
-This page describes all the attributes in the Codalab competition definition language, using [YAML](https://yaml.org). This is used to create configuration files in Codalab competition bundles.
+This page describes all the attributes in the Codabench competition definition language, using [YAML](https://yaml.org). This is used to create configuration files in Codabench competition bundles.
 
-[Iris competition Yaml file example!](https://github.com/codalab/competition-examples/blob/master/codabench/iris/competition.yaml)
+[Iris competition YAML file example!](https://github.com/codalab/competition-examples/blob/master/codabench/iris/competition.yaml)
 
 ## Versioning
 
-A version for the yaml is required as this platform can support multiple versions of a `competition.yaml` file. For examples of v1.5 bundles, look [here](https://github.com/codalab/codalab-competitions/wiki/Organizer_Codalab-competition-YAML-definition-language). For all v2 style competition bundles, be sure to add `version: 2` to the top of the competition.yml file.
+A version for the YAML is required as this platform can support multiple versions of a `competition.yaml` file. For examples of v1.5 bundles, look [here](https://github.com/codalab/codalab-competitions/wiki/Organizer_Codalab-competition-YAML-definition-language).
 
-**Note:** Not all features of v1.5 competitions are currently supported in v2. 
+For all v2 style competition bundles, be sure to add `version: 2` to the top of the competition.yml file.
+
+**Note:** Not all features of v1.5 competitions are currently supported in v2.
 
 ## Competition Properties
 #### Required
 - **title:** Title of the competition
-- **image:** File path of competition logo, relative to competition.yaml 
-- **terms:** File path to a markdown or html page containing the terms of participation participants must agree to before joining a competition
+- **image:** File path of competition logo, relative to `competition.yaml`
+- **terms:** File path to a markdown or HTML page containing the terms of participation participants must agree to before joining a competition
 
 #### Optional
 - **description:** A brief description of the competition.
-- **registration_auto_approve:** True/False. If True, participation requests will not require approval by competition administration. Defaults to False
+- **registration_auto_approve:** True/False. If True, participation requests will not require manual approval by competition administrators. Defaults to False
 - **docker_image:** Can specify a specific docker image for the competition to use. Defaults to `codalab/codalab-legacy:py3`. [More information here](https://github.com/codalab/codabench/wiki/Competition-docker-image).
 - **make_programs_available:** Can specify whether to share the ingestion and scoring program with participants or not. Always available to competition organizer.
 - **make_input_data_available:** Can specify whether to share the input data with participants or not. Always available to competition organizer.
-- **queue:** Queue submissions are sent to. Can be used to specify competition specific compute workers. Defaults to the standard queue shared by all competitions. The queue should be referenced by its **Vhost**, not by its name. You can find the Vhost in `Queue Management` and the eye button `View Queue Detail`.
+- **queue:** Queue submissions are sent to. Can be used to specify competition specific compute workers. Defaults to the standard queue shared by all competitions. The queue should be referenced by its **Vhost**, not by its name. You can find the Vhost in `Queue Management` by clicking the eye button `View Queue Detail`.
 - **enable_detailed_results:** True/False. If True, competition will watch for a `detailed_results.html` file and send its contents to storage. [More information here](https://github.com/codalab/codabench/wiki/Detailed-Results-and-Visualizations).
 - **show_detailed_results_in_submission_panel:** a boolean (default: `True`) If set to `True`, participants can see detailed results in the submission panel
 - **show_detailed_results_in_leaderboard:** a boolean (default: `True`) If set to `True`, participants can see detailed results in the leaderboard
@@ -48,7 +50,7 @@ reward: $1000 prize pool
 ## Pages
 #### Required
 - **title:** String that will be displayed in the competition detail page as the title of the page
-- **file:** File path to a markdown or html page relative to competition.yaml containing the desired content of the page. 
+- **file:** File path to a markdown or HTML page relative to competition.yaml containing the desired content of the page.
 
 ```yaml
 pages:
@@ -61,8 +63,8 @@ pages:
 ## Phases
 #### Required
 - **name:** Name of the phase
-- **start:** Datetime string for the start of the competition. Isoformat strings are recommended. Date formats like `9/12/19` are acceptable, but will be evaluated as `mm/dd/yy`. 
-- **end:** Datetime string for the end of a the phase (optional for _last phase only._ If not supplied for the final phase, that phase continues indefinitely)
+- **start:** Datetime string for the start of the competition. ISO format strings are recommended. Date formats like `9/12/19` are acceptable, but will be evaluated as `mm/dd/yy`.
+- **end:** Datetime string for the end of the phase (optional for _last phase only._ If not supplied for the final phase, that phase continues indefinitely)
 - **tasks:** An array of numbers pointing to the index of any defined tasks relevant to this phase (see tasks for more information)
 
 
@@ -99,7 +101,7 @@ phases:
 
 ## Tasks
 #### Required
-- **index:** Number used for internal reference of the task, pointed to by solutions(below) and phases(above)
+- **index:** Number used for internal reference of the task, pointed to by solutions (below) and phases (above)
 - **name:** Name of the Task
 - **scoring_program:** File path relative to `competition.yaml` pointing to a `.zip` file or an unzipped directory, containing the scoring program
 
@@ -109,7 +111,7 @@ OR
 
 #### Optional
 - **description:** Brief description of the task
-- **input_data:** File path to the data to be provided during the prediction step 
+- **input_data:** File path to the data to be provided during the prediction step
 - **reference_data:** File path to the data to be provided to the scoring program
 - **ingestion_program:** File path to the ingestion program files
 - **ingestion_only_during_scoring:** True/False. If true, the ingestion program will be run in parallel with the scoring program, and can communicate w/ the scoring program via a shared directory
@@ -142,7 +144,7 @@ tasks:
 solutions:
   - index: 0
     path: solutions/solution1.zip
-    tasks: 
+    tasks:
     - 0
     - 1
   - index: 1
@@ -237,13 +239,13 @@ fact_sheet: {
 - **index:** Number specifying the order the column should show up on the leaderboard
 
 #### Optional
-- **sorting:** sorting order for the column: Descending(desc) or Ascending(asc)
+- **sorting:** sorting order for the column: Descending (desc) or Ascending (asc)
   - Ascending: smaller scores are better
   - Descending: larger scores are better
 - **computation:** computation to be applied *must be accompanied by computation indexes*
   - computation options: sum, avg, min, max
 - **computation_indexes:** an array of indexes of the columns the computation should be applied to
-- **precision:** (*integer, default=2*) to round the score to *precision* number of degigits 
+- **precision:** (*integer, default=2*) to round the score to *precision* number of digits
 - **hidden:** (*boolean, default=False*) to hide/unhide a column on leaderboard
 
 ```yaml
