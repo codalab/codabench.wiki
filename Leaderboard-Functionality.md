@@ -1,8 +1,8 @@
-For specific information on leaderboard and column fields, see the explanations in the [yaml structure](https://github.com/codalab/competitions-v2/wiki/Yaml-Structure#leaderboards).
+For specific information on leaderboard and column fields, see the explanations in the [YAML structure](https://github.com/codalab/competitions-v2/wiki/Yaml-Structure#leaderboards).
 
 ## Writing scores
 A leaderboard and column are written to via their keys.
-so a leaderboard declaration like so:
+A leaderboard declaration like so
 ```yaml
 leaderboard:
   - title: Results
@@ -30,11 +30,11 @@ leaderboard:
         index: 3
         sorting: asc
 ```
-would be written to via the scoring program by outputting the following data into the scores.json file
+would produce, via the scoring program, the following `scores.json` file
 ```json
 {"accuracy_1": 0.5, "accuracy_2": 0.75, "duration": 123.45}
 ```
-this would produce a leaderboard result like so:
+This is the end result:
 ```
 | Accuracy Score 1 | Accuracy Score 2 | Max Accuracy | Duration |
 |:----------------:|:----------------:|:------------:|:--------:|
@@ -42,7 +42,7 @@ this would produce a leaderboard result like so:
 ```
 
 ## Computation
-Scores should not be written to computation columns, instead they will be calculated by the platform at the time scores are read from scores.json.
+Scores should not be written to computation columns, instead they will be calculated by the platform at the time scores are read from `scores.json`.
 
 Computation options are: 
   - sum
@@ -50,13 +50,14 @@ Computation options are:
   - min
   - max
 
-and these are applied across the columns specified as `computation_indexes`.
+These are applied across the columns specified as `computation_indexes`.
 
-So in the example above, the computation option specified is `max` and the indexes are 0 and 1, meaning we will take the max score of columns at index 0 and 1 (ie: .5 and .75) so .75 is returned in the computation.
+So in the example above, the computation option specified is `max` and the indexes are 0 and 1, meaning we will take the max score of columns at index 0 and 1 (i.e: .5 and .75) so .75 is returned in the computation.
 
 ## Primary columns
 **Ranking is determined first by the primary column of the leaderboard**. In the `competition.yaml`, this is the column at index 0. This option can be changed in the competition editor.
 After sorting scores by the primary column (asc or desc as specified on the column) sorting then continues from left to right. Final sorting is done by the `submitted_at` timestamp, so that if submissions have identical scores (as in the case of baselines), the earlier submissions will be ranked higher.
+
 Example (with Max Accuracy set as the primary column):
 ```
 | Rank | Accuracy Score 1 | Accuracy Score 2 | Max Accuracy | Duration |
@@ -74,9 +75,9 @@ The submission rule set the behavior of the leaderboard regarding new submission
 
 - **Add**: Only allow adding one submission
 - **Add And Delete**: Allow users to add a single submission and remove that submission
-- **Add And Delete Multiple**: Allow users to add a multiple submissions and remove those submission
+- **Add And Delete Multiple**: Allow users to add multiple submissions and remove those submissions
 - **Force Last**: Force only the last submission
-- **Force Lastest Multiple**: Force latest submission to be added to leaderboard (multiple)
+- **Force Latest Multiple**: Force latest submission to be added to leaderboard (multiple)
 - **Force Best**: Force only the best submission to the leaderboard
 
 Here are the corresponding values for the YAML field `submission_rule`: "Add", "Add_And_Delete", "Add_And_Delete_Multiple", "Force_Last", "Force_Latest_Multiple" or "Force_Best".
@@ -85,5 +86,5 @@ Here are the corresponding values for the YAML field `submission_rule`: "Add", "
 If a leaderboard is marked as hidden, it will not be visible to participants in the competition. It will only be visible to platform administrators, competition administrators, and competition collaborators.
 
 ## Downloading Leaderboard Data
-If an administrators, competition administrators, and competition collaborators would like to download the current leaderboard data, they will have access to a button labeled "CSV" on the leaderboard page. This is send a ZIP file back. Each CSV file inside will be titled with the name of the leaderboard. The first row of the CSV is the title for each column followed by all the submissions on the leaderboard.
-This can be access directly through the api by sending a GET request to `[HOSTNAME]/api/competitions/'ID'/get_csv` where 'ID' is the competition ID.
+If an administrator, competition administrator, and competition collaborator would like to download the current leaderboard data, they will have access to a button labeled "CSV" on the leaderboard page. This creates a downloadable ZIP file. Each CSV file inside will be titled with the name of the leaderboard. The first row of the CSV is the title for each column, followed by all the submissions on the leaderboard.
+This can be access directly through the API by sending a GET request to `[HOSTNAME]/api/competitions/'ID'/get_csv` where 'ID' is the competition ID.
