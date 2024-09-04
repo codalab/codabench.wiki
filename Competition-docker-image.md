@@ -16,12 +16,12 @@ You can select another docker image:
 
 ### Building an image
 
-If the default image does not suits your needs (missing libraries, etc.), you can either:
-- Select an existing image on DockerHub
+If the default image does not suit your needs (missing libraries, etc.), you can either:
+- Select an existing image from DockerHub
 - Create your own image from scratch
-- "Fork" and edit an existing CodaLab image, as described below.
+- Create a custom image based on the Codalab image. (more information below)
 
-If you wish to "fork" and edit an existing CodaLab image, you follow the following procedure:
+If you wish to create a custom image based on the Codalab image, you can follow the steps below:
 
 1) Install Docker
 2) Sign up to DockerHub
