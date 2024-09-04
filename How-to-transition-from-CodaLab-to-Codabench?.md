@@ -4,11 +4,18 @@
 
 ## What’s new in Codabench?
 
-[Codabench](https://codabench.org/) includes all features from [CodaLab Competitions](https://codalab.lisn.fr/), and proposes a faster and more intuitive interface. It also has new features such as live logs during submission processes, storage quotas, and [computation servers management](https://github.com/codalab/codabench/wiki/Server-status-page) for all users. It also emphases on benchmarking, allowing dataset submissions and multiple leaderboard rows per user. Finally, future project development and maintenance will be focused on Codabench.
+[Codabench](https://codabench.org/) includes all features from [CodaLab Competitions](https://codalab.lisn.fr/), and proposes a faster and more intuitive interface. It also has new features such as:
+- Live logs during submission processes
+- Storage quotas 
+- [Computation servers management](https://github.com/codalab/codabench/wiki/Server-status-page) for all users. 
+
+It also emphasizes on benchmarking, allowing dataset submissions and multiple leaderboard rows per user. Finally, future project development and maintenance will be focused on Codabench.
 
 ## Do I need to create a new account?
 
-✔ Yes, even if you previously had a CodaLab account, you need to [create a new account](https://www.codabench.org/accounts/signup) on Codabench. Sign up is quick and free. From there, as a competition participant, you are all set. The next questions concern competition organizers.
+✔ Yes, even if you previously had a CodaLab account, you need to [create a new account](https://www.codabench.org/accounts/signup) on Codabench. Sign up is quick and free. From there, as a competition participant, you are all set. 
+
+The next questions concern competition organizers.
 
 ## Can I upload my old competition bundles to Codabench?
 
@@ -40,7 +47,7 @@ _Go to “Dumps” organizer interface._
 
 _Click on “Create Dump” then “Download”. You’ll obtain a competition bundle that you’ll be able to re-upload on Codabench, following the instructions of the previous section._
 
-💡 Note that leaderboard results won’t be transferred. For that you’ll need to re-submit the submissions.
+💡 Note that leaderboard results won’t be transferred. For that, you’ll need to re-submit the submissions.
 
 ## How to create a competition from scratch on Codabench?
 
@@ -48,5 +55,5 @@ If you don’t have any previous competition, and want to learn how to create on
 
 ## Concluding remarks
 
-Codabench, the new version of the competition and benchmark platform CodaLab, was launched on August 2023 and is already receiving a great attention. For users accustomed to CodaLab, the transition to Codabench is quick and easy. Indeed, competition bundles are back-compatible, and all that is required is to create an account on Codabench. To go further, you can refer to [Codabench’s Wiki](https://github.com/codalab/codabench/wiki/).
+Codabench, the new version of the competition and benchmark platform CodaLab, was launched on August 2023 and is already receiving great attention. For users accustomed to CodaLab, the transition to Codabench is quick and easy. Indeed, competition bundles are back-compatible, and all that is required is to create an account on Codabench. To go further, you can refer to [Codabench’s Wiki](https://github.com/codalab/codabench/wiki/).
 
