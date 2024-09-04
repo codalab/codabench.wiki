@@ -16,7 +16,7 @@ The details tab covers all basic competition info, such as title, logo, descript
 - Title: The title of your competition.
 - Logo: The logo corresponding to your competition
 - Description: The description of your competition
-- Queue: If you've previously created a queue through queue management, you can assign your competition to use it here.
+- Queue: If you've previously created a queue through queue management, you can assign it to your competition here.
 
 
 ## Participation:
@@ -33,7 +33,7 @@ In the pages section, you can add any additional content you would like to displ
 
 ![image](https://user-images.githubusercontent.com/28552312/70936678-a8f17100-1ff7-11ea-8753-fb93dcb6fa7e.png)
 
-Clicking add page should present you a modal with the following layout:
+Clicking `Add page` should present you a modal with the following layout:
 ![image](https://user-images.githubusercontent.com/28552312/70936761-d76f4c00-1ff7-11ea-86e7-ffa0d8b48a08.png)
 
 - Title: The title of the page you are adding
@@ -44,19 +44,19 @@ The phases section allows you to define your phases and their attached tasks.
 
 ![image](https://user-images.githubusercontent.com/28552312/70937064-8ca20400-1ff8-11ea-8820-460c9cd88d5e.png)
 
-By clicking add phase, you should be presented with a modal for phase creation:
+By clicking `Add phase`, you should be presented with a modal for phase creation:
 ![image](https://user-images.githubusercontent.com/28552312/70937347-f91d0300-1ff8-11ea-850a-a1d92609ea40.png)
 
 - Name: The name of your phase
 - Start: The start day of your phase
 - End: The end day of your phase
-- Tasks: Here you can assign one or multiple task objects to your phase. Tasks are problems that the submission should be solving. For more information, see the explanation on competition structure here: If you don't have any tasks created yet, click the green button at the bottom of the new phase modal titled `Manage Tasks/Datasets`
-- Description: The description for your phase
+- Tasks: Here you can assign one or multiple task objects to your phase. Tasks are problems that the submission should be solving. For more information, see the explanation on competition structure [here](https://github.com/codalab/codabench/wiki/Competition-Bundle-Structure#what-is-a-competition): If you don't have any tasks created yet, click the green button at the bottom of the new phase modal titled `Manage Tasks/Datasets`
+- Description: The description of your phase
 
 *Advanced*
-- Execution Time Limit: The time limit for submission execution time measured in seconds (Currently the label says this is measured in MS but this seems to be false)
+- Execution Time Limit: The time limit for submission execution time measured in seconds (Currently the label says this is measured in MS, but this seems to be false)
 - Max submissions per day: The max submissions allowed for the phase. The time period is from midnight UTC to midnight the next day UTC.
-- Max submissions per person: The absolute max amount of submissions a participant can make to this phase.
+- Max submissions per person: The absolute max amount of submissions a participant can make on this phase.
 
 ## Leaderboards
 The leaderboards section allows you to define leaderboards which determine how submissions are scored.
@@ -74,14 +74,14 @@ Adding a column will add some fields for the values of the column:
 
 ![image](https://user-images.githubusercontent.com/28552312/70950466-7fdfd900-2015-11ea-8173-b81fee776adb.png)
 
-- Title (Unlabled top input): The title of your column
-- Primary Column: Whether this is the main column in the leaderboard (IE: Is the sum/average of other columns)
+- Title (Unlabeled top input): The title of your column
+- Primary Column: Whether this is the main column in the leaderboard (I.E: Is the sum/average of other columns)
 - Computation (None/Average): If average is selected, this column should not have a score submitted to it, and will be a computation of the average of all the other columns.
 - Sorting: Determine which way scores are sorted for this column.
 - Column Key: A unique key to refer to this column by.
 
 ## Collaborators
-Here you can add other Codalab to your competition as admins.
+Here you can add other users to your competition as administrators.
 
 ![image](https://user-images.githubusercontent.com/28552312/70950678-2af09280-2016-11ea-9c82-e21b821441c9.png)
 
