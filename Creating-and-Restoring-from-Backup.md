@@ -1,5 +1,5 @@
 # Overview
-Codalab has a custom command that uploads a database backup, and copies it to the storage you are using under `/backups`. Here's we'll see how to execute and automate that command, and how to restore from one of these backups in the event of a failure.
+Codabench has a custom command that uploads a database backup, and copies it to the storage you are using under `/backups`. We'll see how to execute and automate that command, and how to restore from one of these backups in the event of a failure.
 
 ## Creating Backups
 ### Create
@@ -12,7 +12,7 @@ docker exec codabench-db-1 bash -c "PGPASSWORD=$DB_PASSWORD pg_dump -Fc -U $DB_U
 ```
 
 ### Upload
-There's a custom command on codabench that we use to upload database backups to storage. It should be accessible from inside the Django container (`docker compose exec django bash`) with `python manage.py upload_backup <backup_path>`. It takes an argument `backup_path` which is the path relative to your backup folder, `codabench/backups` and storage bucket, `/backups`. For instance if I pass it as 2022/$DUMP_NAME.dump, the backup should look to the folder `codabench/backups/2022/$DUMP_NAME.dump` and upload to `/backups/2022/$DUMP_NAME.dump` in your storage bucket.
+There's a custom command on codabench that we use to upload database backups to storage. It should be accessible from inside the Django container (`docker compose exec django bash`) with `python manage.py upload_backup <backup_path>`. It takes an argument `backup_path` which is the path relative to your backup folder, `codabench/backups` and storage bucket, `/backups`. For instance if I pass it as 2022/$DUMP_NAME.dump, the backup should happen in `codabench/backups/2022/$DUMP_NAME.dump` and will be uploaded to `/backups/2022/$DUMP_NAME.dump` in your storage bucket.
 
 ## Scheduling Automatic Backups
 To schedule automatic backups, we're going to schedule a daily cronjob. To start, open the cron editor in a shell with `crontab -e`.
@@ -32,7 +32,7 @@ Once done, save and quit the crontab editor, and verify your changes held by lis
 Re-install Codabench according to the documentation here: [Codabench Installation](https://github.com/codalab/codabench/wiki/Codabench-Installation).
 
 Once Codabench is re-installed and working, we're ready to restore our database backup. Upload the database backup to the webserver. It should go under the `codabench` install folder in the `/backups` directory. For example your path might look like:
-`/Users/ubuntu/codabench/backups`
+`/home/users/ubuntu/codabench/backups`
 
 Once the backup is located in the `/backups` folder, you'll want to get into the postgres container (`docker compose exec db bash`). Make sure you know your `DB_NAME`, `DB_USERNAME`, and `DB_PASSWORD` variables from your .env.
 
@@ -43,7 +43,7 @@ container$ createdb $DB_NAME -U $DB_USERNAME
 container$ pg_restore -U $DB_USERNAME -d $DB_NAME -1 /app/backups/<filename>.dump
 ```
 
-Or, you can let `pg_restore` know to do that for you with a couple of flags/arguments:
+Or, you can let `pg_restore` do that for you with a couple of flags/arguments:
 ```
 pg_restore --verbose --clean --no-acl --no-owner -h $DB_HOST -U $DB_USERNAME -d $DB_NAME /app/backups/<filename>.dump
 ```
@@ -52,4 +52,4 @@ The arguments `--no-acl` & `--no-owner` may be useful if you're restoring as a n
 
 The ACL argument is for: ```Prevent dumping of access privileges (grant/revoke commands).```
 
-After running `pg_restore` successfully without errors, you should find everything has been restored to before the data loss.
+After running `pg_restore` successfully without errors, you should find everything has been restored.
