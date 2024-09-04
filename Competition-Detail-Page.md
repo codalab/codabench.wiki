@@ -4,7 +4,7 @@ The competition detail page is the main way to interact with competitions. This 
 <img width="1250" alt="codabench-overview-doc" src="https://github.com/codalab/codabench/assets/11784999/f6816bd8-af4e-4ab0-99b3-61a69d7e1278">
 
 1) Editor (organizer feature)
-1) Copy competition secret url (Document icon, secret url covered)
+1) Copy competition secret URL (Document icon, secret URL covered)
 1) Competition Detail Tab Navigation
    - Get Started
    - Phases
@@ -16,7 +16,7 @@ The competition detail page is the main way to interact with competitions. This 
 
 # Competition organizer features
 
-This features are only for competition organizers.
+These features are only for competition organizers.
 
 <img width="942" alt="codabench-doc-2" src="https://github.com/codalab/codabench/assets/11784999/49ca5f21-a10f-4453-a04e-4ac30bfa27b2">
 
@@ -30,7 +30,7 @@ This features are only for competition organizers.
 
 ### Submissions
 
-From here you can:
+From here, you can:
  - Delete submissions
  - Re-run submissions
  - Set a submissions score
@@ -53,7 +53,7 @@ You can also view the logs, and all output associated with a submission.
 
 ### Participants
 
-From here you should be able to:
+From here, you should be able to:
  - Email all participants
  - Approve/Deny participants
  - Revoke participants
@@ -79,14 +79,17 @@ Used to navigate between the different sections of the competition detail page.
 
 ### Get Started
 Contains all the organizer made pages, and some defaults.
+
 ![image](https://user-images.githubusercontent.com/28552312/71232172-b5025a80-22a5-11ea-8b9f-0a5a85499382.png)
 
 ### Phases
 Contains a diagram list with details on each phase in the order in which they're active.
+
 ![image](https://user-images.githubusercontent.com/28552312/71232052-3c030300-22a5-11ea-9718-76cd7f6d5a37.png)
 
 ### My Submissions
 This view contains a table with all your submissions, and allows you to upload new ones.
+
 ![image](https://user-images.githubusercontent.com/28552312/71232079-54731d80-22a5-11ea-9190-17dc7505535e.png)
 
 ### Results
