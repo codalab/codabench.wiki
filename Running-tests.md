@@ -1,7 +1,7 @@
 # Running tests
 
 ```
-# Non "end to end tests"
+# Without "end to end" tests
 $ docker compose exec django py.test -m "not e2e"
 
 # "End to end tests" (a shell script to launch a selenium docker container)
