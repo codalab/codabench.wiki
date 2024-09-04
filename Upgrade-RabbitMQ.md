@@ -7,7 +7,7 @@ For example:
 
 ![image](https://github.com/codalab/codalab-competitions/assets/7440668/72eb2b73-768d-4ee5-b42b-280ff2b63af3)
 
-## Do not submit any submission and waiting until all submissions processed
+## Do not submit any submission and wait until all submissions are processed
 
 ## Stop and remove RabbitMQ's container and data
 
@@ -16,7 +16,7 @@ docker compose stop rabbit && docker compose rm rabbit
 sudo rm -rvf var/rabbit/*
 ```
 
-## Switch to the lastest RabbitMQ version
+## Switch to the latest RabbitMQ version
 
 Add `WORKER_CONNECTION_TIMEOUT=<your timeout value>` into your `.env` file with your custom value. Then execute:
 
