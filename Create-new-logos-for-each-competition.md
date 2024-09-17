@@ -1,3 +1,5 @@
+## This intervention is needed when upgrading from a version equal or lower than [v1.4.1](https://github.com/codalab/codabench/releases/tag/v1.4.1)
+
 In order to create a "logo icon" for each existing competition
 
 1. Shell into django
