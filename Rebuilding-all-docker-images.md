@@ -1,3 +1,6 @@
+## This intervention is needed when upgrading from a version equal or lower than [v1.9.2](https://github.com/codalab/codabench/releases/tag/v1.9.2)
+
+
 Since we are now using Poetry, we need to rebuild all our docker images to include it.
 
 You can achieve this by running the following commands : 
