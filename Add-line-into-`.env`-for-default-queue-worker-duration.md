@@ -1,3 +1,4 @@
+## This intervention is needed when upgrading from a version equal or lower than [v1.7.0](https://github.com/codalab/codabench/releases/tag/v1.7.0)
 
 You will need to add the following line into your `.env` file
 ```
