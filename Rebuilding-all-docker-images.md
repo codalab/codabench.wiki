@@ -10,3 +10,5 @@ docker system prune -af
 docker compose up -d
 
 ```
+
+More information (and alternative commands) [here](https://github.com/codalab/codabench/pull/1416)
