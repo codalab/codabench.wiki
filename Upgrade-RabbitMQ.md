@@ -1,5 +1,4 @@
-This documentation is for upgrading RabbitMQ 3.6 to the latest version or Codabench v1.0 to v1.1.
-
+## This intervention is needed when upgrading from a version equal or lower than [v1.0.0](https://github.com/codalab/codabench/releases/tag/v1.0.0)
 ## Backup RabbitMQ settings
 Go to http://<instance_ip>:<rabbitmq_admin_port>/api/definitions and save the response (enter login and password as configured in `.env`)
 
