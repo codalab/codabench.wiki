@@ -1,0 +1,12 @@
+Since we are now using Poetry, we need to rebuild all our docker images to include it.
+
+You can achieve this by running the following commands : 
+
+:warning: *****If your machine has other images or containers that you want to keep, do not run `docker system prune -af`. Instead, manually delete all the images related to codabench***** :warning: 
+
+```
+docker compose down
+docker system prune -af
+docker compose up -d
+
+```
