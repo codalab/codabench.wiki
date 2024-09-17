@@ -1,3 +1,5 @@
+## This intervention is needed when upgrading from a version equal or lower than [v1.3.1](https://github.com/codalab/codabench/releases/tag/v1.3.1)
+
 To update your worker docker image, you can launch the following code in the terminal on the machine where your worker is located.
 
 ```
