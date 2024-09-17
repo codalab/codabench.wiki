@@ -63,7 +63,7 @@ You may also create inverted benchmarks in which the role of datasets and algori
  - [Automation](Automating-with-Selenium)
  - [Manual validation](manual-validation)
  - [Validation and deployment of pull requests](Validation-and-deployment-of-pull-requests)
- - [Upgrade Codabench](upgrade-codabench)
+ - [Upgrading Codabench](upgrade-codabench)
 
 ## 4. How you can contribute
 
