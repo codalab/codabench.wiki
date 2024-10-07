@@ -83,8 +83,8 @@ phases:
   - index: 0
     name: Development Phase
     description: Tune your models
-    start: 2019-12-12
-    end: 2020-02-01
+    start: 2019-12-12 13:30:00  # Time in UTC+0 and 24-hour format
+    end: 2020-02-01 00:00:00  # Time in UTC+0 and 24-hour format
     execution_time_limit: 1200
     starting_kit: starting_kit
     public_data: public_data
@@ -93,7 +93,7 @@ phases:
   - index: 1
     name: Final Phase
     description: Final testing of your models
-    start: 2020-02-02
+    start: 2020-02-02 00:00:00 # Time in UTC+0 and 24-hour format
     auto_migrate_to_this_phase: True
     tasks:
       - 1
