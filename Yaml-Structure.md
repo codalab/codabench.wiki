@@ -63,8 +63,8 @@ pages:
 ## Phases
 #### Required
 - **name:** Name of the phase
-- **start:** Datetime string for the start of the competition. ISO format strings are recommended. Date formats like `9/12/19` are acceptable, but will be evaluated as `mm/dd/yy`.
-- **end:** Datetime string for the end of the phase (optional for _last phase only._ If not supplied for the final phase, that phase continues indefinitely)
+- **start:** Datetime string for the start of the competition. ISO format strings are recommended. Use `YYYY-MM-DD HH:MM:SS` date-time format. (Example date-time: 2024-12-31 14:30:00)
+- **end:** Datetime string for the end of the phase (optional for _last phase only._ If not supplied for the final phase, that phase continues indefinitely). Use `YYYY-MM-DD HH:MM:SS` date-time format. (Example date-time: 2024-12-31 14:30:00)
 - **tasks:** An array of numbers pointing to the index of any defined tasks relevant to this phase (see tasks for more information)
 
 
