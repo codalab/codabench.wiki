@@ -32,9 +32,20 @@ You cannot change your username BUT you can change your display name which will 
 5. Click `Submit` button to save changes
 </details>
 
+### How to make a task public or use public tasks from other users?
+
+<details>
+<summary>Click here to see answer</summary>
+
+Follow the detailed instruction [here](https://github.com/codalab/codabench/wiki/Public-Tasks-and-Tasks-Sharing) to know how you can make your task public and use other public tasks in your competitions.
+</details>
+
 ### How to delete my account?
 
 Coming soon.
+
+
+***
 
 # Technical questions
 
