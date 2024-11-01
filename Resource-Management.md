@@ -38,7 +38,50 @@ For a general breakdown of the roles of different types of datasets, see this li
 ***
 
 ## Tasks
+In this tab, you can manage your tasks. You can create a new task, upload a task, edit a task and check task details.
 <img width="1164" alt="Screenshot 2024-11-01 at 11 50 25 AM" src="https://github.com/user-attachments/assets/fe61c496-4b40-4c6e-bda1-bfa579393987">
+
+
+### Create New Task
+To create a new task, you have to fill the form by entering task name and description
+<img width="901" alt="Screenshot 2024-11-01 at 12 18 19 PM" src="https://github.com/user-attachments/assets/7217bebc-0a9c-45f4-b0e6-2881c8e74a67">
+
+You also have to select datasets and programs from the already uploaded ones in the Datasets/Programs tab
+<img width="902" alt="Screenshot 2024-11-01 at 12 18 26 PM" src="https://github.com/user-attachments/assets/b99658f9-4819-49b2-a272-69503a4361ac">
+
+
+
+### Edit a Task
+You can change the task name and description 
+<img width="901" alt="Screenshot 2024-11-01 at 12 29 59 PM" src="https://github.com/user-attachments/assets/49fe8121-9cd5-4364-ac5f-f463396ea525">
+
+You can also change the datasets/programs used in the task
+<img width="900" alt="Screenshot 2024-11-01 at 12 30 04 PM" src="https://github.com/user-attachments/assets/b89268e3-bbdd-483c-a595-add9eb5fee7a">
+
+NOTE: Organizers should be careful when updating a task because some submissions may have used the task and updating the task will not allow you to rerun those submissions because the task they have used is now changed.
+
+
+
+### Upload a Task
+You can create a new task by uploading a task zip that has required files in the correct format.
+<img width="901" alt="Screenshot 2024-11-01 at 12 19 23 PM" src="https://github.com/user-attachments/assets/4d92df19-f70f-4ba4-a719-5ccb5577d682">
+
+Create a zip file that consists of a `task.yaml` file and zips of datasets/programs if required. You can use already existing datasets/prograsm by using their keys in the yaml, or upload new datasets/programs or use a mix of keys and files e.g. you choose to use already existing input data and reference data but use zip files for ingestion and scoring program. In the last case, codabench will create two programs and then use them in your task and will use existing datasets in the same task.
+
+Check the files below for examples of task upload zips.
+
+- [task_with_keys_only.zip](https://github.com/user-attachments/files/17597251/task_with_keys_only.zip)
+- [task_with_files_only.zip](https://github.com/user-attachments/files/17597252/task_with_files_only.zip)
+- [task_with_mix_of_keys_and_files.zip](https://github.com/user-attachments/files/17597265/task_with_mix_of_keys_and_files.zip)
+
+
+
+
+### Task Details
+In the task details, you can view all the task details e.g. title, description, task owner, created date, people with whom this task is shared, competitions where this task is used, the datasets/programs used in this task and option to download them, and option to make the task public/private.
+<img width="890" alt="Screenshot 2024-11-01 at 12 18 06 PM" src="https://github.com/user-attachments/assets/996bf4c7-bccf-44b3-b90d-7513f8d83c0f">
+
+
 
 ***
 
