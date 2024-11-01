@@ -86,69 +86,13 @@ In the task details, you can view all the task details e.g. title, description, 
 ***
 
 ## Competition Bundles
+In this tab, you can mange your competition bundles. These bundles are stored when you create your competitions using a zip. 
 <img width="1159" alt="Screenshot 2024-11-01 at 11 51 16 AM" src="https://github.com/user-attachments/assets/b6c7f500-f531-4b1c-9b08-86609c197126">
 
 ***
 
 ## Quota and Cleanup
+This section of the resource interface shows you the usage of your quota. A free quota of 15 GB is given to all the users and this can be increased by the platform administrators in special circumstances for selected users. You can also do some quick cleanup from here by deleting unused resources e.g. submissions, datasets and tasks etc.
 <img width="1149" alt="Screenshot 2024-11-01 at 11 51 32 AM" src="https://github.com/user-attachments/assets/e4bcf27a-6af1-4b1a-9802-1af259570619">
 
 
-
-
-Here is an overview of the interface:
-
-<img width="1180" alt="Capture d’écran 2023-09-03 à 18 32 36" src="https://github.com/codalab/codabench/assets/11784999/154638a9-63a1-4720-b3e3-bc6d7e122f30">
-
-Note that there are three tabs: "**submissions**", "**datasets and programs**" and "**tasks**".
-
-### Show Auto Created
-When checked, this checkbox enables displaying datasets that were made through processing competition bundles, and other methods besides using the site's form interfaces.
-
-### Show Public
-This will enable showing all objects marked as public.
-
-### Add Dataset/Program
-
-![image](https://user-images.githubusercontent.com/28552312/71230083-f93d2d00-229c-11ea-9533-d6b8f46fc505.png)
-
-Clicking the "Add Dataset/Program" button will bring up the above modal/form used to create (or edit) datasets. The following fields are available:
-- Name: The name for your dataset
-- Description: The description for your dataset
-- Type: The type of the dataset
-- File: A zip archive containing your dataset
-
-### Add Task
-
-![image](https://user-images.githubusercontent.com/28552312/71230169-651f9580-229d-11ea-84fa-a5d6afef6789.png)
-![image](https://user-images.githubusercontent.com/28552312/71230228-a7e16d80-229d-11ea-9da4-6c36e1b58fd5.png)
-
-Clicking the "Add Task" button will bring up the above modal/form used to create (or edit) datasets. The following fields are available under the first tab "Details":
-
-- Name: The name for your task
-- Description: The description for your task
-
-More fields are available under the dataset section:
-- Scoring Program: A text input field to search for a scoring program by name
-- Ingestion Program: A text input field to search for an ingestion program by name
-- Reference Data: A text input field to search for a reference data by name
-- Input Data: A text input field to search for an input data by name
-
-
-### Edit Task
-
-<img width="39" alt="Capture d’écran 2024-04-20 à 15 28 03" src="https://github.com/codalab/codabench/assets/11784999/f05c702c-14fb-4830-830a-475c50e457ef">
-
-If you wish to change the scoring program, ingestion program, input data, reference data or starting kit of a task, you can edit it.
-Use the edit button, select a previously uploaded program or data, and save the changes. The change will be reflected instantly on competitions/benchmarks using the task.
-
-
-### Delete Button
-
-<img width="41" alt="Capture d’écran 2024-04-20 à 15 27 57" src="https://github.com/codalab/codabench/assets/11784999/c038f058-26d6-4b68-9326-89fcf663596e">
-
-Used to delete a task or a dataset. There is a confirmation dialogue.
-
-### Pagination
-
-Used to move between different pages of the table. 
