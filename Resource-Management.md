@@ -6,11 +6,21 @@ This page is where you can manage your resources e.g. Submissions, Datasets, Pro
 You can access this interface by clicking on "**Resources**" in the main menu:
 <img width="1496" alt="Screenshot 2024-11-01 at 11 20 54 AM" src="https://github.com/user-attachments/assets/7013c755-824f-4c12-9c69-ef8ef03025eb">
 
-
-<img width="563" alt="Capture d’écran 2023-09-03 à 18 30 38" src="https://github.com/codalab/codabench/assets/11784999/4cc8e083-2111-434e-acc7-bfa9f0c78703">
-
-
 For a general breakdown of the roles of different types of datasets, see this link: [Competition Bundle Structure: Data types and their role](https://github.com/codalab/competitions-v2/wiki/Competition-Bundle-Structure#data-types-and-their-role).
+
+
+### Submissions 
+
+### Datasets/Programs
+
+### Tasks
+
+### Competition Bundles
+
+
+
+
+
 
 Here is an overview of the interface:
 
