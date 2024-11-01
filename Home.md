@@ -41,7 +41,7 @@ You may also create inverted benchmarks in which the role of datasets and algori
 
  - [Benchmark Management & List Page](https://github.com/codalab/competitions-v2/wiki/Competition-Management-&-List)
  - [Benchmark Detail Page](https://github.com/codalab/competitions-v2/wiki/Competition-Detail-Page) and organizer features (manage participants, submissions, dumps...)
- - [Task & Dataset Management](https://github.com/codalab/competitions-v2/wiki/Task-&-Dataset-Management) (Resources interface)
+ - [Resource Management: Submissions, Datasets/Programs, Tasks and Competition Bundles](https://github.com/codalab/codabench/wiki/Resource-Management) (Resources interface)
  - [Queue Management](https://github.com/codalab/competitions-v2/wiki/Queue-Management)
  - [Compute Worker Management & Setup](https://github.com/codalab/competitions-v2/wiki/Compute-Worker-Management---Setup)
  - [Server Status](https://github.com/codalab/codabench/wiki/Server-status-page) (monitor the submissions at the compute workers level)
