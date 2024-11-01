@@ -63,8 +63,9 @@ NOTE: Organizers should be careful when updating a task because some submissions
 
 
 ### Upload a Task
-You can create a new task by uploading a task zip that has required files in the correct format.
-<img width="901" alt="Screenshot 2024-11-01 at 12 19 23 PM" src="https://github.com/user-attachments/assets/4d92df19-f70f-4ba4-a719-5ccb5577d682">
+You can create a new task by uploading a task zip that has the required files in the correct format.
+<img width="903" alt="Screenshot 2024-11-01 at 12 49 00 PM" src="https://github.com/user-attachments/assets/1ffc7805-950e-46ad-adfe-bca8a4b85c70">
+
 
 Create a zip file that consists of a `task.yaml` file and zips of datasets/programs if required. You can use already existing datasets/prograsm by using their keys in the yaml, or upload new datasets/programs or use a mix of keys and files e.g. you choose to use already existing input data and reference data but use zip files for ingestion and scoring program. In the last case, codabench will create two programs and then use them in your task and will use existing datasets in the same task.
 
