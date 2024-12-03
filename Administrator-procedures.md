@@ -64,16 +64,19 @@ docker compose exec django ./manage.py shell_plus
 ```
 
 
-# See data we are going to purge
-```bash
-ls var
-```
-
 # Purge data
+
 ```bash
 sudo rm -r var/postgres/*
 sudo rm -r var/minio/*
 ```
+
+
+### See data we are going to purge
+```bash
+ls var
+```
+
 
 # Restart services and recreate database tables
 
