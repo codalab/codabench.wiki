@@ -20,3 +20,4 @@ You can find here various manual intervention needed depending on which version 
 - [Uncomment a line in your `.env` file](https://github.com/codalab/codabench/wiki/Uncomment-a-line-in-your-%60.env%60-file) (version < 1.8.0)
 - [Rebuilding all docker images](https://github.com/codalab/codabench/wiki/Rebuilding-all-docker-images) (version < 1.9.2)
 - [Move the last storage_inconsistency files from logs folder to var logs folder](https://github.com/codalab/codabench/wiki/Move-the-last-storage_inconsistency-files-from--logs-folder-to--var-logs--folder) (version < 1.12.0)
+- [Submissions and Participants Counts](https://github.com/codalab/codabench/wiki/Submissions-and-Participants-Counts) (version < 1.14.0)
