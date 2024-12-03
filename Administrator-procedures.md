@@ -50,6 +50,20 @@ docker compose exec django ./manage.py collectstatic --noinput
 # Begin in codabench root directory
 cd codabench
 
+
+### Feature competitions in home page
+
+There are two ways of setting a competition as featured:
+1. Use Django admin (see below) -> click the competition -> scroll down to is featured filed -> Check/Uncheck it
+2. Use competition ID in the django bash to feature or unfeature a competition
+```python
+docker compose exec django ./manage.py shell_plus
+>>> comp = Competition.objects.get(id=<ID>)  # replace <ID> with competition id
+>>> comp.is_featured = True  # set to False if you want to unfeature a competition
+>>> comp.save()
+```
+
+
 # See data we are going to purge
 ls var
 
