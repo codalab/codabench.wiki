@@ -49,7 +49,7 @@ docker compose exec django ./manage.py collectstatic --noinput
 ```bash
 # Begin in codabench root directory
 cd codabench
-
+```
 
 ### Feature competitions in home page
 
@@ -65,13 +65,19 @@ docker compose exec django ./manage.py shell_plus
 
 
 # See data we are going to purge
+```bash
 ls var
+```
 
 # Purge data
+```bash
 sudo rm -r var/postgres/*
 sudo rm -r var/minio/*
+```
 
 # Restart services and recreate database tables
+
+```bash
 docker compose down
 docker compose up -d
 docker compose exec django ./manage.py migrate
