@@ -10,7 +10,6 @@ You can achieve this by running the following commands :
 ```
 docker compose build && docker compose up -d
 docker system prune -a
-
 ```
 
 More information (and alternative commands) [here](https://github.com/codalab/codabench/pull/1416)
