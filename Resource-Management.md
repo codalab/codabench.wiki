@@ -75,7 +75,20 @@ Check the files below for examples of task upload zips.
 - [task_with_files_only.zip](https://github.com/user-attachments/files/17597252/task_with_files_only.zip)
 - [task_with_mix_of_keys_and_files.zip](https://github.com/user-attachments/files/17597265/task_with_mix_of_keys_and_files.zip)
 
-
+For reference, here is the `task.yaml` file that you can find inside the `task_with_mix_of_keys_and_files.zip` task:
+```yaml
+name: Iris Task
+description: Iris Task for Flower classification
+is_public: false
+scoring_program:
+  zip: iris-scoring-program.zip
+ingestion_program:
+  zip: iris-ingestion-program.zip
+input_data:
+  key: 6c3e6dde-d0fa-4c22-af66-030187dbfd4f
+reference_data:
+  key: c4179c3f-498c-486a-8ac5-1e194036a3ed
+```
 
 
 ### Task Details
