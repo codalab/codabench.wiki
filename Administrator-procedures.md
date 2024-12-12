@@ -174,6 +174,22 @@ eager_results = create_storage_analytics_snapshot.apply_async()
 - Once the task is over you should be able to see the results on the web page
 
 
+## Homepage counters
+
+There is also a daily background task counting users, competitions and submissions, in order to display it on the homepage.
+
+You can manually run it:
+
+```bash
+docker compose exec django ./manage.py shell_plus
+```
+
+```python
+from analytics.tasks import update_home_page_counters
+eager_results = update_home_page_counters.apply_async()
+```
+
+
 # User Quota management
 To increase a user quota:
 - Go to the Django admin page
