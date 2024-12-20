@@ -51,19 +51,6 @@ docker compose exec django ./manage.py collectstatic --noinput
 cd codabench
 ```
 
-### Feature competitions in home page
-
-There are two ways of setting a competition as featured:
-1. Use Django admin (see below) -> click the competition -> scroll down to is featured filed -> Check/Uncheck it
-2. Use competition ID in the django bash to feature or unfeature a competition
-```python
-docker compose exec django ./manage.py shell_plus
->>> comp = Competition.objects.get(id=<ID>)  # replace <ID> with competition id
->>> comp.is_featured = True  # set to False if you want to unfeature a competition
->>> comp.save()
-```
-
-
 # Purge data
 
 ```bash
@@ -86,6 +73,18 @@ docker compose up -d
 docker compose exec django ./manage.py migrate
 ```
 
+### Feature competitions in home page
+
+There are two ways of setting a competition as featured:
+1. Use Django admin (see below) -> click the competition -> scroll down to is featured filed -> Check/Uncheck it
+2. Use competition ID in the django bash to feature or unfeature a competition
+```python
+docker compose exec django ./manage.py shell_plus
+>>> comp = Competition.objects.get(id=<ID>)  # replace <ID> with competition id
+>>> comp.is_featured = True  # set to False if you want to unfeature a competition
+>>> comp.save()
+```
+
 # Shell Based Admin Features
 If you're running your own Codabench instance, there are different ways to interact with the application. Inside the `django` container (`docker compose exec django bash`) you can use `python manage.py help` to display all available commands and a brief description. By far the most useful are `createsuperuser` and `shell/shell_plus`. 
 
@@ -96,7 +95,7 @@ Once you log in an account with superuser privileges, you have access to the "Dj
 
 <img width="443" alt="Capture d’écran 2023-01-25 à 15 19 14" src="https://user-images.githubusercontent.com/11784999/214587579-53b8f79c-dc51-4323-b48d-360dd7b5774f.png">
 
-From this interface, you can manage user accounts and more.
+From this interface, you can change a user's quota, change their staff and superuser status, change the featured competitions displayed on the homepage, manage user accounts and more.
 
 ### Edit announcement and news
 
