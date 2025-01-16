@@ -22,3 +22,4 @@ You can find here various manual intervention needed depending on which version 
 - [Move the last storage_inconsistency files from logs folder to var logs folder](https://github.com/codalab/codabench/wiki/Move-the-last-storage_inconsistency-files-from--logs-folder-to--var-logs--folder) (version < 1.12.0)
 - [Submissions and Participants Counts](https://github.com/codalab/codabench/wiki/Submissions-and-Participants-Counts) (version < 1.14.0)
 - [Homepage counters](https://github.com/codalab/codabench/wiki/Homepage-Counters) (version < 1.15.0)
+- [User removal](https://github.com/codalab/codabench/wiki/User-removal) (version < 1.16.0)
