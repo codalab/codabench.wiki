@@ -199,19 +199,35 @@ To increase a user quota:
 
 
 # Codabench Statistics
-You can create a CSV file with competitions statistics by following the steps below:
+You can create two types of codabench statistics: 
+1. Overall platform statistics for a specified year
+2. Overall published competitions statistics
 
-- Start codabench 
+Follow the steps below to create the statistics
+
+### Start codabench 
 ```
 docker compose up -d
 ```
-- Bash into the django container and start a python console:
+### Bash into the django container and start a python console:
 ```sh
 docker compose exec django ./manage.py shell_plus
 ```
-- Import and call the function:
+
+### For overall platform statistics: import and call the function:
 ```python
 from competitions.statistics import create_codabench_statistics
-create_codabench_statistics()
+create_codabench_statistics(year=2024)
 ```
-Note: the csv file is named `codabench_metadata.csv` and is generated in `statistics` folder
+Note: 
+- if year is not specified, current year is used by default
+- a csv file named `codabench_statistics_2024.csv` is generated in `statistics folder` (for year=2024)
+
+### For overall published competitions statistics: import and call the function:
+```python
+from competitions.statistics import create_codabench_statistics_published_comps
+create_codabench_statistics_published_comps()
+```
+Note: 
+- a csv file named `codabench_statistics_published_comps.csv` is generated in `statistics folder`
+
