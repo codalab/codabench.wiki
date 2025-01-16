@@ -124,3 +124,9 @@ Example: https://github.com/codalab/codabench/pull/1166
 Same procedure as [2. Update the test server](#2-update-the-test-server), but on the production server.
 
 **Do not forget to access the platform and perform a final round of live testing after the deployment.**
+
+# TODO
+
+Add a note about:
+- Creating a release
+- Merging the github action PR to update the release tag
