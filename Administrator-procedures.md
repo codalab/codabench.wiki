@@ -214,7 +214,7 @@ docker compose up -d
 docker compose exec django ./manage.py shell_plus
 ```
 
-### For overall platform statistics: import and call the function:
+### For overall platform statistics
 ```python
 from competitions.statistics import create_codabench_statistics
 create_codabench_statistics(year=2024)
@@ -223,7 +223,7 @@ Note:
 - if year is not specified, current year is used by default
 - a csv file named `codabench_statistics_2024.csv` is generated in `statistics folder` (for year=2024)
 
-### For overall published competitions statistics: import and call the function:
+### For overall published competitions statistics
 ```python
 from competitions.statistics import create_codabench_statistics_published_comps
 create_codabench_statistics_published_comps()
