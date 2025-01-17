@@ -124,9 +124,28 @@ Example: https://github.com/codalab/codabench/pull/1166
 Same procedure as [2. Update the test server](#2-update-the-test-server), but on the production server.
 
 **Do not forget to access the platform and perform a final round of live testing after the deployment.**
+# 5. Creating a Release
+Once the develop branch has been merged into master, it is possible to use the Github interface to tag the commit of the merge and create a release containing all the changes as well as manual interventions if needed.
+
+For this, you will need to go to the [release page](https://github.com/codalab/codabench/releases) and click on `Draft a new release`
+![image](https://github.com/user-attachments/assets/88c04254-7333-4aea-8351-95ab83e02eaa)
+
+Afterwards, you click on `Choose a tag` and enter the tag you want to create (in this exemple, 1.17.0 which doesn't exist yet)
+![image](https://github.com/user-attachments/assets/bfeb57be-c926-4da2-bb0e-7ff00193872f)
+
+You can then choose the targeted branch to create the tag on (`master` in our case) and then click on `Generate release notes`
+Github will automatically generate releases based on the new commits compared to the last tag.
+
+![image](https://github.com/user-attachments/assets/29e74b35-7e47-4a6a-b85c-341f4bf9fa96)
+
+You can then change the text format however you like, as well as add things like Manual Intervention if there are any.
+
+When you are done, you publish the release.
+
+![image](https://github.com/user-attachments/assets/000c3096-13b4-4d25-a8e1-efcba0fb75fd)
+
 
 # TODO
 
 Add a note about:
-- Creating a release
 - Merging the github action PR to update the release tag
