@@ -8,12 +8,16 @@ You may also create inverted benchmarks in which the role of datasets and algori
 
 
 
-#### Table of contents
-1. [Participants](#1-participants)
-1. [Organizers](#2-organizers)
-1. [Developers and administrators](#3-developers-and-administrators)
-1. [How you can contribute](#4-how-you-can-contribute)
-1. [How to contact us](#5-how-to-contact-us)
+**Table of Contents**
+- [Documentation](#documentation)
+- [1. Participants](#1-participants)
+- [2. Organizers](#2-organizers)
+  - [Benchmark creation](#benchmark-creation)
+  - [Running a benchmark](#running-a-benchmark)
+- [3. Developers and administrators](#3-developers-and-administrators)
+    - [Codabench Platform Technical Information and Management](#codabench-platform-technical-information-and-management)
+- [4. How you can contribute](#4-how-you-can-contribute)
+- [5. How to contact us](#5-how-to-contact-us)
 
 ## 1. Participants
 

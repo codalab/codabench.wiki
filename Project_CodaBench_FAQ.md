@@ -1,3 +1,19 @@
+- [Frequently Asked Questions](#frequently-asked-questions)
+- [General questions](#general-questions)
+    - [What is Codabench for?](#what-is-codabench-for)
+    - [Can CodaLab competitions be privately hosted?](#can-codalab-competitions-be-privately-hosted)
+    - [How to change my username?](#how-to-change-my-username)
+    - [How to make a task public or use public tasks from other users?](#how-to-make-a-task-public-or-use-public-tasks-from-other-users)
+    - [How to delete my account?](#how-to-delete-my-account)
+- [Technical questions](#technical-questions)
+    - [Server Setup Issues](#server-setup-issues)
+    - [A library is missing in the docker environment. What do to?](#a-library-is-missing-in-the-docker-environment-what-do-to)
+      - [How does CodaLab user dockers?](#how-does-codalab-user-dockers)
+        - [For participants](#for-participants)
+        - [For organizers](#for-organizers)
+    - [Emails are not showing up in my inbox for registration](#emails-are-not-showing-up-in-my-inbox-for-registration)
+    - [Robots and automated submissions?](#robots-and-automated-submissions)
+
 # Frequently Asked Questions
 
 # General questions

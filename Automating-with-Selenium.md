@@ -1,3 +1,11 @@
+- [Automation](#automation)
+  - [What and Why](#what-and-why)
+  - [Virtualenv](#virtualenv)
+    - [Virtualenv](#virtualenv-1)
+    - [Pyenv](#pyenv)
+  - [Requirements](#requirements)
+  - [Automate competition creation](#automate-competition-creation)
+
 # Automation
 
 ## What and Why

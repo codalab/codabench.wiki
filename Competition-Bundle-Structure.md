@@ -1,3 +1,14 @@
+- [Overview](#overview)
+    - [What is a Competition?](#what-is-a-competition)
+  - [Example Competition Bundle Layout:](#example-competition-bundle-layout)
+  - [Example competition.yaml:](#example-competitionyaml)
+  - [Competition YAML](#competition-yaml)
+  - [Data Types And Their Role:](#data-types-and-their-role)
+    - [Reference Data:](#reference-data)
+    - [Scoring Program](#scoring-program)
+    - [Ingestion Program](#ingestion-program)
+    - [Input Data](#input-data)
+
 # Overview
 A competition bundle is simply a zip file containing the `competition.yaml` which defines different aspects and attributes of your competition such as the logo, the html/markdown pages documenting your competition, and the data associated with your competition.
 

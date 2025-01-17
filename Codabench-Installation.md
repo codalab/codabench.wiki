@@ -1,3 +1,22 @@
+- [Installation Guide](#installation-guide)
+  - [1. Pre-requisites](#1-pre-requisites)
+      - [Install Docker](#install-docker)
+      - [Install Docker-Compose](#install-docker-compose)
+  - [2. Clone Repository](#2-clone-repository)
+  - [3. Edit the settings (.env)](#3-edit-the-settings-env)
+      - [For MacOS](#for-macos)
+  - [4. Start the service](#4-start-the-service)
+  - [5. Run the following commands](#5-run-the-following-commands)
+- [Advanced Configuration](#advanced-configuration)
+  - [Testing](#testing)
+  - [SSL](#ssl)
+  - [Validate user account on local instance](#validate-user-account-on-local-instance)
+  - [Troubleshooting storage endpoint URL](#troubleshooting-storage-endpoint-url)
+  - [For Apple CPU (M1, M2 chips)](#for-apple-cpu-m1-m2-chips)
+  - [Storage](#storage)
+  - [Remote Compute Workers](#remote-compute-workers)
+  - [Troubleshooting](#troubleshooting)
+
 # Installation Guide
 
 Compared to Codalab, installing Codabench should be relatively easy since you no longer have to worry about special ways to set up SSL or storage. We include default solutions that should handle that for most basic uses.

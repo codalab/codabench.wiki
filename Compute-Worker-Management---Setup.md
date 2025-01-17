@@ -1,3 +1,19 @@
+- [Setup compute worker](#setup-compute-worker)
+  - [Overview](#overview)
+  - [Install Docker](#install-docker)
+  - [Pull Compute Worker Image](#pull-compute-worker-image)
+  - [Start CPU worker](#start-cpu-worker)
+  - [Start GPU worker](#start-gpu-worker)
+    - [NVIDIA toolkit (new method)](#nvidia-toolkit-new-method)
+    - [NVIDIA-docker Wrapper (old method)](#nvidia-docker-wrapper-old-method)
+  - [Check logs](#check-logs)
+  - [Cleaning up periodically](#cleaning-up-periodically)
+  - [Keep track of the worker](#keep-track-of-the-worker)
+  - [Optional: put data directly inside the compute worker](#optional-put-data-directly-inside-the-compute-worker)
+- [Building compute worker](#building-compute-worker)
+- [Worker management](#worker-management)
+- [Update docker image](#update-docker-image)
+
 # Setup compute worker
 
 ## Overview

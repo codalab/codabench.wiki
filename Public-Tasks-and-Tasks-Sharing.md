@@ -1,3 +1,9 @@
+- [Tasks](#tasks)
+- [Make a Task Public](#make-a-task-public)
+      - [Example of task details:](#example-of-task-details)
+- [Search Public Tasks](#search-public-tasks)
+- [Use Public Tasks in Competitions](#use-public-tasks-in-competitions)
+
 # Tasks
 
 Codabench tasks are a combination of datasets and programs:
@@ -10,10 +16,10 @@ A scoring program is required while others are optional in a task.
 
 In the [Codabench Resources Interface](https://www.codabench.org/tasks/) you can upload datasets and programs in the `Datasets & Programs` tab and then create a task in the `Tasks` tab.
 
-#### Example of uploaded datasets and programs:
+**Example of uploaded datasets and programs:**
 <img width="1161" alt="Screenshot 2024-10-23 at 4 50 12 PM" src="https://github.com/user-attachments/assets/198a75a1-cd72-436a-bf36-8e15fd35addc">
 
-#### Example of a task created using the above datasets and programs:
+**Example of a task created using the above datasets and programs:**
 <img width="1158" alt="Screenshot 2024-10-23 at 5 20 48 PM" src="https://github.com/user-attachments/assets/b0da8ed1-3d64-40e8-b471-f81ea14c8388">
 
 

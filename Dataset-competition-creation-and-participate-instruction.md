@@ -1,3 +1,11 @@
+- [Overview](#overview)
+- [Overall process](#overall-process)
+- [Differences from the code submission competition](#differences-from-the-code-submission-competition)
+  - [For the competition creator](#for-the-competition-creator)
+    - [1. Input data](#1-input-data)
+    - [2. Ingestion program](#2-ingestion-program)
+  - [For the competition participant](#for-the-competition-participant)
+
 # Overview
 This page focuses on how to create a dataset contest via bundle and make submission for dataset competition
 
@@ -19,7 +27,7 @@ The main difference is the definition of the bundle, which differs from the code
 
 - In the dataset submission, input data folder is filled with the sample code submission files(NB: the sample code submission file is the algorithm file to be submitted by the participants in the code submission.)
 
-## 2. Ingestion program
+### 2. Ingestion program
 ![](https://github.com/AuroraLauu/gitlecture/blob/master/6.jpg)
 ![](https://github.com/AuroraLauu/gitlecture/blob/master/2.jpg)
 - Unlike the code submission, we need to switch the position of the variables $input and $submission_program

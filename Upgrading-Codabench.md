@@ -3,8 +3,7 @@
 ```sh
 cd codabench
 git pull
-docker compose down
-docker compose up -d
+docker compose build && docker compose up -d
 docker compose exec django ./manage.py migrate
 docker compose exec django ./manage.py collectstatic --noinput
 ```

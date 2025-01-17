@@ -1,3 +1,8 @@
+- [Overview](#overview)
+- [Site Worker](#site-worker)
+- [Compute Worker](#compute-worker)
+- [Submission Container](#submission-container)
+
 # Overview
 When you make a submission to Codabench, the information and file are saved to the database. Afterwards, a Celery task gets sent to the compute worker (Default queue or a compute worker attached to a custom queue). From there the compute worker spins up another docker container with either the default docker image for submissions, or a custom one supplied by the organizer.
 

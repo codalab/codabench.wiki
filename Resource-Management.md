@@ -1,3 +1,14 @@
+- [Overview](#overview)
+- [Submissions](#submissions)
+- [Datasets/Programs](#datasetsprograms)
+- [Tasks](#tasks)
+  - [Create New Task](#create-new-task)
+  - [Edit a Task](#edit-a-task)
+  - [Upload a Task](#upload-a-task)
+  - [Task Details](#task-details)
+- [Competition Bundles](#competition-bundles)
+- [Quota and Cleanup](#quota-and-cleanup)
+
 # Overview
 
 This page is where you can manage your resources e.g. Submissions, Datasets, Programs, Tasks, and Competition Bundles. You can also view and manage your quota on this page.
@@ -9,7 +20,7 @@ You can access this interface by clicking on "**Resources**" in the main menu:
 
 ***
 
-## Submissions 
+# Submissions 
 In this tab, you can view all your submissions either uploaded in this interface or submitted to a competition.
 <img width="1145" alt="Screenshot 2024-11-01 at 11 49 38 AM" src="https://github.com/user-attachments/assets/3eb6336a-5f0c-4abc-abd2-a9c4280b0863">
 
@@ -18,7 +29,7 @@ By clicking the `Add Submission` button you can fill a form and attach a submiss
 
 ***
 
-## Datasets/Programs
+# Datasets/Programs
 In this tab,  you can view the datasets and programs that you have uploaded. You can also view auto-created and publicly available datasets/programs by checking the relevant checkboxes. 
 
 <img width="1161" alt="Screenshot 2024-11-01 at 11 49 52 AM" src="https://github.com/user-attachments/assets/548b326e-5e1b-4688-82c2-fed0a402af21">
@@ -37,12 +48,12 @@ For a general breakdown of the roles of different types of datasets, see this li
 
 ***
 
-## Tasks
+# Tasks
 In this tab, you can manage your tasks. You can create a new task, upload a task, edit a task and check task details.
 <img width="1164" alt="Screenshot 2024-11-01 at 11 50 25 AM" src="https://github.com/user-attachments/assets/fe61c496-4b40-4c6e-bda1-bfa579393987">
 
 
-### Create New Task
+## Create New Task
 To create a new task, you have to fill the form by entering task name and description
 <img width="901" alt="Screenshot 2024-11-01 at 12 18 19 PM" src="https://github.com/user-attachments/assets/7217bebc-0a9c-45f4-b0e6-2881c8e74a67">
 
@@ -51,7 +62,7 @@ You also have to select datasets and programs from the already uploaded ones in 
 
 
 
-### Edit a Task
+## Edit a Task
 You can change the task name and description 
 <img width="901" alt="Screenshot 2024-11-01 at 12 29 59 PM" src="https://github.com/user-attachments/assets/49fe8121-9cd5-4364-ac5f-f463396ea525">
 
@@ -62,7 +73,7 @@ NOTE: Organizers should be careful when updating a task because some submissions
 
 
 
-### Upload a Task
+## Upload a Task
 You can create a new task by uploading a task zip that has the required files in the correct format.
 <img width="903" alt="Screenshot 2024-11-01 at 12 49 00 PM" src="https://github.com/user-attachments/assets/1ffc7805-950e-46ad-adfe-bca8a4b85c70">
 
@@ -91,7 +102,7 @@ reference_data:
 ```
 
 
-### Task Details
+## Task Details
 In the task details, you can view all the task details e.g. title, description, task owner, created date, people with whom this task is shared, competitions where this task is used, the datasets/programs used in this task and option to download them, and option to make the task public/private.
 <img width="890" alt="Screenshot 2024-11-01 at 12 18 06 PM" src="https://github.com/user-attachments/assets/996bf4c7-bccf-44b3-b90d-7513f8d83c0f">
 
@@ -99,13 +110,13 @@ In the task details, you can view all the task details e.g. title, description, 
 
 ***
 
-## Competition Bundles
+# Competition Bundles
 In this tab, you can mange your competition bundles. These bundles are stored when you create your competitions using a zip. 
 <img width="1159" alt="Screenshot 2024-11-01 at 11 51 16 AM" src="https://github.com/user-attachments/assets/b6c7f500-f531-4b1c-9b08-86609c197126">
 
 ***
 
-## Quota and Cleanup
+# Quota and Cleanup
 This section of the resource interface shows you the usage of your quota. A free quota of 15 GB is given to all the users and this can be increased by the platform administrators in special circumstances for selected users. You can also do some quick cleanup from here by deleting unused resources e.g. submissions, datasets and tasks etc.
 <img width="1149" alt="Screenshot 2024-11-01 at 11 51 32 AM" src="https://github.com/user-attachments/assets/e4bcf27a-6af1-4b1a-9802-1af259570619">
 

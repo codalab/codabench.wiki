@@ -1,3 +1,14 @@
+- [Overview](#overview)
+- [Competition organizer features](#competition-organizer-features)
+    - [Submissions](#submissions)
+    - [Participants](#participants)
+    - [Copy competition secret URL](#copy-competition-secret-url)
+- [Competition Detail Tab Navigation](#competition-detail-tab-navigation)
+    - [Get Started](#get-started)
+    - [Phases](#phases)
+    - [My Submissions](#my-submissions)
+    - [Results](#results)
+
 # Overview
 The competition detail page is the main way to interact with competitions. This is where your participants (Or if you are a participant) will read the pages you uploaded, register, make submissions, and check results.
 

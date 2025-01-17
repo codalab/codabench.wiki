@@ -1,3 +1,9 @@
+- [Participating in a Benchmark](#participating-in-a-benchmark)
+  - [Signing up and updating your settings](#signing-up-and-updating-your-settings)
+  - [Registering for a Benchmark](#registering-for-a-benchmark)
+  - [Making a Submission](#making-a-submission)
+  - [Viewing Benchmark Results](#viewing-benchmark-results)
+
 # Participating in a Benchmark
 
 ## Signing up and updating your settings

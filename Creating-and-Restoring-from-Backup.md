@@ -1,3 +1,10 @@
+- [Overview](#overview)
+  - [Creating Backups](#creating-backups)
+    - [Create](#create)
+    - [Upload](#upload)
+  - [Scheduling Automatic Backups](#scheduling-automatic-backups)
+  - [Restoring From Backup](#restoring-from-backup)
+
 # Overview
 Codabench has a custom command that uploads a database backup, and copies it to the storage you are using under `/backups`. We'll see how to execute and automate that command, and how to restore from one of these backups in the event of a failure.
 

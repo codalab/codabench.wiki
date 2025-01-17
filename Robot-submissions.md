@@ -1,9 +1,28 @@
+- [Overview](#overview)
+- [Pre-requisite](#pre-requisite)
+- [Getting started](#getting-started)
+  - [Upload a bundle](#upload-a-bundle)
+  - [Set the competition to allow robot submissions](#set-the-competition-to-allow-robot-submissions)
+  - [Set yourself to Is bot](#set-yourself-to-is-bot)
+  - [Change CODALAB\_URL address](#change-codalab_url-address)
+  - [Choose the competition](#choose-the-competition)
+  - [Making submission](#making-submission)
+  - [View submission details](#view-submission-details)
+  - [Finally](#finally)
+- [Using the Scripts:](#using-the-scripts)
+  - [Setup:](#setup)
+  - [get\_competition\_details.py:](#get_competition_detailspy)
+  - [example\_submission.py:](#example_submissionpy)
+  - [get\_submission\_details.py](#get_submission_detailspy)
+  - [rerun\_submission.py](#rerun_submissionpy)
+      - [Running the script](#running-the-script)
+
 This script is designed to test the Robot Submissions feature. Robot users should be able to submit to bot-enabled competitions without being admitted as a participant.
 
-## Overview
+# Overview
 This article will explain how to make a robot submission on your local computer, and how to present the results on the Leaderboard.
 
-## Pre-requisite
+# Pre-requisite
 - python3
 - demo bundle: autowsl
 - Github download URL: https://github.com/codalab/competitions-v2/tree/codabench/sample_bundle/src/tests/functional/test_files/AutoWSL_sample
@@ -25,13 +44,13 @@ Brief description for demo bundle
  - `new_v18_dataset_sin_mul.zip`： This is a sample bundle of single-phase multi-task commit datasets.
 ![image](https://user-images.githubusercontent.com/50364579/102425665-b72dff00-4048-11eb-9b65-caa05e2f409d.png)
 
-## Getting started
+# Getting started
 
-### Upload a bundle
+## Upload a bundle
 Use the sample bundle provided above to upload the bundle and create a competition
 ![image](https://user-images.githubusercontent.com/50364579/102425747-e8a6ca80-4048-11eb-9d2d-09a59f63df09.png)
 
-### Set the competition to allow robot submissions
+## Set the competition to allow robot submissions
 On the created competition page, click the EDIT button
 
 ![image](https://user-images.githubusercontent.com/50364579/102425807-08d68980-4049-11eb-96ef-2220a7a70bda.png)
@@ -43,7 +62,7 @@ Then click on the Participation tab, then scroll down to the bottom and click on
 
 After the above steps are done, the Competition is allowed for making robot submission.
 
-### Set yourself to Is bot
+## Set yourself to Is bot
 [link](https://www.codabench.org/admin/)
 Go to the backend administration page, PROFILES tab bar below the user
 
@@ -52,13 +71,13 @@ Go to the backend administration page, PROFILES tab bar below the user
 
 Check the `is bot` box, click save. You can now proceed with your robot submissions.
 
-### Change CODALAB_URL address
+## Change CODALAB_URL address
 Change CODALAB_URL address in following scripts:`get_competition_details.py`, `example_submission.py`, `get_submission_details.py`
 CODALAB_URL = 'https://www.codabench.org/'
 
 > Find scripts at `docs/example_scripts`
 
-### Choose the competition
+## Choose the competition
 Run the following command on the command line: `python3 get_competition_details.py`
 What you're about to see is something like this
 ![image](https://user-images.githubusercontent.com/50364579/102426221-e5600e80-4049-11eb-95ed-3abf37ffd1d5.png)
@@ -75,7 +94,7 @@ You can select the phase ID you're interested in, then use it as the second argu
 `python3 get_competition_details.py 127 215`
 ![image](https://user-images.githubusercontent.com/50364579/102426338-1f311500-404a-11eb-9a85-42cfa7b4f34c.png)
 
-### Making submission
+## Making submission
 Inside the `example_submission.py` script, configure these options:
 ![image](https://user-images.githubusercontent.com/50364579/102426374-340da880-404a-11eb-8bf0-e62498560c38.png)
 
@@ -92,7 +111,7 @@ Then run the script.
 
 You can see that you have successfully submitted the submission bundle.
 
-### View submission details
+## View submission details
 Configure the` get_submission_details.py` options before running.
 ![image](https://user-images.githubusercontent.com/50364579/102426640-a9797900-404a-11eb-9d28-12fe9b6e9544.png)
 
@@ -112,7 +131,7 @@ Then run the script.
 `python3 get_submission_details.py 215 542`
 ![image](https://user-images.githubusercontent.com/50364579/102426762-e7769d00-404a-11eb-9f11-9df1039225a2.png)
 
-### Finally
+## Finally
 Finally, you can go to the competition page, add your submission, and add it to the Leaderboard!
 ![image](https://user-images.githubusercontent.com/50364579/102426802-007f4e00-404b-11eb-88c2-305bcb789a5c.png)
 

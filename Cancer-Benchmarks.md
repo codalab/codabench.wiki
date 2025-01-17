@@ -1,3 +1,17 @@
+- [Overview](#overview)
+- [Steps](#steps)
+  - [1. Decompressing the original bundle](#1-decompressing-the-original-bundle)
+  - [2. Decompressing ingestion\_program\_1.zip](#2-decompressing-ingestion_program_1zip)
+  - [3. Modify the sub\_ingestion.R file in the ingestion\_program\_1 folder.](#3-modify-the-sub_ingestionr-file-in-the-ingestion_program_1-folder)
+    - [4.Save the changes and re-zip the ingestion\_program\_1 folder.](#4save-the-changes-and-re-zip-the-ingestion_program_1-folder)
+    - [5. Recompress the modified original bundle.](#5-recompress-the-modified-original-bundle)
+    - [6. Creating competition with compressed bundles](#6-creating-competition-with-compressed-bundles)
+    - [7. Modify the default execution time](#7-modify-the-default-execution-time)
+- [Summary](#summary)
+  - [CODABENCH CANCER HETEROGENEITY DT#1 TRANSCRIPTOME PANCREAS](#codabench-cancer-heterogeneity-dt1-transcriptome-pancreas)
+  - [CODABENCH CANCER HETEROGENEITY DT#2 METHYLOME PANCREAS](#codabench-cancer-heterogeneity-dt2-methylome-pancreas)
+  - [CODABENCH CANCER HETEROGENEITY DT#3 IMMUNE CELL TYPES](#codabench-cancer-heterogeneity-dt3-immune-cell-types)
+
 # Overview
 This is our use case of cancer benchmarks.
 This document focuses on how to run the following three bundles in Codabench

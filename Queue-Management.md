@@ -1,3 +1,13 @@
+- [Overview](#overview)
+- [Show Public Queues](#show-public-queues)
+- [Create Queue](#create-queue)
+- [Action Buttons](#action-buttons)
+  - [Eye Icon](#eye-icon)
+  - [Document Icon](#document-icon)
+  - [Edit Icon](#edit-icon)
+  - [Trash Icon](#trash-icon)
+- [Compute workers setup](#compute-workers-setup)
+
 # Overview
 The queue management page lists all queues you have access to, and optionally all current public queues. 
 
@@ -18,10 +28,10 @@ You can also create new queues from this page. You can use the [server status pa
    - Trash Icon
 
 
-## Show Public Queues
+# Show Public Queues
 Enabling this checkbox will display public queues as well as queues you organized, or have been given access to. You will not be able to edit them, but you can view queue details and copy the broker URL.
 
-## Create Queue
+# Create Queue
 Clicking this button will bring up a modal with the queue form.
 
 ![image](https://user-images.githubusercontent.com/28552312/71212939-371f5e80-2267-11ea-9531-1efd4f55f229.png)
@@ -31,18 +41,18 @@ The following fields are present:
 - Make Public: If checked, this queue will be available for public use.
 - Collaborators: A multi-select field that you can search for users by username or email. These will be people who have access to your queue.
 
-## Action Buttons
+# Action Buttons
 
-### Eye Icon
+## Eye Icon
 Clicking this button will show you details about your queue such as the Broker URL and Vhost name. 
 
-### Document Icon
+## Document Icon
 The document icon is used to copy the broker URL to your clipboard with one-click.
 
-### Edit Icon
+## Edit Icon
 The edit icon brings up the queue modal/form for editing the current queue.
 
-### Trash Icon
+## Trash Icon
 The trash icon deletes the current queue. There will be a confirmation dialogue. Once this is done your queue is gone forever so be careful.
 
 --- 

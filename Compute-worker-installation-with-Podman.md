@@ -1,12 +1,10 @@
 Here is the specification for compute worker installation by using Podman. 
 
-## Table of Contents
-1. [Requirements for VM host](#1-requirements-for-vm-hosts)
-- For GPU compute worker VM
-
-2. [Compute worker installation](#2-compute-worker-installation)
-- For CPU container
-- For GPU container 
+- [1. Requirements for VM host](#1-requirements-for-vm-host)
+  - [For GPU compute worker VM](#for-gpu-compute-worker-vm)
+- [2. Compute worker installation](#2-compute-worker-installation)
+  - [For CPU container](#for-cpu-container)
+  - [For GPU container](#for-gpu-container)
 
 # 1. Requirements for VM host
 

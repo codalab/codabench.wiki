@@ -2,10 +2,22 @@
 
 The main steps are:
 
-1. [Local testing and validation of the changes](#1-local-testing-and-validation-of-the-changes)
-2. [Update the test server](#2-update-the-test-server)
-3. [Merge develop into master](#3-merge-develop-into-master)
-4. [Update the production server](#4-update-the-production-server)
+- [Validation and deployment of pull requests](#validation-and-deployment-of-pull-requests)
+- [1. Local testing and validation of the changes](#1-local-testing-and-validation-of-the-changes)
+    - [Setup](#setup)
+    - [Testing](#testing)
+    - [Merging](#merging)
+- [2. Update the test server](#2-update-the-test-server)
+    - [Log into the server](#log-into-the-server)
+    - [Pull the last change](#pull-the-last-change)
+    - [Restart Django](#restart-django)
+    - [Database migration](#database-migration)
+    - [Collect static files](#collect-static-files)
+    - [Final testing](#final-testing)
+- [3. Merge develop into master](#3-merge-develop-into-master)
+- [4. Update the production server](#4-update-the-production-server)
+- [5. Creating a Release](#5-creating-a-release)
+- [TODO](#todo)
 
 
 

@@ -1,3 +1,10 @@
+- [Writing scores](#writing-scores)
+- [Computation](#computation)
+- [Primary columns](#primary-columns)
+- [Submission rules](#submission-rules)
+- [Hidden Leaderboard](#hidden-leaderboard)
+- [Downloading Leaderboard Data](#downloading-leaderboard-data)
+
 For specific information on leaderboard and column fields, see the explanations in the [YAML structure](https://github.com/codalab/competitions-v2/wiki/Yaml-Structure#leaderboards).
 
 ## Writing scores

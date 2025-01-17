@@ -1,3 +1,10 @@
+- [Running tests](#running-tests)
+      - [CircleCI](#circleci)
+  - [Example competitions](#example-competitions)
+    - [v2 test data](#v2-test-data)
+    - [v1.5 legacy test data](#v15-legacy-test-data)
+    - [Other Codalab Competition examples](#other-codalab-competition-examples)
+
 # Running tests
 
 ```

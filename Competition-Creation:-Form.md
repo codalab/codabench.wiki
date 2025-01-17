@@ -1,4 +1,4 @@
-# Overview:
+# Overview
 Competitions can now be created through a wizard/form. This page will cover each different tab of the competition form correlating to a section, and the fields for each section.
 
 - [Details](https://github.com/codalab/competitions-v2/wiki/Competition-Creation:-Form#details)
@@ -8,7 +8,7 @@ Competitions can now be created through a wizard/form. This page will cover each
 - [Leaderboards](https://github.com/codalab/competitions-v2/wiki/Competition-Creation:-Form#leaderboards)
 - [Collaborators](https://github.com/codalab/competitions-v2/wiki/Competition-Creation:-Form#collaborators)
 
-## Details:
+## Details
 The details tab covers all basic competition info, such as title, logo, description, and the queue used.
 
 ![image](https://user-images.githubusercontent.com/28552312/70936146-962a6c80-1ff6-11ea-9725-815d8bf04870.png)
@@ -19,7 +19,7 @@ The details tab covers all basic competition info, such as title, logo, descript
 - Queue: If you've previously created a queue through queue management, you can assign it to your competition here.
 
 
-## Participation:
+## Participation
 The participation tab covers your terms and conditions for the competition, and settings for auto-approval of participants.
 
 ![image](https://user-images.githubusercontent.com/28552312/70936536-57e17d00-1ff7-11ea-893b-c056fa225223.png)
@@ -28,7 +28,7 @@ The participation tab covers your terms and conditions for the competition, and 
 - Auto Approve Registration: If checked, the organizer is not required to approve new participants.
 
 
-## Pages:
+## Pages
 In the pages section, you can add any additional content you would like to display to competition participants as `pages`. (Tabs on the competition detail page).
 
 ![image](https://user-images.githubusercontent.com/28552312/70936678-a8f17100-1ff7-11ea-8753-fb93dcb6fa7e.png)
@@ -39,7 +39,7 @@ Clicking `Add page` should present you a modal with the following layout:
 - Title: The title of the page you are adding
 - Content: The content of your page formatted as Markdown.
 
-## Phases:
+## Phases
 The phases section allows you to define your phases and their attached tasks.
 
 ![image](https://user-images.githubusercontent.com/28552312/70937064-8ca20400-1ff8-11ea-8820-460c9cd88d5e.png)
