@@ -248,7 +248,7 @@ create_codabench_statistics(year=2024)
 ```
 Note: 
 - if year is not specified, current year is used by default
-- a csv file named `codabench_statistics_2024.csv` is generated in `statistics folder` (for year=2024)
+- a csv file named `codabench_statistics_2024.csv` is generated in `statistics` folder (for year=2024)
 
 ### For overall published competitions statistics
 ```python
