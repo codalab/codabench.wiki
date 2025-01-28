@@ -31,18 +31,24 @@ We’d like to thank the whole community for these exceptional scientific contri
 
 ## 🎉 Introducing Codabench
 [Codabench](https://codabench.org/), the modernized version of [CodaLab](https://codalab.lisn.fr/), was released in summer 2023, and [presented at JCAD days](https://www.canal-u.tv/chaines/jcad/codalab-competitions-and-codabench-open-source-platforms-to-organize-scientific) in November 2024! Codabench platform software is now concentrating all development effort of the community. In addition to CodaLab features, it offers improved performance, live logs, more transparency, data-centric benchmarks and more!
+
 We warmly encourage you to use [codabench.org](https://codabench.org/) for all your new competitions and benchmarks. Note that CodaLab bundles are compatible with Codabench, easing the transition, as explained in the following blog post: [https://adrienpavao.medium.com/how-to-transition-from-codalab-to-codabench-86b92fe14ad4](https://adrienpavao.medium.com/how-to-transition-from-codalab-to-codabench-86b92fe14ad4)
+
 CodaLab and Codabench are hosted on servers located at [Paris-Saclay university](https://www.universite-paris-saclay.fr/), maintained by [LISN lab](http://lisn.upsaclay.fr/).
-➡ What about the future?
-We always develop new features to serve the state-of-the art of Machine Learning science. We plan to invest effort in handling medical data, improving federated learning use-cases, and allowing human-in-the loop feedback for better AI experience.
-The platform interface will also be improved for better visibility and facilitated re-use of datasets, tasks or solutions generated through it.
+
+## ➡ What about the future?
+We always develop new features to serve the state-of-the art of Machine Learning science. We plan to invest effort in **handling medical data**, improving **federated learning** use-cases, and allowing **human-in-the loop** feedback for better AI experience.
+
+The **platform interface will also be improved** for better visibility and facilitated re-use of datasets, tasks or solutions generated through it.
+
 Keep in touch and give us feedback on your experience on Codabench !
 
 ## 🗣️ Community
 Reminder on our communication tools:
-Join our [google forum](https://groups.google.com/g/codalab-competitions) to emphasize your competitions and events
-Contact us for any question: info@codalab.org
-Write an issue on [github](https://github.com/codalab/codabench) about interesting suggestions
+- Join our [google forum](https://groups.google.com/g/codalab-competitions) to emphasize your competitions and events
+- Contact us for any question: info@codalab.org
+- Write an issue on [github](https://github.com/codalab/codabench) about interesting suggestions
+
 Please cite one of these papers when working with our platforms:
 
 ```
