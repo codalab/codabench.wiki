@@ -3,7 +3,7 @@
 
 Welcome to the first edition of CodaLab’s newsletter! This year has been full of novelty, success, and scientific progress. The platform is breaking records of participation and number of organized competitions, and [Codabench](https://codabench.org/), the new version of [CodaLab](https://codalab.lisn.fr/), had a very promising launch. Let’s dive into more details.
 
-## 📈 Unprecedented engagement
+# 📈 Unprecedented engagement
 In October, Codabench has registered its **10,000th user**! From about 100 daily submissions in January, it is now **more than 500 daily submissions** that are handled on the servers. In 2024, more than 20,000 new users have registered on CodaLab, whereas more than 12,000 on Codabench.
 
 **249 public competitions** have been created on CodaLab, whereas **193 on Codabench: +15%** of total competitions of both platforms compared to 2023. CodaLab continues to handle a large number of submissions, as many past competitions remain active even after they have officially ended: **240,000 submissions on CodaLab** whereas **83,000 on Codabench**.
@@ -13,7 +13,7 @@ Contributors community is very active with **143 pull requests** this year. Sinc
 ![pie-chart](https://github.com/user-attachments/assets/82fffa42-7cc4-4599-9954-b4ccfa380610)
 
 
-## 🏆 Spotlight on competitions
+# 🏆 Spotlight on competitions
 The most popular competition this year, featuring **520 participants**, was the SemEval task [Bridging the Gap in Text-Based Emotion Detection](https://www.codabench.org/competitions/3863). The task of this competition focused on identifying the emotion that most people would associate with a speaker based on a given sentence or short text snippet.
 
 The competition with the highest reward, a **prize pool of 00,000**, was the [Global Artificial Intelligence Championships](https://www.codabench.org/competitions/2325/), track Maths 2024, a pioneering contest that aimed to advance the development of artificial intelligence tools for solving advanced mathematical problems across multiple levels of difficulty ([full report here](https://www.agiodyssey.org/pdf/GAIC_2024_Report.pdf)).
@@ -29,21 +29,21 @@ Last but not least, Codabench featured several competitions in the fields of med
 
 We’d like to thank the whole community for these exceptional scientific contributions. You can explore more challenges in the [public listing](https://www.codabench.org/competitions/public/?page=1).
 
-## 🎉 Introducing Codabench
+# 🎉 Introducing Codabench
 [Codabench](https://codabench.org/), the modernized version of [CodaLab](https://codalab.lisn.fr/), was released in summer 2023, and [presented at JCAD days](https://www.canal-u.tv/chaines/jcad/codalab-competitions-and-codabench-open-source-platforms-to-organize-scientific) in November 2024! Codabench platform software is now concentrating all development effort of the community. In addition to CodaLab features, it offers improved performance, live logs, more transparency, data-centric benchmarks and more!
 
 We warmly encourage you to use [codabench.org](https://codabench.org/) for all your new competitions and benchmarks. Note that CodaLab bundles are compatible with Codabench, easing the transition, as explained in the following blog post: [https://adrienpavao.medium.com/how-to-transition-from-codalab-to-codabench-86b92fe14ad4](https://adrienpavao.medium.com/how-to-transition-from-codalab-to-codabench-86b92fe14ad4)
 
 CodaLab and Codabench are hosted on servers located at [Paris-Saclay university](https://www.universite-paris-saclay.fr/), maintained by [LISN lab](http://lisn.upsaclay.fr/).
 
-## ➡ What about the future?
+# ➡ What about the future?
 We always develop new features to serve the state-of-the art of Machine Learning science. We plan to invest effort in **handling medical data**, improving **federated learning** use-cases, and allowing **human-in-the loop** feedback for better AI experience.
 
 The **platform interface will also be improved** for better visibility and facilitated re-use of datasets, tasks or solutions generated through it.
 
 Keep in touch and give us feedback on your experience on Codabench !
 
-## 🗣️ Community
+# 🗣️ Community
 Reminder on our communication tools:
 - Join our [google forum](https://groups.google.com/g/codalab-competitions) to emphasize your competitions and events
 - Contact us for any question: info@codalab.org
@@ -80,5 +80,5 @@ Please cite one of these papers when working with our platforms:
 }
 ```
 
-## ✉️ Last words
+# ✉️ Last words
 Thank you for reading the first edition of our newsletter. We look forward to sharing more exciting updates, competitions, and breakthroughs with you soon. Until then, keep exploring, keep competing, and stay inspired!
