@@ -1,4 +1,4 @@
-# CodaLab in 2024: 
+# CodaLab in 2024 
 ### A Year of Breakthroughs and New Horizons with Codabench
 
 Welcome to the first edition of CodaLab’s newsletter! This year has been full of novelty, success, and scientific progress. The platform is breaking records of participation and number of organized competitions, and [Codabench](https://codabench.org/), the new version of [CodaLab](https://codalab.lisn.fr/), had a very promising launch. Let’s dive into more details.
