@@ -3,6 +3,9 @@
 
 Welcome to the first edition of CodaLab’s newsletter! This year has been full of novelty, success, and scientific progress. The platform is breaking records of participation and number of organized competitions, and [Codabench](https://codabench.org/), the new version of [CodaLab](https://codalab.lisn.fr/), had a very promising launch. Let’s dive into more details.
 
+![image_2025_01_30T15_23_35_261Z](https://github.com/user-attachments/assets/991c18dc-3baa-4d69-b157-6a5561e6798d)
+
+
 # 📈 Unprecedented engagement
 In October, Codabench has registered its **10,000th user**! From about 100 daily submissions in January, it is now **more than 500 daily submissions** that are handled on the servers. In 2024, more than 20,000 new users have registered on CodaLab, whereas more than 12,000 on Codabench.
 
@@ -84,19 +87,7 @@ Please cite one of these papers when working with our platforms:
 # ✉️ Last words
 Thank you for reading the first edition of our newsletter. We look forward to sharing more exciting updates, competitions, and breakthroughs with you soon. Until then, keep exploring, keep competing, and stay inspired!
 
-<img src="https://github.com/user-attachments/assets/37658b14-8c38-483a-a84c-757ab4b6a0e8" alt="chalearn" height="40" />
-<img src="https://github.com/user-attachments/assets/e23cfdc0-280a-414a-ac50-444264489dd1" alt="paris-saclay" height="40" />
-<img src="https://github.com/user-attachments/assets/8e60dd53-7c2c-4e33-9ca2-de001b13d165" alt="idf" height="40" />
-<img src="https://github.com/user-attachments/assets/654f4853-8887-4f83-9b28-280264ba76a4" alt="inria" height="40" />
-<img src="https://github.com/user-attachments/assets/1e807630-d1eb-4e24-bb16-9005deb665e8" alt="lisn" height="40" />
-<img src="https://github.com/user-attachments/assets/6d9188ac-999f-408e-adf6-55a4a10a258d" alt="cnrs" height="40" />
-<img src="https://github.com/user-attachments/assets/13482fdd-0e36-4646-af10-0b3182a75d11" alt="microsoft" height="40" />
-<img src="https://github.com/user-attachments/assets/41532537-93d1-427b-b8d3-9be1d6604b82" alt="stanford" height="40" />
-<img src="https://github.com/user-attachments/assets/35bc1010-b7eb-40cb-87ea-8e2af683ae42" alt="eit_health" height="40" />
-<img src="https://github.com/user-attachments/assets/de4fe052-e908-4847-91fd-f0930134de49" alt="google" height="40" />
-<img src="https://github.com/user-attachments/assets/16515a16-6da0-448e-ad7a-bc1343276f7c" alt="4paradigm" height="40" />
-<img src="https://github.com/user-attachments/assets/fa6eb050-8b24-4afa-a599-d207356514f4" alt="anr" height="40" />
-<img src="https://github.com/user-attachments/assets/2e3d4fe3-c065-4a2a-8db6-b18eb8b28b74" alt="anr2" height="40" />
-<img src="https://github.com/user-attachments/assets/42ca4973-12b7-43d0-b023-2c52f0917010" alt="barcelona" height="40" />
+<img width="635" alt="Screenshot 2025-01-30 at 7 44 02 PM" src="https://github.com/user-attachments/assets/96bbc3a0-cb9b-479a-85c8-ba795c59d6f4" />
+
 
 
