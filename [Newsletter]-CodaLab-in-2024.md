@@ -10,13 +10,14 @@ In October, Codabench has registered its **10,000th user**! From about 100 daily
 
 Contributors community is very active with **143 pull requests** this year. Since the platform is still relatively new, the primary focus has been on bug fixes, security and performance enhancements, and administrative features, accounting for approximately two-thirds of the pull requests. Nevertheless, we are keen on improving the experience for both participants and organizers. We have set a versioning and a release-notes follow-up to give more visibility to the platform evolution and maturity.
 
-![pie-chart](https://github.com/user-attachments/assets/82fffa42-7cc4-4599-9954-b4ccfa380610)
+![pie-chart](https://github.com/user-attachments/assets/2b41574f-9597-47c0-b492-cf427eba7eff)
+
 
 
 # 🏆 Spotlight on competitions
 The most popular competition this year, featuring **520 participants**, was the SemEval task [Bridging the Gap in Text-Based Emotion Detection](https://www.codabench.org/competitions/3863). The task of this competition focused on identifying the emotion that most people would associate with a speaker based on a given sentence or short text snippet.
 
-The competition with the highest reward, a **prize pool of 00,000**, was the [Global Artificial Intelligence Championships](https://www.codabench.org/competitions/2325/), track Maths 2024, a pioneering contest that aimed to advance the development of artificial intelligence tools for solving advanced mathematical problems across multiple levels of difficulty ([full report here](https://www.agiodyssey.org/pdf/GAIC_2024_Report.pdf)).
+The competition with the highest reward, a **prize pool of $100,000**, was the [Global Artificial Intelligence Championships](https://www.codabench.org/competitions/2325/), track Maths 2024, a pioneering contest that aimed to advance the development of artificial intelligence tools for solving advanced mathematical problems across multiple levels of difficulty ([full report here](https://www.agiodyssey.org/pdf/GAIC_2024_Report.pdf)).
 
 Codabench featured interesting **NeurIPS 2024 challenges**:
 - The [LLM Privacy Challenge](https://llm-pc.github.io/), where participants were divided into two teams: [Red Team](https://www.codabench.org/competitions/3283/) and [Blue Team](https://www.codabench.org/competitions/3288/), each one aiming at developing attack and defense approaches for data privacy in LLMs.
@@ -86,18 +87,16 @@ Thank you for reading the first edition of our newsletter. We look forward to sh
 <img src="https://github.com/user-attachments/assets/37658b14-8c38-483a-a84c-757ab4b6a0e8" alt="chalearn" width="150" />
 <img src="https://github.com/user-attachments/assets/e23cfdc0-280a-414a-ac50-444264489dd1" alt="paris-saclay" width="150" />
 <img src="https://github.com/user-attachments/assets/8e60dd53-7c2c-4e33-9ca2-de001b13d165" alt="idf" width="150" />
-<img src="https://exemple.com/logo.png" alt="Logo" width="150" />
+<img src="https://github.com/user-attachments/assets/654f4853-8887-4f83-9b28-280264ba76a4" alt="inria" width="150" />
+<img src="https://github.com/user-attachments/assets/1e807630-d1eb-4e24-bb16-9005deb665e8" alt="lisn" width="150" />
+<img src="https://github.com/user-attachments/assets/6d9188ac-999f-408e-adf6-55a4a10a258d" alt="cnrs" width="150" />
+<img src="https://github.com/user-attachments/assets/13482fdd-0e36-4646-af10-0b3182a75d11" alt="microsoft" width="150" />
+<img src="https://github.com/user-attachments/assets/41532537-93d1-427b-b8d3-9be1d6604b82" alt="stanford" width="150" />
+<img src="https://github.com/user-attachments/assets/35bc1010-b7eb-40cb-87ea-8e2af683ae42" alt="eit_health" width="150" />
+<img src="https://github.com/user-attachments/assets/de4fe052-e908-4847-91fd-f0930134de49" alt="google" width="150" />
+<img src="https://github.com/user-attachments/assets/16515a16-6da0-448e-ad7a-bc1343276f7c" alt="4paradigm" width="150" />
+<img src="https://github.com/user-attachments/assets/fa6eb050-8b24-4afa-a599-d207356514f4" alt="anr" width="150" />
+<img src="https://github.com/user-attachments/assets/2e3d4fe3-c065-4a2a-8db6-b18eb8b28b74" alt="anr2" width="150" />
+<img src="https://github.com/user-attachments/assets/42ca4973-12b7-43d0-b023-2c52f0917010" alt="barcelona" width="150" />
 
-
-![inria](https://github.com/user-attachments/assets/654f4853-8887-4f83-9b28-280264ba76a4)
-![lisn](https://github.com/user-attachments/assets/1e807630-d1eb-4e24-bb16-9005deb665e8)
-![cnrs](https://github.com/user-attachments/assets/6d9188ac-999f-408e-adf6-55a4a10a258d)
-![microsoft](https://github.com/user-attachments/assets/13482fdd-0e36-4646-af10-0b3182a75d11)
-![stanford](https://github.com/user-attachments/assets/41532537-93d1-427b-b8d3-9be1d6604b82)
-![eit_health](https://github.com/user-attachments/assets/35bc1010-b7eb-40cb-87ea-8e2af683ae42)
-![google](https://github.com/user-attachments/assets/de4fe052-e908-4847-91fd-f0930134de49)
-![4paradigm](https://github.com/user-attachments/assets/16515a16-6da0-448e-ad7a-bc1343276f7c)
-![anr](https://github.com/user-attachments/assets/fa6eb050-8b24-4afa-a599-d207356514f4)
-![anr2](https://github.com/user-attachments/assets/2e3d4fe3-c065-4a2a-8db6-b18eb8b28b74)
-![barcelona](https://github.com/user-attachments/assets/42ca4973-12b7-43d0-b023-2c52f0917010)
 
