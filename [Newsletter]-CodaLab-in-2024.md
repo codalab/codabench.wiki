@@ -82,3 +82,22 @@ Please cite one of these papers when working with our platforms:
 
 # ✉️ Last words
 Thank you for reading the first edition of our newsletter. We look forward to sharing more exciting updates, competitions, and breakthroughs with you soon. Until then, keep exploring, keep competing, and stay inspired!
+
+<img src="https://github.com/user-attachments/assets/37658b14-8c38-483a-a84c-757ab4b6a0e8" alt="chalearn" width="150" />
+<img src="https://github.com/user-attachments/assets/e23cfdc0-280a-414a-ac50-444264489dd1" alt="paris-saclay" width="150" />
+<img src="https://github.com/user-attachments/assets/8e60dd53-7c2c-4e33-9ca2-de001b13d165" alt="idf" width="150" />
+<img src="https://exemple.com/logo.png" alt="Logo" width="150" />
+
+
+![inria](https://github.com/user-attachments/assets/654f4853-8887-4f83-9b28-280264ba76a4)
+![lisn](https://github.com/user-attachments/assets/1e807630-d1eb-4e24-bb16-9005deb665e8)
+![cnrs](https://github.com/user-attachments/assets/6d9188ac-999f-408e-adf6-55a4a10a258d)
+![microsoft](https://github.com/user-attachments/assets/13482fdd-0e36-4646-af10-0b3182a75d11)
+![stanford](https://github.com/user-attachments/assets/41532537-93d1-427b-b8d3-9be1d6604b82)
+![eit_health](https://github.com/user-attachments/assets/35bc1010-b7eb-40cb-87ea-8e2af683ae42)
+![google](https://github.com/user-attachments/assets/de4fe052-e908-4847-91fd-f0930134de49)
+![4paradigm](https://github.com/user-attachments/assets/16515a16-6da0-448e-ad7a-bc1343276f7c)
+![anr](https://github.com/user-attachments/assets/fa6eb050-8b24-4afa-a599-d207356514f4)
+![anr2](https://github.com/user-attachments/assets/2e3d4fe3-c065-4a2a-8db6-b18eb8b28b74)
+![barcelona](https://github.com/user-attachments/assets/42ca4973-12b7-43d0-b023-2c52f0917010)
+
