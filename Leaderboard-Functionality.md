@@ -37,11 +37,11 @@ leaderboard:
         index: 3
         sorting: asc
 ```
-would produce, via the scoring program, the following `scores.json` file
+would require, via the scoring program, the following `scores.json` file
 ```json
 {"accuracy_1": 0.5, "accuracy_2": 0.75, "duration": 123.45}
 ```
-This is the end result:
+This is the end result shown on the leaderboard:
 ```
 | Accuracy Score 1 | Accuracy Score 2 | Max Accuracy | Duration |
 |:----------------:|:----------------:|:------------:|:--------:|
