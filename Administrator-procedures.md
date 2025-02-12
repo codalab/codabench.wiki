@@ -1,6 +1,5 @@
 - [Administrator procedures](#administrator-procedures)
     - [Give superuser privileges to a user](#give-superuser-privileges-to-a-user)
-    - [Increase user quota](#increase-user-quota)
     - [Migration](#migration)
     - [Collect static files](#collect-static-files)
     - [:warning: Delete POSTGRESDB and MINIO :warning:](#warning-delete-postgresdb-and-minio-warning)
@@ -20,7 +19,7 @@
   - [Homepage counters](#homepage-counters)
 - [User Quota management](#user-quota-management)
   - [Increase User Quota](#increase-user-quota)
-  - [Reset User Quota to GB from Bytes](#reset-user-quota-from-gb-to-bytes)
+  - [Reset User Quota from Bytes to GB](#reset-user-quota-from-bytes-to-gb)
 - [Codabench Statistics](#codabench-statistics)
     - [Start codabench](#start-codabench)
     - [Bash into the django container and start a python console:](#bash-into-the-django-container-and-start-a-python-console)
@@ -49,15 +48,6 @@ docker compose exec django ./manage.py shell_plus
 >>> u = User.objects.get(username='<USERNAME>') # can also use email
 >>> u.is_staff = True
 >>> u.is_superuser = True
->>> u.save()
-```
-
-### Increase user quota
-
-```python
-docker compose exec django ./manage.py shell_plus
->>> u = User.objects.get(username='<USERNAME>') # can also use email
->>> u.quota = u.quota * 3
 >>> u.save()
 ```
 
@@ -219,13 +209,25 @@ eager_results = update_home_page_counters.apply_async()
 
 
 # User Quota management
-To increase a user quota:
+
+### Increase user quota
+
+**Using djnago shell**
+```python
+docker compose exec django ./manage.py shell_plus
+>>> u = User.objects.get(username='<USERNAME>') # can also use email
+>>> u.quota = u.quota * 3
+>>> u.save()
+```
+
+**Using djnago admin**
 - Go to the Django admin page
 - Click user table
 - Select the user for whom you want to increase/decrease quota
-- Update the quota field with new quota
-![image](https://github.com/codalab/codabench/assets/13259262/90437955-e3bd-4912-ae5f-31230ad1c5a5)
+- Update the quota field with new quota (in GB e.g. 15)
+<img width="715" alt="Screenshot 2025-02-12 at 5 22 36 PM" src="https://github.com/user-attachments/assets/5c8aae99-0cbb-4ffa-87aa-0e9d3f6fd018" />
 
+### Reset User Quota from Bytes to GB
 
 # Codabench Statistics
 You can create two types of codabench statistics: 
