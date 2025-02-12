@@ -219,9 +219,9 @@ docker-compose exec django ./manage.py shell_plus
 ```
 
 ```python
->>> u = User.objects.get(username='<USERNAME>') # can also use email
->>> u.quota = u.quota * 3
->>> u.save()
+u = User.objects.get(username='<USERNAME>') # can also use email
+u.quota = u.quota * 3
+u.save()
 ```
 
 **Using djnago admin**
@@ -239,8 +239,8 @@ docker compose exec django ./manage.py shell_plus
 ```
 
 ```python
->>> from profiles.quota import reset_all_users_quota_to_gb
->>> reset_all_users_quota_to_gb()
+from profiles.quota import reset_all_users_quota_to_gb
+reset_all_users_quota_to_gb()
 ```
 
 # Codabench Statistics
