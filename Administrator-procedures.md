@@ -229,6 +229,13 @@ docker compose exec django ./manage.py shell_plus
 
 ### Reset User Quota from Bytes to GB
 
+**Using djnago shell**
+```python
+docker compose exec django ./manage.py shell_plus
+>>> from profiles.quota import reset_all_users_quota_to_gb
+>>> reset_all_users_quota_to_gb()
+```
+
 # Codabench Statistics
 You can create two types of codabench statistics: 
 1. Overall platform statistics for a specified year
