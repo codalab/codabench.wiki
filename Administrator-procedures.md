@@ -19,6 +19,8 @@
   - [The background task](#the-background-task)
   - [Homepage counters](#homepage-counters)
 - [User Quota management](#user-quota-management)
+  - [Increase User Quota](#increase-user-quota)
+  - [Reset User Quota to GB from Bytes](#reset-user-quota-from-gb-to-bytes)
 - [Codabench Statistics](#codabench-statistics)
     - [Start codabench](#start-codabench)
     - [Bash into the django container and start a python console:](#bash-into-the-django-container-and-start-a-python-console)
