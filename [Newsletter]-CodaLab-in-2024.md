@@ -16,6 +16,13 @@ Contributors community is very active with **143 pull requests** this year. Sinc
 ![pie-chart](https://github.com/user-attachments/assets/2b41574f-9597-47c0-b492-cf427eba7eff)
 
 
+# 🎉 Introducing Codabench
+[Codabench](https://codabench.org/), the modernized version of [CodaLab](https://codalab.lisn.fr/), was released in summer 2023, and [presented at JCAD days](https://www.canal-u.tv/chaines/jcad/codalab-competitions-and-codabench-open-source-platforms-to-organize-scientific) in November 2024! Codabench platform software is now concentrating all development effort of the community. In addition to CodaLab features, it offers improved performance, live logs, more transparency, data-centric benchmarks and more!
+
+We warmly encourage you to use [codabench.org](https://codabench.org/) for all your new competitions and benchmarks. Note that CodaLab bundles are compatible with Codabench, easing the transition, as explained in the following Wiki page: [How-to-transition-from-CodaLab-to-Codabench](https://github.com/codalab/codabench/wiki/How-to-transition-from-CodaLab-to-Codabench%3F)
+
+CodaLab and Codabench are hosted on servers located at [Paris-Saclay university](https://www.universite-paris-saclay.fr/), maintained by [LISN lab](http://lisn.upsaclay.fr/).
+
 
 # 🏆 Spotlight on competitions
 The most popular competition this year, featuring **520 participants**, was the SemEval task [Bridging the Gap in Text-Based Emotion Detection](https://www.codabench.org/competitions/3863). The task of this competition focused on identifying the emotion that most people would associate with a speaker based on a given sentence or short text snippet.
@@ -32,13 +39,6 @@ Codabench featured interesting **NeurIPS 2024 challenges**:
 Last but not least, Codabench featured several competitions in the fields of medicine and biology, such as the [Dental CBCT Scans](https://www.codabench.org/competitions/3025/), [Panoramic X-ray Images](https://www.codabench.org/competitions/3024/), [Butterfly Hybrid Detection](https://www.codabench.org/competitions/3764/), and [Monitoring Age-related Macular Degeneration Progression In Optical Coherence Tomography](https://www.codabench.org/competitions/2852/).
 
 We’d like to thank the whole community for these exceptional scientific contributions. You can explore more challenges in the [public listing](https://www.codabench.org/competitions/public/?page=1).
-
-# 🎉 Introducing Codabench
-[Codabench](https://codabench.org/), the modernized version of [CodaLab](https://codalab.lisn.fr/), was released in summer 2023, and [presented at JCAD days](https://www.canal-u.tv/chaines/jcad/codalab-competitions-and-codabench-open-source-platforms-to-organize-scientific) in November 2024! Codabench platform software is now concentrating all development effort of the community. In addition to CodaLab features, it offers improved performance, live logs, more transparency, data-centric benchmarks and more!
-
-We warmly encourage you to use [codabench.org](https://codabench.org/) for all your new competitions and benchmarks. Note that CodaLab bundles are compatible with Codabench, easing the transition, as explained in the following Wiki page: [How-to-transition-from-CodaLab-to-Codabench](https://github.com/codalab/codabench/wiki/How-to-transition-from-CodaLab-to-Codabench%3F)
-
-CodaLab and Codabench are hosted on servers located at [Paris-Saclay university](https://www.universite-paris-saclay.fr/), maintained by [LISN lab](http://lisn.upsaclay.fr/).
 
 # ➡ What about the future?
 We always develop new features to serve the state-of-the art of Machine Learning science. We plan to invest effort in **handling medical data**, improving **federated learning** use-cases, and allowing **human-in-the loop** feedback for better AI experience.
