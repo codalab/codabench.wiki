@@ -212,7 +212,7 @@ eager_results = update_home_page_counters.apply_async()
 
 ### Increase user quota
 
-**Using djnago shell**
+**Using django shell**
 
 ```python
 docker-compose exec django ./manage.py shell_plus
@@ -230,18 +230,6 @@ u.save()
 - Select the user for whom you want to increase/decrease quota
 - Update the quota field with new quota (in GB e.g. 15)
 <img width="715" alt="Screenshot 2025-02-12 at 5 22 36 PM" src="https://github.com/user-attachments/assets/5c8aae99-0cbb-4ffa-87aa-0e9d3f6fd018" />
-
-### Reset User Quota from Bytes to GB
-
-**Using djnago shell**
-```python
-docker compose exec django ./manage.py shell_plus
-```
-
-```python
-from profiles.quota import reset_all_users_quota_to_gb
-reset_all_users_quota_to_gb()
-```
 
 # Codabench Statistics
 You can create two types of codabench statistics: 
