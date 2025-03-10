@@ -55,6 +55,7 @@ For all v2 style competition bundles, be sure to add `version: 2` to the top of 
 - **reward:** a string to show the reward of the competition e.g. "$1000" for competition.
 - **auto_run_submissions:** a boolean (default: `True`) if set to `False`, organizers have to manually run the submissions of each participant
 - **can_participants_make_submissions_public:** a boolean (default: `True`) if set to `False`, participants cannot make their submissions public from submissions panel.
+- **forum_enabled:** a boolean (default: `True`) if set to `False`, organizers and participants cannot see or interact with competition forum.
  
 
 
