@@ -70,10 +70,17 @@ terms: pages/terms.md
 # Optional
 description: Calculate pi to as many digits as possible, as quick as you can.
 registration_auto_approve: True
+docker_image: codalab/codalab-legacy:py37 # default docker image
 make_programs_available: True
 make_input_data_available: False
+enable_detailed_results: True
+show_detailed_results_in_submission_panel: True
+show_detailed_results_in_leaderboard: True
 contact_email: organizer_email@example.com
 reward: $1000 prize pool
+auto_run_submissions: True
+can_participants_make_submissions_public: False
+forum_enabled: True
 ```
 
 ## Pages
