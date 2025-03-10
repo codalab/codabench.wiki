@@ -61,11 +61,14 @@ For all v2 style competition bundles, be sure to add `version: 2` to the top of 
 
 
 ```yaml
+# Required
 version: 2
 title: Compute Pi
-description: Calculate pi to as many digits as possible, as quick as you can.
 image: images/pi.png
 terms: pages/terms.md
+
+# Optional
+description: Calculate pi to as many digits as possible, as quick as you can.
 registration_auto_approve: True
 make_programs_available: True
 make_input_data_available: False
