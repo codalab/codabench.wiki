@@ -223,7 +223,7 @@ u.quota = u.quota * 3
 u.save()
 ```
 
-**Using djnago admin**
+**Using django admin**
 - Go to the Django admin page
 - Click user table
 - Select the user for whom you want to increase/decrease quota
