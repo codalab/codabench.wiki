@@ -25,7 +25,7 @@ If you wish to create a custom image based on the Codalab image, you can follow 
 
 1) Install Docker
 2) Sign up to DockerHub
-3) `docker run -itd -u root codalab/codalab-legacy:py37 /bin/bash`
+3) `docker run -itd -u root codalab/codalab-legacy:py39 /bin/bash`
 4) Use `docker ps` to find running container id
 5) Now run `docker  exec -it -u root <CONTAINER ID> bash`
 6) Install anything you want at the docker container shell (`apt-get install`, `pip install`, etc.)
