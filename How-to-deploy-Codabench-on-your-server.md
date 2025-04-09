@@ -38,9 +38,9 @@ or
 - Get the IP address of the local machine
     - The following commands will get you the private IP address of your interfaces:
         - `ifconfig -a`
-        - **`ip** addr (**ip** a)`
+        - `ip addr` (`ip a`)
         - `hostname -I | awk '{print $1}'`
-        - `nmcli -p device show.`
+        - `nmcli -p device show`
 - Replace the value of IP address in the following environment variables according to your infrastructure configuration:
     - `SUBMISSIONS_API_URL` can be https://codabench-test.yourdomain.com/api or localhost or simply http://django:8000/api
     - `DOMAIN_NAME` can be codabench-test.yourdomain.com or simply localhost:80
