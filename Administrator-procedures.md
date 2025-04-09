@@ -29,6 +29,8 @@
 # Maintenance Mode
 You can turn on maintenance mode by creating a `maintenance.on` file in the `maintenance_mode` folder. This will change the front page of the website, showing a customizable page (the `maintenance.html` file in the same folder).
 
+Simply remove the `maintenance_mode/maintenance.on` file to stop maintenance mode.
+
 # Administrator procedures
 
 During testing, if you want to update or restart some services (e.g : Django), you should follow the following steps:
