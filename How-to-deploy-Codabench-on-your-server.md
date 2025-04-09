@@ -54,7 +54,8 @@ Get the IP address of the machine. You can use one of the following commands: `i
 ```
 SUBMISSIONS_API_URL=https://<IP ADDRESS>/api
 DOMAIN_NAME=<IP ADDRESS>:80
-AWS_S3_ENDPOINT_URL=http://<IP ADDRESS>/```
+AWS_S3_ENDPOINT_URL=http://<IP ADDRESS>/
+```
 
 c) For an online deployment using domain name:
 
