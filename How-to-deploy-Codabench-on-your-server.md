@@ -35,10 +35,10 @@ or
 
 - Go to the folder where codabench is located
 - `cp .env_sample .env` ： generate an `.env` file to set the environment variables required by the service
-- Get the IP address of the machine. You can use one of the following commands: `ifconfig -a`, `ip addr`, `ip a`, `hostname -I | awk '{print $1}'` or `nmcli -p device show`.
-- Replace the value of IP address in the following environment variables according to your infrastructure configuration.
 
-For a local deployment it looks like this:
+In the `.env` file, edit the following variables.
+
+a) For a local deployment it looks like this:
 
 ```
 SUBMISSIONS_API_URL=localhost
@@ -47,15 +47,16 @@ DOMAIN_NAME=localhost:80
 AWS_S3_ENDPOINT_URL=http://minio:9000
 ```
 
-For an online deployment:
+b) For an online deployment using IP address:
+
+Get the IP address of the machine. You can use one of the following commands: `ifconfig -a`, `ip addr`, `ip a`, `hostname -I | awk '{print $1}'` or `nmcli -p device show`. Replace the value of IP address in the following environment variables according to your infrastructure configuration:
 
 ```
 SUBMISSIONS_API_URL=https://<IP ADDRESS>/api
 DOMAIN_NAME=<IP ADDRESS>:80
-AWS_S3_ENDPOINT_URL=http://<IP ADDRESS>:9000
-```
+AWS_S3_ENDPOINT_URL=http://<IP ADDRESS>/```
 
-If you have a domain name:
+c) For an online deployment using domain name:
 
 ```
 SUBMISSIONS_API_URL=https://codabench-test.yourdomain.com/api
