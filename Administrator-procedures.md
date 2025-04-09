@@ -1,3 +1,4 @@
+- [Maintenance Mode](#maintenance-mode)
 - [Administrator procedures](#administrator-procedures)
     - [Give superuser privileges to a user](#give-superuser-privileges-to-a-user)
     - [Migration](#migration)
@@ -24,6 +25,9 @@
     - [Bash into the django container and start a python console:](#bash-into-the-django-container-and-start-a-python-console)
     - [For overall platform statistics](#for-overall-platform-statistics)
     - [For overall published competitions statistics](#for-overall-published-competitions-statistics)
+
+# Maintenance Mode
+You can turn on maintenance mode by creating a `maintenance.on` file in the `maintenance_mode` folder. This will change the front page of the website, showing a customizable page (the `maintenance.html` file in the same folder).
 
 # Administrator procedures
 
