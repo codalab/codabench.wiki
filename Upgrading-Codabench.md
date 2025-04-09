@@ -22,3 +22,4 @@ You can find here various manual intervention needed depending on which version 
 - [Submissions and Participants Counts](https://github.com/codalab/codabench/wiki/Submissions-and-Participants-Counts) (version < 1.14.0)
 - [Homepage counters](https://github.com/codalab/codabench/wiki/Homepage-Counters) (version < 1.15.0)
 - [User removal](https://github.com/codalab/codabench/wiki/User-removal) (version < 1.17.0)
+- [Database size Fix](https://github.com/codalab/codabench/wiki/Database-size-fixes) (version < 1.18.0)
