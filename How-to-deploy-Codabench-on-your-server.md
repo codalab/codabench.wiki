@@ -37,7 +37,7 @@ or
 - `cp .env_sample .env` ： generate an `.env` file to set the environment variables required by the service
 - Get the IP address of the local machine
     - The following commands will get you the private IP address of your interfaces:
-        - `ifconfig -a.`
+        - `ifconfig -a`
         - **`ip** addr (**ip** a)`
         - `hostname -I | awk '{print $1}'`
         - `nmcli -p device show.`
