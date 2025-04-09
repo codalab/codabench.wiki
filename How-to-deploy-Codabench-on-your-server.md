@@ -35,17 +35,35 @@ or
 
 - Go to the folder where codabench is located
 - `cp .env_sample .env` ： generate an `.env` file to set the environment variables required by the service
-- Get the IP address of the local machine
-    - The following commands will get you the private IP address of your interfaces:
-        - `ifconfig -a`
-        - `ip addr` (`ip a`)
-        - `hostname -I | awk '{print $1}'`
-        - `nmcli -p device show`
-- Replace the value of IP address in the following environment variables according to your infrastructure configuration:
-    - `SUBMISSIONS_API_URL` can be https://codabench-test.yourdomain.com/api or localhost or simply http://django:8000/api
-    - `DOMAIN_NAME` can be codabench-test.yourdomain.com or simply localhost:80
-    - `AWS_S3_ENDPOINT_URL` can be https://minio-test.yourdomain.com or simply http://minio:9000
-    - Notice: If you are deploying on an azure machine, then AWS_S3_ENDPOINT_URL needs to be set to an IP address that is accessible on the external network
+- Get the IP address of the machine. You can use one of the following commands: `ifconfig -a`, `ip addr`, `ip a`, `hostname -I | awk '{print $1}'` or `nmcli -p device show`.
+- Replace the value of IP address in the following environment variables according to your infrastructure configuration.
+
+For a local deployment it looks like this:
+
+```
+SUBMISSIONS_API_URL=localhost
+#SUBMISSIONS_API_URL=http://django:8000/api
+DOMAIN_NAME=localhost:80
+AWS_S3_ENDPOINT_URL=http://minio:9000
+```
+
+For an online deployment:
+
+```
+SUBMISSIONS_API_URL=https://<IP ADDRESS>/api
+DOMAIN_NAME=<IP ADDRESS>:80
+AWS_S3_ENDPOINT_URL=http://<IP ADDRESS>:9000
+```
+
+If you have a domain name:
+
+```
+SUBMISSIONS_API_URL=https://codabench-test.yourdomain.com/api
+DOMAIN_NAME=codabench-test.yourdomain.com
+AWS_S3_ENDPOINT_URL=https://minio-test.yourdomain.com
+```
+
+_Remark: If you are deploying on an azure machine, then AWS_S3_ENDPOINT_URL needs to be set to an IP address that is accessible on the external network_
 
 ## Open Access Permissions for following port number
 
