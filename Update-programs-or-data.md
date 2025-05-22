@@ -14,7 +14,7 @@ Let's see both approach in detail.
 
 ### 1. Prepare the new dataset or program
 
-- Make local changes to the elements you want to update: scoring program, ingestion program, input data, reference data...
+- Make local changes to the elements you want to update: scoring program, ingestion program, input data and/or reference data.
 
 - Zip the new version of your program or data. **Make sure to zip the files at the root of the archive, without zipping the folder structure.**
 
