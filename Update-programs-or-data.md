@@ -5,12 +5,12 @@ In this page, you'll learn how to update critical elements of your benchmark lik
 For a general overview of resources management, [click here](https://github.com/codalab/codabench/wiki/Resource-Management).
 
 If order to update your programs or data, you have two approaches:
-- Edit an existing Task (simpler and straightforward)
-- Create a new Task
+- A. Edit an existing Task (simpler and straightforward)
+- B. Create a new Task
 
 Let's see both approach in detail.
 
-# Edit an existing Task
+# A. Edit an existing Task
 
 1. Make local changes to the elements you want to update: scoring program, ingestion program, input data, reference data...
 
@@ -40,4 +40,6 @@ Start typing the name of your new program or dataset in the corresponding field 
 **Done!** Your task is updated and its new version will be triggered by new submissions. You don't need to update the benchmark/competition for the change to take effect.
 
 
-# Create a new Task
+# B. Create a new Task
+
+TODO
