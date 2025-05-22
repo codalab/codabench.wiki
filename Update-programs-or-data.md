@@ -46,16 +46,30 @@ Start typing the name of your new program or dataset in the corresponding field 
 
 # B. Create a new Task
 
+### 1. Prepare your new dataset / program
+
 First, upload the new versions of your program and/or dataset. To that end, follow steps **1.** and **2.** presented above.
 
-Then, go to "Resources" > "Task" > "Create Task"
+### 2. Create Task
+
+- Go to "Resources" > "Task" > "Create Task"
 
 <img width="1263" alt="Capture d’écran 2025-05-22 à 13 01 43" src="https://github.com/user-attachments/assets/78d98652-2ad6-47a2-90e1-96700325a4a4" />
 
-Fill in all fields: Name, Description, Scoring program, (optionnaly: Ingestion program, Reference data, Input data)
+- Fill in all fields: Name, Description, Scoring program, (optionnaly: Ingestion program, Reference data, Input data)
 
-Once your task is created, go to the editor of your challenge
+### Edit your benchmark
+
+- Once your task is created, go to the editor of your challenge
 
 <img width="671" alt="Capture d’écran 2025-05-22 à 13 03 15" src="https://github.com/user-attachments/assets/49650ec6-ce8f-440b-9245-0ff04dcfb7df" />
 
+- Go to "Phases" and edit the relevant phase
+
 <img width="955" alt="Capture d’écran 2025-05-22 à 13 03 36" src="https://github.com/user-attachments/assets/f136dce0-2be2-42d4-9d27-9743149f1a4f" />
+
+- Select your new task and save
+
+<img width="754" alt="Capture d’écran 2025-05-22 à 13 04 18" src="https://github.com/user-attachments/assets/aba614a8-06f5-4c81-b060-0afc3647e777" />
+
+**Done!** Your benchmark is now ready to run your new task for future submissions.
