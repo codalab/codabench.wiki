@@ -59,7 +59,7 @@ First, upload the new versions of your program and/or dataset. To that end, foll
 
 <img width="1263" alt="Capture d’écran 2025-05-22 à 13 01 43" src="https://github.com/user-attachments/assets/78d98652-2ad6-47a2-90e1-96700325a4a4" />
 
-- Fill in all fields: Name, Description, Scoring program, (optionnaly: Ingestion program, Reference data, Input data)
+- Fill in all fields: Name, Description, Scoring program, (optionally: Ingestion program, Reference data, Input data)
 
 ### Edit your benchmark
 
