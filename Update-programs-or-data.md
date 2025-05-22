@@ -41,7 +41,7 @@ Then click on the pencil symbol to edit it:
 
 Start typing the name of your new program or dataset in the corresponding field and select it, then save.
 
-<img width="1104" alt="Capture d’écran 2025-05-22 à 13 07 55" src="https://github.com/user-attachments/assets/67933767-f125-4f7d-bbb6-213ff7641716" />
+<img width="1197" alt="Capture d’écran 2025-05-22 à 13 08 45" src="https://github.com/user-attachments/assets/377c4f6b-8975-4462-91c0-e5c9926b91f6" />
 
 
 **Done!** Your task is updated and its new version will be triggered by new submissions. You don't need to update the benchmark/competition for the change to take effect.
