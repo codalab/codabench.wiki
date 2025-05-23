@@ -124,7 +124,7 @@ podman run -d \
     --restart unless-stopped \ 
     --log-opt max-size=50m \ 
     --log-opt max-file=3 \ 
-    codalab/codabench_worker_podman
+    codalab/codabench_worker_podman:0.1
 ```
 
 ## For GPU container
