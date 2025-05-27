@@ -116,14 +116,14 @@ The result should show as same as the command `nvidia-smi` above.
 Run the compute worker container : 
 
 ```
-podman run -d \ 
-    --env-file .env \ 
+podman run -d \
+    --env-file .env \
     --name compute_worker \
     --security-opt="label=disable" \
     --device /dev/fuse --user worker \
-    --restart unless-stopped \ 
-    --log-opt max-size=50m \ 
-    --log-opt max-file=3 \ 
+    --restart unless-stopped \
+    --log-opt max-size=50m \
+    --log-opt max-file=3 \
     codalab/codabench_worker_podman:0.1
 ```
 
@@ -138,8 +138,8 @@ podman run -d \
     --name gpu_compute_worker \
     --device /dev/fuse --user worker \
     --security-opt="label=disable" \
-    --restart unless-stopped \ 
-    --log-opt max-size=50m \ 
-    --log-opt max-file=3 \ 
+    --restart unless-stopped \
+    --log-opt max-size=50m \
+    --log-opt max-file=3 \
     codalab/codabench_worker_podman_gpu:0.2
 ```
