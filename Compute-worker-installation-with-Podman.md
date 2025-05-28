@@ -21,6 +21,8 @@ Create the `.env` file in order to add the compute worker into a queue (here, th
 ```
 BROKER_URL=pyamqp://<login>:<password>@codabench-test.lri.fr:5672 
 HOST_DIRECTORY=/codabench
+# If SSL isn't enabled, then comment or remove the following line
+BROKER_USE_SSL=True
 CONTAINER_ENGINE_EXECUTABLE=podman
 ```
 
