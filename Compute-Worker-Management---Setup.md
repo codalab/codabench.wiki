@@ -85,12 +85,16 @@ services:
         env_file:
             - .env
         restart: unless-stopped
+        #hostname: ${HOSTNAME}
         logging:
             options:
                 max-size: 50m
                 max-file: 3
 
 ```
+`hostname: ${HOSTNAME}` allows you to set the hostname of the compute worker container, which will then be shown in the [server status](https://github.com/codalab/codabench/wiki/Server-status-page) page on Codabench. This can be set to anything you want, by setting the `HOSTNAME` environment variable on the machine hosting the Compute Worker, then uncommenting the line the `docker-compose.yml` before launching the compute worker.
+
+
 You can then launch the worker by running this command in the terminal where the `docker-compose.yml` file is located:
 ```bash
 docker compose up -d
