@@ -115,6 +115,7 @@ pages:
 - **hide_score_output:** True/False. If True, participants won't be able to download the "Output from scoring step" containing the `scores.txt` file.
 - **starting_kit:** path to the starting kit, a folder that participants will be able to download. Put there any useful files to help participants (example submissions, notebooks, documentation).
 - **public_data:** path to public data, that participants will be able to download.
+- **accepts_only_result_submissions**(default=False): When set to True, the phase is expected to accept only result submissions.
 
 ```yaml
 phases:
@@ -126,6 +127,7 @@ phases:
     execution_time_limit: 1200
     starting_kit: starting_kit
     public_data: public_data
+    accepts_only_result_submissions: True
     tasks:
       - 0
   - index: 1
@@ -133,6 +135,7 @@ phases:
     description: Final testing of your models
     start: 2020-02-02 00:00:00 # Time in UTC+0 and 24-hour format
     auto_migrate_to_this_phase: True
+    accepts_only_result_submissions: False
     tasks:
       - 1
 ```
