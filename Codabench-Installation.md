@@ -131,6 +131,10 @@ minio_1           |    http://172.27.0.5:9000  http://127.0.0.1:9000
 ```
 3. Set `AWS_S3_ENDPOINT_URL=http://172.27.0.5:9000`in your `.env` file.
 
+---
+
+If static files are not loaded correctly, adding `DEBUG=True` to the `.env` file can help.
+
 
 ## For Apple CPU (M1, M2 chips)
 
