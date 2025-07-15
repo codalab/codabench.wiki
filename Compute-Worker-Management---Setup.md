@@ -119,6 +119,7 @@ docker run \
 ## Start GPU worker
 
 Make a `.env` file, as explained in CPU worker instructions.
+
 Then, install the NVIDIA toolkit:
 [Nvidia toolkit installation instructions](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/index.html)
 
