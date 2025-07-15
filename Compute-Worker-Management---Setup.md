@@ -5,7 +5,7 @@
   - [Start CPU worker](#start-cpu-worker)
   - [Start GPU worker](#start-gpu-worker)
     - [NVIDIA toolkit (new method)](#nvidia-toolkit-new-method)
-    - [NVIDIA-docker Wrapper (old method)](#nvidia-docker-wrapper-old-method)
+    - [NVIDIA-docker Wrapper (deprecated method)](#nvidia-docker-wrapper-old-method)
   - [Check logs](#check-logs)
   - [Cleaning up periodically](#cleaning-up-periodically)
   - [Keep track of the worker](#keep-track-of-the-worker)
@@ -100,7 +100,7 @@ You can then launch the worker by running this command in the terminal where the
 docker compose up -d
 ```
 
-
+### Deprecated method (one liner)
 Alternately, you can use the docker run below:
 ```bash
 docker run \
@@ -157,7 +157,7 @@ docker compose up -d
 ```
 
 
-### NVIDIA-docker Wrapper (old method)
+### NVIDIA-docker Wrapper (deprecated method)
 [Nvidia installation instructions](https://github.com/NVIDIA/nvidia-docker#quickstart)
 ```bash
 nvidia-docker run \
