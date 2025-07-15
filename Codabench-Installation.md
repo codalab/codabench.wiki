@@ -164,3 +164,5 @@ To set up remote compute workers, you can follow the steps described in our
 ## Troubleshooting
 
 Read the following guide for troubleshooting: [How to deploy Codabench](https://github.com/codalab/codabench/wiki/How-to-deploy-Codabench-on-your-server).
+
+Also, adding `DEBUG=True` to the `.env` file can help with troubleshooting the deployment.
