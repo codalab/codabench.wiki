@@ -1,3 +1,5 @@
+You can find here Codabench setup instructions. Follow the steps described here for a quick local setup.
+
 - [Installation Guide](#installation-guide)
   - [1. Pre-requisites](#1-pre-requisites)
   - [2. Clone Repository](#2-clone-repository)
