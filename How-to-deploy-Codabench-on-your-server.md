@@ -36,20 +36,9 @@ Then you need to modify the `.env` file with the relevant settings. This step is
 - Go to the folder where codabench is located (`cd codabench`)
 - `cp .env_sample .env` ： generate an `.env` file to set the environment variables required by the service
 
-In the `.env` file, edit the following variables.
+Then edit the variables inside the `.env` file.
 
-### Local deployment
-
-For a local setup it is similar to the [minimal installation instructions](https://github.com/codalab/codabench/wiki/Codabench-Installation), and you probably won't need much update of the `.env` file.
-
-```
-SUBMISSIONS_API_URL=localhost
-#SUBMISSIONS_API_URL=http://django:8000/api
-DOMAIN_NAME=localhost:80
-AWS_S3_ENDPOINT_URL=http://minio:9000
-```
-
-### Online deployment
+### Submissions endpoint
 
 For an online deployment, you'll need to fill in the IP address or domain name in some environment variables.
 
@@ -73,7 +62,34 @@ AWS_S3_ENDPOINT_URL=https://yourdomain.com
 
 _Remark: If you are deploying on an azure machine, then AWS_S3_ENDPOINT_URL needs to be set to an IP address that is accessible on the external network_
 
+
+### SSL
+
 **WARNING: online deployment require setting up SSL certificate to be secure**
+
+
+### Change default usernames and passwords
+
+Set up new usernames and passwords:
+
+```
+DB_USERNAME=postgres
+DB_PASSWORD=postgres
+[...]
+RABBITMQ_DEFAULT_USER=rabbit-username
+RABBITMQ_DEFAULT_PASS=rabbit-password-you-should-change
+[...]
+FLOWER_BASIC_AUTH=root:password-you-should-change
+[...]
+#EMAIL_HOST_USER=user
+#EMAIL_HOST_PASSWORD=pass
+[...]
+MINIO_ACCESS_KEY=testkey
+MINIO_SECRET_KEY=testsecret
+# or
+AWS_ACCESS_KEY_ID=testkey
+AWS_SECRET_ACCESS_KEY=testsecret
+```
 
 
 ## Open Access Permissions for following port number
