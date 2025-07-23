@@ -50,7 +50,7 @@ cd codabench
 cp .env_sample .env
 ```
 
-Then edit the necessary settings inside. The most important are the database, storage, and Caddy/SSL settings. For a quick local setup, you should not need to edit this file.
+Then edit the necessary settings inside. The most important are the database, storage, and Caddy/SSL settings. For a quick **local** setup, you should not need to edit this file. For a [public server deployment](https://github.com/codalab/codabench/wiki/How-to-deploy-Codabench-on-your-server), you will have to modify some settings, and to **change the default passwords** found in the `.env` file.
 
 If you are using `AWS_S3_ENDPOINT_URL=http://minio:9000/` in your `.env`, edit your `/etc/hosts` file by adding this line `127.0.0.1 minio`
 
