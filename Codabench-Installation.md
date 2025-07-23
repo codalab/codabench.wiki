@@ -107,6 +107,8 @@ To enable SSL:
 
 - If you already have a DNS for your server that is appropriate, in the `.env` simply set `DOMAIN_NAME` to your DNS. Remove any port designation like `:80`. This will have Caddy serve both HTTP and HTTPS.
 
+_Warning: for a public server deployment, you should always setup https protocol._
+
 ## Validate user account on local instance
 
 When deploying a local instance, the email server is not configured by default, so you won't receive the confirmation email during signup.
