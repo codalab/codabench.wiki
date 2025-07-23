@@ -1,6 +1,6 @@
 ## Overview
 
-This document focuses on how to deploy the current project to the local machine or server you are on.
+This document focuses on how to deploy the current project to a public server.
 
 - [Pull codabench develop branch code locally](#pull-codabench-develop-branch-code-locally)
 - [Installing docker and common docker commands](#installing-docker-and-common-docker-commands)
@@ -16,24 +16,24 @@ This document focuses on how to deploy the current project to the local machine 
 - [Personalize the main banner](#personalize-main-banner)
 - [Frequently asked questions (FAQs)](#frequently-asked-questions-faqs)
 
-## Pull codabench develop branch code locally
+## Preliminary steps
 
-You need to complete the following steps
+As for the [minimal local installation](https://github.com/codalab/codabench/wiki/Codabench-Installation), you first need to:
 
-- Generate ssh keys on your machine.
-- Add the ssh key into the Github account.
-- Cloning the repository locally.
-    - git clone [https://github.com/codalab/codabench.git](https://github.com/codalab/codabench.git)
+1. Install docker and docker-compose (see [instructions](https://github.com/codalab/codabench/wiki/Codabench-Installation#1-pre-requisites))
 
-## Installing docker and common docker commands
+2. Clone Codabench repository:
 
-- `sudo snap install docker` : installing docker on ubuntu
-or
-- Install the official version of docker: (https://docs.docker.com/engine/install/ubuntu/)
+```sh
+git clone https://github.com/codalab/codabench
+```
+
 
 ## Modify .env file configuration
 
-- Go to the folder where codabench is located
+Then you need to modify the `.env` file with the relevant settings. This step is critical to have a working and secure deployment.
+
+- Go to the folder where codabench is located (`cd codabench`)
 - `cp .env_sample .env` ： generate an `.env` file to set the environment variables required by the service
 
 In the `.env` file, edit the following variables.
