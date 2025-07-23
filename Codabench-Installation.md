@@ -103,9 +103,7 @@ To run automated tests for your local instance, get inside the Django container 
 
 
 ## SSL
-To enable SSL:
-
-- If you already have a DNS for your server that is appropriate, in the `.env` simply set `DOMAIN_NAME` to your DNS. Remove any port designation like `:80`. This will have Caddy serve both HTTP and HTTPS.
+To enable SSL: if you already have a DNS for your server that is appropriate, in the `.env` simply set `DOMAIN_NAME` to your DNS. Remove any port designation like `:80`. This will have Caddy serve both HTTP and HTTPS.
 
 _Warning: for a public server deployment, you should always setup https protocol._
 
