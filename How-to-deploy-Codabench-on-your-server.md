@@ -38,7 +38,9 @@ Then you need to modify the `.env` file with the relevant settings. This step is
 
 In the `.env` file, edit the following variables.
 
-a) For a local deployment it looks like this:
+### Local deployment
+
+For a local setup it is similar to the [minimal installation instructions](https://github.com/codalab/codabench/wiki/Codabench-Installation), and you probably won't need much update of the `.env` file.
 
 ```
 SUBMISSIONS_API_URL=localhost
@@ -47,7 +49,11 @@ DOMAIN_NAME=localhost:80
 AWS_S3_ENDPOINT_URL=http://minio:9000
 ```
 
-b) For an online deployment using IP address:
+### Online deployment
+
+For an online deployment, you'll need to fill in the IP address or domain name in some environment variables.
+
+##### a) Using IP address
 
 Get the IP address of the machine. You can use one of the following commands: `ifconfig -a`, `ip addr`, `ip a`, `hostname -I | awk '{print $1}'` or `nmcli -p device show`. Replace the value of IP address in the following environment variables according to your infrastructure configuration:
 
@@ -57,15 +63,18 @@ DOMAIN_NAME=<IP ADDRESS>:80
 AWS_S3_ENDPOINT_URL=http://<IP ADDRESS>/
 ```
 
-c) For an online deployment using domain name:
+##### b) Using domain name
 
 ```
-SUBMISSIONS_API_URL=https://codabench-test.yourdomain.com/api
-DOMAIN_NAME=codabench-test.yourdomain.com
-AWS_S3_ENDPOINT_URL=https://minio-test.yourdomain.com
+SUBMISSIONS_API_URL=https://yourdomain.com/api
+DOMAIN_NAME=yourdomain.com
+AWS_S3_ENDPOINT_URL=https://yourdomain.com
 ```
 
 _Remark: If you are deploying on an azure machine, then AWS_S3_ENDPOINT_URL needs to be set to an IP address that is accessible on the external network_
+
+**WARNING: online deployment require setting up SSL certificate to be secure**
+
 
 ## Open Access Permissions for following port number
 
