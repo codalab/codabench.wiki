@@ -78,15 +78,45 @@ If you are deploying on a Linux server, which usually has a firewall, you need t
 ## Modify django-related configuration
 
 - Go to the folder where codabench is located
-- Go to the settings directory and modify `[base.py](http://base.py)` file
+- Go to the settings directory and modify `base.py` file
     - `cd src/settings/`
     - `vi base.py`
 - Change the value of `DEBUG` to `True`
     - `DEBUG = os.environ.get("DEBUG", True)`
     - notice: If not set to true, then you will not be able to load to the static resource file
-- Comment out the following code
+- Comment out the following code:
 
-    ![image](https://user-images.githubusercontent.com/50364579/112937133-b59cc880-9159-11eb-8bc8-06a11e63b293.png)
+```py
+# =============================================================================
+# Debug
+# =============================================================================
+#if DEBUG:
+#    INSTALLED_APPS += ('debug_toolbar',)
+#    MIDDLEWARE = ('debug_toolbar.middleware.DebugToolbarMiddleware',
+#                  'querycount.middleware.QueryCountMiddleware',
+#                  ) + MIDDLEWARE  # we want Debug Middleware at the top
+#    # tricks to have debug toolbar when developing with docker
+#
+#    INTERNAL_IPS = ['127.0.0.1']
+#
+#    import socket
+#
+#    try:
+#        INTERNAL_IPS.append(socket.gethostbyname(socket.gethostname())[:-1])
+#    except socket.gaierror:
+#        pass
+#
+#    QUERYCOUNT = {
+#        'IGNORE_REQUEST_PATTERNS': [
+#            r'^/admin/',
+#            r'^/static/',
+#        ]
+#    }
+#
+#    DEBUG_TOOLBAR_CONFIG = {
+#        "SHOW_TOOLBAR_CALLBACK": lambda request: True
+#    }
+```
 
 ## Start service
 
