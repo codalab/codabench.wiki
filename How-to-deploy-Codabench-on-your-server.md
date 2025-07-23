@@ -64,11 +64,6 @@ AWS_S3_ENDPOINT_URL=https://yourdomain.com
 _Remark: If you are deploying on an azure machine, then AWS_S3_ENDPOINT_URL needs to be set to an IP address that is accessible on the external network_
 
 
-### SSL
-
-**WARNING: online deployment require setting up SSL certificate to be secure**
-
-
 ### Change default usernames and passwords
 
 Set up new usernames and passwords:
@@ -91,6 +86,11 @@ MINIO_SECRET_KEY=testsecret
 AWS_ACCESS_KEY_ID=testkey
 AWS_SECRET_ACCESS_KEY=testsecret
 ```
+
+
+## SSL
+
+**WARNING**: online deployment require setting up SSL certificate to be secure.
 
 
 ## Open Access Permissions for following port number
