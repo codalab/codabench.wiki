@@ -1,9 +1,10 @@
 ## Overview
 
-This document focuses on how to deploy the current project to a public server.
+This document is about how to **deploy Codabench online** to a public server.
 
-- [Pull codabench develop branch code locally](#pull-codabench-develop-branch-code-locally)
-- [Installing docker and common docker commands](#installing-docker-and-common-docker-commands)
+Here is the table of contents:
+
+- [Preliminary steps](#preliminary-steps)
 - [Modify .env file configuration](#modify-env-file-configuration)
 - [Open Access Permissions for following port number](#open-access-permissions-for-following-port-number)
 - [Modify django-related configuration](#modify-django-related-configuration)
