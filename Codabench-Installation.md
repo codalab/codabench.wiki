@@ -15,6 +15,7 @@ You can find here Codabench setup instructions. Follow the steps described here 
   - [Storage](#storage)
   - [Remote Compute Workers](#remote-compute-workers)
   - [Troubleshooting](#troubleshooting)
+  - [Online deployment](#online-deployment)
 
 # Installation Guide
 
@@ -162,6 +163,11 @@ To set up remote compute workers, you can follow the steps described in our
 
 ## Troubleshooting
 
-Read the following guide for troubleshooting: [How to deploy Codabench](https://github.com/codalab/codabench/wiki/How-to-deploy-Codabench-on-your-server).
+More troubleshooting here:
+- [How to deploy Codabench#FAQ](https://github.com/codalab/codabench/wiki/How-to-deploy-Codabench-on-your-server#frequently-asked-questions-faqs
+- Adding `DEBUG=True` to the `.env` file can help with troubleshooting the deployment.
+- Open a [Github issue](https://github.com/codalab/codabench/issues) to find help with your installation
 
-Also, adding `DEBUG=True` to the `.env` file can help with troubleshooting the deployment.
+## Online deployment
+
+For information about online deployment of Codabench, go to the [following page](https://github.com/codalab/codabench/wiki/How-to-deploy-Codabench-on-your-server).
