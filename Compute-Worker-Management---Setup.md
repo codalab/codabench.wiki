@@ -126,7 +126,7 @@ Once you install and configure the NVIDIA container toolkit, you can create a `d
 # Codabench GPU worker (NVIDIA)
 services:
     worker:
-        image: codalab/competitions-v2-compute-worker:gpu
+        image: codalab/competitions-v2-compute-worker:gpu1.3
         container_name: compute_worker
         volumes:
             - /codabench:/codabench
