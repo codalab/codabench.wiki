@@ -1,3 +1,7 @@
+# The wiki has moved ! 
+# This wiki is no longer maintained. Please go to the new link for an updated wiki : [docs.codabench.org](docs.codabench.org)
+
+
 ## Documentation
 
 Welcome to the Codabench wiki!
@@ -9,15 +13,17 @@ You may also create inverted benchmarks in which the role of datasets and algori
 
 
 **Table of Contents**
-- [Documentation](#documentation)
-- [1. Participants](#1-participants)
-- [2. Organizers](#2-organizers)
-  - [Benchmark creation](#benchmark-creation)
-  - [Running a benchmark](#running-a-benchmark)
-- [3. Developers and administrators](#3-developers-and-administrators)
-    - [Codabench Platform Technical Information and Management](#codabench-platform-technical-information-and-management)
-- [4. How you can contribute](#4-how-you-can-contribute)
-- [5. How to contact us](#5-how-to-contact-us)
+- [The wiki has moved !](#the-wiki-has-moved-)
+- [This wiki is no longer maintained. Please go to the new link for an updated wiki : docs.codabench.org](#this-wiki-is-no-longer-maintained-please-go-to-the-new-link-for-an-updated-wiki--wikicodabenchorg)
+  - [Documentation](#documentation)
+  - [1. Participants](#1-participants)
+  - [2. Organizers](#2-organizers)
+    - [Benchmark creation](#benchmark-creation)
+    - [Running a benchmark](#running-a-benchmark)
+  - [3. Developers and administrators](#3-developers-and-administrators)
+      - [Codabench Platform Technical Information and Management](#codabench-platform-technical-information-and-management)
+  - [4. How you can contribute](#4-how-you-can-contribute)
+  - [5. How to contact us](#5-how-to-contact-us)
 
 ## 1. Participants
 

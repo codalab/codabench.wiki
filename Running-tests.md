@@ -1,3 +1,7 @@
+# The wiki has moved ! 
+# This wiki is no longer maintained. Please go to the new link for an updated wiki : [docs.codabench.org](docs.codabench.org)
+
+
 - [Running tests](#running-tests)
       - [CircleCI](#circleci)
   - [Example competitions](#example-competitions)

@@ -1,3 +1,9 @@
+# The wiki has moved ! 
+# This wiki is no longer maintained. Please go to the new link for an updated wiki : [docs.codabench.org](docs.codabench.org)
+
+
+- [The wiki has moved !](#the-wiki-has-moved-)
+- [This wiki is no longer maintained. Please go to the new link for an updated wiki : docs.codabench.org](#this-wiki-is-no-longer-maintained-please-go-to-the-new-link-for-an-updated-wiki--wikicodabenchorg)
 - [Maintenance Mode](#maintenance-mode)
 - [Administrator procedures](#administrator-procedures)
     - [Give superuser privileges to a user](#give-superuser-privileges-to-a-user)
@@ -19,7 +25,7 @@
   - [The background task](#the-background-task)
   - [Homepage counters](#homepage-counters)
 - [User Quota management](#user-quota-management)
-  - [Increase User Quota](#increase-user-quota)
+    - [Increase user quota](#increase-user-quota)
 - [Codabench Statistics](#codabench-statistics)
     - [Start codabench](#start-codabench)
     - [Bash into the django container and start a python console:](#bash-into-the-django-container-and-start-a-python-console)

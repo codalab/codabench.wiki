@@ -1,3 +1,7 @@
+# The wiki has moved ! 
+# This wiki is no longer maintained. Please go to the new link for an updated wiki : [docs.codabench.org](docs.codabench.org)
+
+
 Detailed results is a means of passing extra information from the scoring program to the frontend.
 
 This is done via writing to a `detailed_results.html` file (OR any `.html` -- first by alphabetical order -- in the output folder), and setting `enable_detailed_results` to `True` in competition settings (via yaml or editor). 

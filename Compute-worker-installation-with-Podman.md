@@ -1,5 +1,11 @@
+# The wiki has moved ! 
+# This wiki is no longer maintained. Please go to the new link for an updated wiki : [docs.codabench.org](docs.codabench.org)
+
+
 Here is the specification for compute worker installation by using Podman. 
 
+- [The wiki has moved !](#the-wiki-has-moved-)
+- [This wiki is no longer maintained. Please go to the new link for an updated wiki : docs.codabench.org](#this-wiki-is-no-longer-maintained-please-go-to-the-new-link-for-an-updated-wiki--wikicodabenchorg)
 - [1. Requirements for VM host](#1-requirements-for-vm-host)
   - [For GPU compute worker VM](#for-gpu-compute-worker-vm)
 - [2. Compute worker installation](#2-compute-worker-installation)

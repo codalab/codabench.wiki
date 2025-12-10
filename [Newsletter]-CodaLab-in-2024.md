@@ -1,3 +1,6 @@
+# The wiki has moved ! 
+# This wiki is no longer maintained. Please go to the new link for an updated wiki : [docs.codabench.org](docs.codabench.org)
+
 # CodaLab in 2024 
 ### A Year of Breakthroughs and New Horizons with Codabench
 

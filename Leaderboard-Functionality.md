@@ -1,9 +1,15 @@
-- [Writing scores](#writing-scores)
-- [Computation](#computation)
-- [Primary columns](#primary-columns)
-- [Submission rules](#submission-rules)
-- [Hidden Leaderboard](#hidden-leaderboard)
-- [Downloading Leaderboard Data](#downloading-leaderboard-data)
+# The wiki has moved ! 
+# This wiki is no longer maintained. Please go to the new link for an updated wiki : [docs.codabench.org](docs.codabench.org)
+
+
+- [The wiki has moved !](#the-wiki-has-moved-)
+- [This wiki is no longer maintained. Please go to the new link for an updated wiki : docs.codabench.org](#this-wiki-is-no-longer-maintained-please-go-to-the-new-link-for-an-updated-wiki--wikicodabenchorg)
+  - [Writing scores](#writing-scores)
+  - [Computation](#computation)
+  - [Primary columns](#primary-columns)
+  - [Submission rules](#submission-rules)
+  - [Hidden Leaderboard](#hidden-leaderboard)
+  - [Downloading Leaderboard Data](#downloading-leaderboard-data)
 
 For specific information on leaderboard and column fields, see the explanations in the [YAML structure](https://github.com/codalab/competitions-v2/wiki/Yaml-Structure#leaderboards).
 

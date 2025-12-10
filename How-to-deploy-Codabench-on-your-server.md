@@ -1,21 +1,41 @@
-## Overview
+# The wiki has moved ! 
+# This wiki is no longer maintained. Please go to the new link for an updated wiki : [docs.codabench.org](docs.codabench.org)
+
+
+# Overview
 
 This document is about how to **deploy Codabench online** to a public server.
 
 Here is the table of contents:
 
-- [Preliminary steps](#preliminary-steps)
-- [Modify .env file configuration](#modify-env-file-configuration)
-- [Open Access Permissions for following port number](#open-access-permissions-for-following-port-number)
-- [Modify django-related configuration](#modify-django-related-configuration)
-- [Start service](#start-service)
-- [Set public bucket policy to read/write](#set-public-bucket-policy-to-readwrite)
-- [Checkout the log of the specified container](#checkout-the-log-of-the-specified-container)
-- [Stop service](#stop-service)
-- [Disabling docker containers on production](#disabling-docker-containers-on-production) (disabling local MinIO, local compute worker, etc.)
-- [Link compute workers to default queue](#link-compute-workers-to-default-queue)
-- [Personalize the main banner](#personalize-main-banner)
+- [The wiki has moved !](#the-wiki-has-moved-)
+- [This wiki is no longer maintained. Please go to the new link for an updated wiki : docs.codabench.org](#this-wiki-is-no-longer-maintained-please-go-to-the-new-link-for-an-updated-wiki--wikicodabenchorg)
+- [Overview](#overview)
+  - [Preliminary steps](#preliminary-steps)
+  - [Modify .env file configuration](#modify-env-file-configuration)
+    - [Submissions endpoint](#submissions-endpoint)
+        - [a) Using IP address](#a-using-ip-address)
+        - [b) Using domain name](#b-using-domain-name)
+    - [Change default usernames and passwords](#change-default-usernames-and-passwords)
+  - [SSL](#ssl)
+  - [Open Access Permissions for following port number](#open-access-permissions-for-following-port-number)
+  - [Modify django-related configuration](#modify-django-related-configuration)
+  - [Start service](#start-service)
+  - [Set public bucket policy to read/write](#set-public-bucket-policy-to-readwrite)
+  - [Checkout the log of the specified container](#checkout-the-log-of-the-specified-container)
+  - [Stop service](#stop-service)
+  - [Disabling docker containers on production](#disabling-docker-containers-on-production)
+  - [Link compute workers to default queue](#link-compute-workers-to-default-queue)
+  - [Personalize Main Banner](#personalize-main-banner)
 - [Frequently asked questions (FAQs)](#frequently-asked-questions-faqs)
+    - [Invalid HTTP method](#invalid-http-method)
+    - [Missing static resources (css/js)](#missing-static-resources-cssjs)
+    - [CORS Error（could not upload bundle）](#cors-errorcould-not-upload-bundle)
+    - [Display logos error: logos don't upload from minio:](#display-logos-error-logos-dont-upload-from-minio)
+    - [Compute worker execution with insufficient privileges](#compute-worker-execution-with-insufficient-privileges)
+  - [Securing Codabench and Minio](#securing-codabench-and-minio)
+    - [Secure Minio with a reverse proxy](#secure-minio-with-a-reverse-proxy)
+    - [Secure Minio on the same server as codabench (simpler)](#secure-minio-on-the-same-server-as-codabench-simpler)
 
 ## Preliminary steps
 

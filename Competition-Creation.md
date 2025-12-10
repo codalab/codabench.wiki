@@ -1,3 +1,7 @@
+# The wiki has moved ! 
+# This wiki is no longer maintained. Please go to the new link for an updated wiki : [docs.codabench.org](docs.codabench.org)
+
+
 # Overview
 Competition creation can be done two ways. Through the online form on Codalab, or by uploading a competition bundle to Codalab.
 

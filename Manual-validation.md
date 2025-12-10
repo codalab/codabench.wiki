@@ -1,3 +1,7 @@
+# The wiki has moved ! 
+# This wiki is no longer maintained. Please go to the new link for an updated wiki : [docs.codabench.org](docs.codabench.org)
+
+
 This is a checklist to follow in order to perform a manual validation of the platform's proper functioning.
 This is especially useful when validating a "bump" pull request made by the dependabot, a fresh installation or any change in the code base.
 

@@ -1,9 +1,17 @@
+# The wiki has moved ! 
+# This wiki is no longer maintained. Please go to the new link for an updated wiki : [docs.codabench.org](docs.codabench.org)
+
+
+- [The wiki has moved !](#the-wiki-has-moved-)
+- [This wiki is no longer maintained. Please go to the new link for an updated wiki : docs.codabench.org](#this-wiki-is-no-longer-maintained-please-go-to-the-new-link-for-an-updated-wiki--wikicodabenchorg)
 - [Setup compute worker](#setup-compute-worker)
   - [Overview](#overview)
   - [Install Docker](#install-docker)
   - [Pull Compute Worker Image](#pull-compute-worker-image)
   - [Start CPU worker](#start-cpu-worker)
+    - [Deprecated method (one liner)](#deprecated-method-one-liner)
   - [Start GPU worker](#start-gpu-worker)
+    - [NVIDIA-docker Wrapper (deprecated method)](#nvidia-docker-wrapper-deprecated-method)
   - [Check logs](#check-logs)
   - [Cleaning up periodically](#cleaning-up-periodically)
   - [Keep track of the worker](#keep-track-of-the-worker)

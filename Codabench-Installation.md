@@ -1,9 +1,18 @@
-You can find here Codabench setup instructions. Follow the steps described here for a quick local setup.
+# The wiki has moved ! 
+# This wiki is no longer maintained. Please go to the new link for an updated wiki : [docs.codabench.org](docs.codabench.org)
 
+
+ou can find here Codabench setup instructions. Follow the steps described here for a quick local setup.
+
+- [The wiki has moved !](#the-wiki-has-moved-)
+- [This wiki is no longer maintained. Please go to the new link for an updated wiki : docs.codabench.org](#this-wiki-is-no-longer-maintained-please-go-to-the-new-link-for-an-updated-wiki--wikicodabenchorg)
 - [Installation Guide](#installation-guide)
   - [1. Pre-requisites](#1-pre-requisites)
+      - [Install Docker](#install-docker)
+      - [Install Docker-Compose](#install-docker-compose)
   - [2. Clone Repository](#2-clone-repository)
   - [3. Edit the settings (.env)](#3-edit-the-settings-env)
+      - [For MacOS](#for-macos)
   - [4. Start the service](#4-start-the-service)
   - [5. Run the following commands](#5-run-the-following-commands)
 - [Advanced Configuration](#advanced-configuration)
