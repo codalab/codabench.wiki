@@ -1,5 +1,5 @@
 # The wiki has moved ! 
-# This wiki is no longer maintained. Please go to the new link for an updated wiki : [docs.codabench.org](docs.codabench.org)
+# This wiki is no longer maintained. Please go to the new link for an updated wiki : [https://docs.codabench.org](https://docs.codabench.org)
 
 
 # Validation and deployment of pull requests
@@ -7,7 +7,7 @@
 The main steps are:
 
 - [The wiki has moved !](#the-wiki-has-moved-)
-- [This wiki is no longer maintained. Please go to the new link for an updated wiki : docs.codabench.org](#this-wiki-is-no-longer-maintained-please-go-to-the-new-link-for-an-updated-wiki--wikicodabenchorg)
+- [This wiki is no longer maintained. Please go to the new link for an updated wiki : https://docs.codabench.org](#this-wiki-is-no-longer-maintained-please-go-to-the-new-link-for-an-updated-wiki--wikicodabenchorg)
 - [Validation and deployment of pull requests](#validation-and-deployment-of-pull-requests)
 - [1. Local testing and validation of the changes](#1-local-testing-and-validation-of-the-changes)
     - [Setup](#setup)

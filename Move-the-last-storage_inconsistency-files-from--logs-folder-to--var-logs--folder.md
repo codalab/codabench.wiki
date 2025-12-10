@@ -1,5 +1,5 @@
 # The wiki has moved ! 
-# This wiki is no longer maintained. Please go to the new link for an updated wiki : [docs.codabench.org](docs.codabench.org)
+# This wiki is no longer maintained. Please go to the new link for an updated wiki : [https://docs.codabench.org](https://docs.codabench.org)
 
 ## This intervention is needed when upgrading from a version equal or lower than [v1.11.0](https://github.com/codalab/codabench/releases/tag/v1.11.0)
 

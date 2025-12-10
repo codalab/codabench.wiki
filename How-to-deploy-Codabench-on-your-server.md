@@ -1,5 +1,5 @@
 # The wiki has moved ! 
-# This wiki is no longer maintained. Please go to the new link for an updated wiki : [docs.codabench.org](docs.codabench.org)
+# This wiki is no longer maintained. Please go to the new link for an updated wiki : [https://docs.codabench.org](https://docs.codabench.org)
 
 
 # Overview
@@ -9,7 +9,7 @@ This document is about how to **deploy Codabench online** to a public server.
 Here is the table of contents:
 
 - [The wiki has moved !](#the-wiki-has-moved-)
-- [This wiki is no longer maintained. Please go to the new link for an updated wiki : docs.codabench.org](#this-wiki-is-no-longer-maintained-please-go-to-the-new-link-for-an-updated-wiki--wikicodabenchorg)
+- [This wiki is no longer maintained. Please go to the new link for an updated wiki : https://docs.codabench.org](#this-wiki-is-no-longer-maintained-please-go-to-the-new-link-for-an-updated-wiki--wikicodabenchorg)
 - [Overview](#overview)
   - [Preliminary steps](#preliminary-steps)
   - [Modify .env file configuration](#modify-env-file-configuration)

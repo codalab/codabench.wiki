@@ -1,11 +1,11 @@
 # The wiki has moved ! 
-# This wiki is no longer maintained. Please go to the new link for an updated wiki : [docs.codabench.org](docs.codabench.org)
+# This wiki is no longer maintained. Please go to the new link for an updated wiki : [https://docs.codabench.org](https://docs.codabench.org)
 
 
 ou can find here Codabench setup instructions. Follow the steps described here for a quick local setup.
 
 - [The wiki has moved !](#the-wiki-has-moved-)
-- [This wiki is no longer maintained. Please go to the new link for an updated wiki : docs.codabench.org](#this-wiki-is-no-longer-maintained-please-go-to-the-new-link-for-an-updated-wiki--wikicodabenchorg)
+- [This wiki is no longer maintained. Please go to the new link for an updated wiki : https://docs.codabench.org](#this-wiki-is-no-longer-maintained-please-go-to-the-new-link-for-an-updated-wiki--wikicodabenchorg)
 - [Installation Guide](#installation-guide)
   - [1. Pre-requisites](#1-pre-requisites)
       - [Install Docker](#install-docker)
